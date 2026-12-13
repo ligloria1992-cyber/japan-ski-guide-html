@@ -1,33 +1,14 @@
-# AGENTS.md — 雪程日本（Antigravity／Gemini 4 Neon）
+# AGENTS.md — 雪程日本 / Yukimichi Japan（純靜態雙語網站）
 
-本檔給 Google Antigravity 與專案代理閱讀。訪客品牌：**雪程日本**。訪客語言：**zh-Hant**。
+- **專案路徑**：`C:\Users\TI\.gemini\antigravity\scratch\japan-ski-guide-html\`
+- **GitHub**：`https://github.com/ligloria1992-cyber/japan-ski-guide-html`（`main` 分支）
+- **正式網址（Vercel）**：`https://japan-ski-guide-html.vercel.app/`
+- **架構**：純靜態多頁 HTML + CSS + vanilla JS（零 React／零 Next.js），由 `scripts/build-site.ps1` 一鍵生成 392 頁（177 個實景日本雪場 × 繁中／英文＋核心頁），並以 `scripts/verify-site.ps1` 驗證。
 
-## 專案
-
-- 路徑：`C:\Users\TI\Documents\ChatGPT\Youtube Video\japan-ski-guide\`
-- 資料包：`C:\Users\TI\Documents\ChatGPT\Youtube Video\japan-ski-guide-neon\`
-- 預覽：`http://localhost:3000`
-- 施工主指令：資料包根目錄 `BRIEF.md`（可貼進 Neon 對話）
-
-## 站立規則（每次都守）
-
-1. 只改現有專案；不要開新專案、不要部署、不要改域名／DNS。  
-2. 不要發明票價、官方 URL、滑道名、店名、簽證規則、中文譯名。缺資料 = **待確認**。  
-3. 引用須含：來源名稱、URL、檢索日期（Asia/Hong_Kong, UTC+8）。  
-4. 官方雪道地圖／官方地圖檔：**只做外連**；不要下載、保存、iframe、嵌入 PDF／JPG。  
-5. 照片：只用已核實授權的 Wikimedia／本 pack 圖；不要用未授權官方行銷圖或 AI 假圖。  
-6. 不要從 Tabide 抄價格、地圖或預報。不要做天氣預報或「開放日」。  
-7. 不要做付款、訂房、帳戶、即時雪況 API。  
-8. Gloria 審 diff；不要 danger-full-access／跳過審批／關 sandbox。  
-9. Windows PowerShell：不要用 `&&`；連跑用 `cmd.exe /c "cmd1 & cmd2"`。  
-10. 這不是 Codex 任務；忽略 `archive\codex-brief-*.md`（已取代）。  
-11. 不要安裝或執行 vercel-optimize；不要混入 hallmark。  
-12. 已接受的 LevelIndex／版面不要重做視覺大改。
-
-## 本輪順序
-
-1. 照片配線與 25 張授權圖  
-2. 繁中名稱（只按 `photos\chinese-names.json`）  
-3. 合併 `data\` 官方連結進全目錄 478 場詳情頁（地圖／雪況／門票）
-
-詳細驗收與覆蓋數字見 `BRIEF.md` 與 `docs\COVERAGE.md`。
+## 必須遵守的專案規則
+1. **零猜測官方資料**：雪道名、門票、交通、住宿、Live Cam 只採官方來源（存於 `data/official-course-names.json`、`data/enriched-links.json` 等）；官網未列雪道名一律寫「官方未有列出雪道名」。
+2. **禁止內部字詞**：全站不可出現「已核實」「待確認」「478 雪場」「開放日」或任何寫作備註與缺字斷句（`、、`）。
+3. **合法素材**：官方雪道圖 PDF 只外連不下載；照片只用已授權 Wikimedia Commons 並於詳情頁及 `/sources/` 保留署名。
+4. **每次更新標準流程**：
+   - 修改 `scripts/build-site.ps1`（必須以 **UTF-8 BOM** 儲存）→ 執行建置（自動同步 `llms.txt`、`llms-full.txt`、JSON-LD、`sitemap.xml`、`robots.txt`）→ 執行 `scripts/verify-site.ps1` 全數通過 → `git commit` & `git push origin main`（Vercel 自動部署）。
+5. **追蹤與驗證**：全站 `<head>` 緊接後方維持單一 Google 代碼 `GTM-MW2BQGHM`（連 `G-DSRLNBKLKN`），根目錄保留 `google19a52ab076f9e967.html`（已自 `sitemap.xml` 排除）。
