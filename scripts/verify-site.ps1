@@ -6,7 +6,7 @@ function Assert($cond, $msg) {
   else { Write-Output "[FAIL] $msg"; $script:fails += $msg }
 }
 
-$allHtml = Get-ChildItem -Path $Root -Recurse -Filter "*.html"
+$allHtml = Get-ChildItem -Path $Root -Recurse -Filter "*.html" | Where-Object { $_.Name -notmatch '^google[a-f0-9]+\.html$' }
 Assert ($allHtml.Count -eq 392) "Total static bilingual HTML pages (177 curated photo resorts x2 + core/region/level pages): $($allHtml.Count)"
 Assert (($allHtml | Select-String -Pattern "_next/|react-dom|__NEXT_DATA__").Count -eq 0) "Zero React/Next.js references"
 

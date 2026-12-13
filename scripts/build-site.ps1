@@ -691,6 +691,7 @@ function Render-Layout($title, $desc, $lang, $canonPath, $activeNav, $bodyHtml) 
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="EvgDUlulxyGEvFQEnFJWmRX-XztRpxKreMt7hfT5-U4" />
   <title>$(Esc $title)｜$(Esc $brandName)</title>
   <meta name="description" content="$(Esc $desc)" />
   <link rel="canonical" href="$(Esc $canonAbs)" />
@@ -1265,8 +1266,8 @@ foreach ($fs in $fullSections) {
 }
 [System.IO.File]::WriteAllText((Join-Path $Root "llms-full.txt"), $sbFull.ToString(), $Utf8NoBom)
 
-# Generate sitemap.xml (all HTML pages + llms.txt + llms-full.txt)
-$allHtmlFiles = Get-ChildItem -Path $Root -Recurse -Filter "*.html" | Sort-Object FullName
+# Generate sitemap.xml (all site HTML pages excluding Google verification files + llms.txt + llms-full.txt)
+$allHtmlFiles = Get-ChildItem -Path $Root -Recurse -Filter "*.html" | Where-Object { $_.Name -notmatch '^google[a-f0-9]+\.html$' } | Sort-Object FullName
 $sbMap = [System.Text.StringBuilder]::new()
 [void]$sbMap.AppendLine('<?xml version="1.0" encoding="UTF-8"?>')
 [void]$sbMap.AppendLine('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')
