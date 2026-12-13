@@ -342,10 +342,15 @@
   document.body.appendChild(topBtn);
   window.addEventListener("scroll", function () { topBtn.classList.toggle("is-visible", window.scrollY > 360); }, { passive: true });
 
-  // 7. GA4 Custom Event Tracking (safe no-op if gtag is not loaded)
+  // 7. GTM / GA4 Custom Event Tracking (safe no-op if gtag/dataLayer is not loaded)
   function trackEvent(name, params) {
+    var payload = params || {};
     if (typeof window.gtag === "function") {
-      window.gtag("event", name, params || {});
+      window.gtag("event", name, payload);
+    } else if (Array.isArray(window.dataLayer)) {
+      var obj = { event: name };
+      for (var k in payload) { if (Object.prototype.hasOwnProperty.call(payload, k)) obj[k] = payload[k]; }
+      window.dataLayer.push(obj);
     }
   }
   document.addEventListener("click", function (ev) {
