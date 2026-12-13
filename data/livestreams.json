@@ -1,0 +1,219 @@
+{
+ "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+ "items": [
+  {
+   "resort_name_ja": "猪苗代スキー場",
+   "resort_name_en": "Inawashiro Ski Area",
+   "livestream_url": "https://www.inawashiro-ski.com/livecamera/",
+   "source_name": "絶景・猪苗代スキー場 公式ライブカメラ",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://www.inawashiro-ski.com/livecamera/"
+  },
+  {
+   "resort_name_ja": "つがいけマウンテンリゾート（栂池）",
+   "resort_name_en": "Tsugaike Mountain Resort",
+   "livestream_url": "https://www.tsugaike.gr.jp/livecamera",
+   "source_name": "公式 白馬つがいけマウンテンリゾート ライブカメラ",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Page exists; content is relatively short / may be media-heavy.",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://www.tsugaike.gr.jp/livecamera"
+  },
+  {
+   "resort_name_ja": "野沢温泉スキー場",
+   "resort_name_en": "Nozawa Onsen Snow Resort",
+   "livestream_url": "https://nozawaski.com/winter/course/livecam_map/",
+   "source_name": "野沢温泉スキー場 公式 ライブカメラマップ",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://nozawaski.com/winter/course/livecam_map/",
+   "language": "ja"
+  },
+  {
+   "resort_name_ja": "野沢温泉スキー場",
+   "resort_name_en": "Nozawa Onsen Snow Resort",
+   "livestream_url": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
+   "source_name": "Nozawa Onsen official English live cams (URL path has official typo “moutain”)",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Use this exact path (livecams, no hyphen). The hyphenated /live-cams/ redirected to the English homepage on this date and must not be used as a camera entry.",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
+   "language": "en"
+  },
+  {
+   "resort_name_ja": "白馬八方尾根スキー場",
+   "resort_name_en": "Hakuba Happo-One Snow Resort",
+   "livestream_url": "https://www.happo-one.jp/en/gelande/livecamera",
+   "source_name": "Hakuba Happo-One official English live camera",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://www.happo-one.jp/en/gelande/livecamera"
+  },
+  {
+   "resort_name_ja": "グランヒラフ（ニセコ東急グラン・ヒラフ）",
+   "resort_name_en": "Niseko Tokyu Grand HIRAFU",
+   "livestream_url": "https://en.grand-hirafu.jp/livecam/",
+   "source_name": "Niseko Tokyu Grand HIRAFU official Live Camera",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Official title: Live Camera | Niseko Tokyu Grand HIRAFU[Official].",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://en.grand-hirafu.jp/livecam/"
+  },
+  {
+   "resort_name_ja": "ニセコユナイテッド",
+   "resort_name_en": "Niseko United",
+   "livestream_url": "https://www.niseko.ne.jp/en/livecamera/",
+   "source_name": "Niseko United official live camera",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Official area portal camera page (linked from the official lift-pass guide). Complements the Grand Hirafu official cam.",
+   "kind": "official_area_webcam_page",
+   "source_url": "https://www.niseko.ne.jp/en/livecamera/"
+  },
+  {
+   "resort_name_ja": "ルスツリゾート",
+   "resort_name_en": "Rusutsu Resort",
+   "livestream_url": "https://rusutsu.com/en/live-mountain-cams/",
+   "source_name": "Rusutsu Resort official Live Mountain Cams",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Official title: Live Mountain Cams - Rusutsu Resort Hokkaido Japan.",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://rusutsu.com/en/live-mountain-cams/"
+  },
+  {
+   "resort_name_ja": "安比高原スキー場",
+   "resort_name_en": "APPI ALL SEASON RESORT / Appi Kogen",
+   "livestream_url": "https://www.appi.co.jp/live_camera/",
+   "source_name": "APPI 公式ライブカメラ",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Linked from the official APPI homepage.",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://www.appi.co.jp/live_camera/"
+  },
+  {
+   "resort_name_ja": "蔵王温泉スキー場",
+   "resort_name_en": "Zao Onsen Ski Area",
+   "livestream_url": "https://zaomountainresort.com/live-camera-ski/",
+   "source_name": "蔵王温泉マウンテン＆スノーリゾート 公式 live-camera-ski",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Official page exists; extracted text is short (likely media/JS heavy). Also see companion URL livecamera/.",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://zaomountainresort.com/live-camera-ski/"
+  },
+  {
+   "resort_name_ja": "蔵王温泉スキー場",
+   "resort_name_en": "Zao Onsen Ski Area",
+   "livestream_url": "https://zaomountainresort.com/livecamera/",
+   "source_name": "蔵王温泉マウンテン＆スノーリゾート 公式ライブカメラ",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Official companion camera URL from the official site navigation. Page exists; extracted text is short.",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://zaomountainresort.com/livecamera/"
+  },
+  {
+   "resort_name_ja": "キロロリゾート",
+   "resort_name_en": "Kiroro Ski Resort",
+   "livestream_url": "https://www.kiroro.co.jp/livecamera/",
+   "source_name": "Kiroro official live camera",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Linked from the official English homepage; HEAD/GET effective URL stays on /livecamera/.",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://www.kiroro.co.jp/livecamera/"
+  },
+  {
+   "resort_name_ja": "新富良野プリンスホテル（富良野スキー場エリア）",
+   "resort_name_en": "Shin Furano Prince Hotel (Furano area)",
+   "livestream_url": "https://www.princehotels.com/shinfurano/experience/check-our-hotel-24-7-with-our-360-live-camera/",
+   "source_name": "Shin Furano Prince Hotel official 360° live camera",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Official hotel 24/7 360° camera, NOT a slope / piste livestream. Do not present as a snow-report cam.",
+   "kind": "official_hotel_360_camera_not_slope",
+   "source_url": "https://www.princehotels.com/shinfurano/experience/check-our-hotel-24-7-with-our-360-live-camera/"
+  },
+  {
+   "resort_name_ja": "エイブル白馬五竜スキー場",
+   "resort_name_en": "ABLE Hakuba GORYU",
+   "livestream_url": "https://www.hakubagoryu.jp/en/live-camera/",
+   "source_name": "ABLE Hakuba Goryu official live camera",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Official URL linked from the official English site; HEAD/GET stays on this path.",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://www.hakubagoryu.jp/en/live-camera/"
+  },
+  {
+   "resort_name_ja": "石打丸山スキー場",
+   "resort_name_en": "Ishiuchi Maruyama",
+   "livestream_url": "https://ishiuchi.or.jp/winter/livecamera/",
+   "source_name": "石打丸山スキー場公式ライブカメラ",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Linked from the official winter homepage.",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://ishiuchi.or.jp/winter/livecamera/"
+  },
+  {
+   "resort_name_ja": "丸沼高原スキー場",
+   "resort_name_en": "Marunuma Kogen",
+   "livestream_url": "https://www.marunuma.jp/winter/live/",
+   "source_name": "丸沼高原公式ライブ",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Linked from the official winter homepage.",
+   "kind": "official_resort_webcam_page",
+   "source_url": "https://www.marunuma.jp/winter/live/"
+  }
+ ],
+ "empty_or_excluded": [
+  {
+   "resort_name_ja": "ガーラ湯沢スキー場",
+   "resort_name_en": "GALA Yuzawa",
+   "livestream_url": "",
+   "source_name": "ガーラ湯沢公式サイト（確認結果）",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "404",
+   "http_note": "Official winter/home navigation still links to https://gala.co.jp/livecam/ and /livecam/?wovn=en, but both returned HTTP 404 on 2026-11-29, as did https://gala.co.jp/winter/livecam/. A working official page exists at https://gala.co.jp/summer/livecam/ but that is GALA Summer Park, not a winter slope cam. Leave the winter livestream field empty and do not show a broken button. Do not use the summer page as a winter piste cam.",
+   "kind": "none_found_winter",
+   "source_url": "https://gala.co.jp/winter/"
+  },
+  {
+   "resort_name_ja": "軽井沢プリンスホテルスキー場",
+   "resort_name_en": "Karuizawa Prince Hotel Ski Resort",
+   "livestream_url": "",
+   "source_name": "Prince Snow Resorts Karuizawa official site (no official webcam page found)",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "",
+   "http_note": "No official livestream / webcam page was found on the official Prince Karuizawa ski site in this pass. Leave empty.",
+   "kind": "none_found",
+   "source_url": "https://www.princehotels.com/en/ski/karuizawa/"
+  },
+  {
+   "resort_name_ja": "赤倉温泉スキー場",
+   "resort_name_en": "Akakura Onsen Ski Area (Myoko)",
+   "livestream_url": "",
+   "source_name": "赤倉温泉スキー場 公式（現為早割シーズンパス特設サイト）",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "http_status": "200",
+   "http_note": "Official domain https://akakura-ski.com/ currently serves an early-bird season-pass microsite. No official course, rental, school, or webcam page was found in this pass. Leave empty; do not invent a camera.",
+   "kind": "none_found",
+   "source_url": "https://akakura-ski.com/"
+  }
+ ],
+ "disclaimer": "These are official live-view / webcam page links, not a live snow-condition API. The official livestream is authoritative for what the camera shows; cameras may be switched off, delayed, or affected by weather or darkness. JapanSnowWatch and other third-party aggregators were not used as livestream sources."
+}

@@ -1,0 +1,32 @@
+# 雪程日本 / Yukimichi Japan
+
+> 專為初級與中級滑雪者打造的繁體中文／英文雙語日本滑雪場指南，精選 177 個實景日本雪場，直接提供官方具名初／中級雪道、141 個雪場即時雪況與 7 日降雪、48 個官方 Live Cam、雪道地圖、區域通票、交通與住宿官方入口。
+
+## Site Identity
+- Name: 雪程日本 / Yukimichi Japan
+- Type: Bilingual Japan Ski Resort Atlas & Snow Conditions Guide (Static Web Guide)
+- Coverage & Audience: 177 photo-featured ski resorts across 8 regions of Japan, built for Hong Kong, Taiwan, and international skiers
+- Languages: Traditional Chinese (zh-Hant) and English (en)
+- Official Website: https://japan-ski-guide-html.vercel.app/
+- Repository: https://github.com/ligloria1992-cyber/japan-ski-guide-html
+
+## Key USPs
+- **177 curated photo resorts** with licensed mountain photography and zero empty placeholder pages.
+- **Official named beginner & intermediate runs** verified strictly from official resort websites/trail maps (51 beginner resorts, 50 intermediate resorts; resorts without published text trail lists clearly state "官方未有列出雪道名").
+- **Live Open-Meteo snow telemetry** across 141 Japan ski resorts (current temperature, snow depth, today's snowfall, and 7-day snowfall) with instant region, skill-level, and Live Cam filters.
+- **48 verified official Live Cam links** plus direct official links to snow status, trail maps, lift tickets, access, and lodging under every resort.
+- **Verified 2026–27 official multi-resort Area Passes** (Hakuba Valley, Niseko United, YUZAWA SNOW LINK, ELEVEN+) with exact coverage notes and window rates.
+
+## Key Pages (Traditional Chinese)
+- [雪程日本首頁](https://japan-ski-guide-html.vercel.app/): 三欄式日本雪場即時篩選器、精選 9 大雪場、按 8 大地域探索及常見問題。
+- [日本雪場總覽（177 場）](https://japan-ski-guide-html.vercel.app/resorts/): 按關鍵字、初／中／高級程度、有 Live Cam 與地區即時篩選 177 個實景雪場，每張卡片直接顯示官方初級與中級雪道名稱。
+- [睇雪況與 Live Cam（141 場）](https://japan-ski-guide-html.vercel.app/snow/): 即時顯示氣溫、積雪深度、今日降雪與 7 日降雪，支援按雪深／降雪量排序，並附地圖、交通、住宿與官方 Live Cam 入口。
+- [初級日本雪場與官方雪道推薦（51 場）](https://japan-ski-guide-html.vercel.app/levels/beginner/): 收錄全部具官方具名初級雪道的 51 個實景雪場，附坡度參考與實景照片。
+- [中級日本雪場與官方雪道推薦（50 場）](https://japan-ski-guide-html.vercel.app/levels/intermediate/): 收錄全部具官方具名中級雪道的 50 個實景雪場，附滑道清單與實景照片。
+- [日本官方區域通票總覽（2026–27）](https://japan-ski-guide-html.vercel.app/passes/): 白馬山谷、二世谷聯合、YUZAWA SNOW LINK 三山共通券與湯澤・南魚沼 ELEVEN+ 覆蓋範圍與官方示例票價。
+
+## Key Pages (English)
+- [Yukimichi Japan Home](https://japan-ski-guide-html.vercel.app/en/): 3-field Japan ski resort finder, featured resorts, regional explorer, and FAQ in English.
+- [Japan Ski Resorts Directory (177 Resorts)](https://japan-ski-guide-html.vercel.app/en/resorts/): Filter 177 photo-featured ski resorts by keyword, skill level, Live Cam, and region with official beginner & intermediate trail names on every card.
+- [Japan Snow Conditions & Live Cams (141 Resorts)](https://japan-ski-guide-html.vercel.app/en/snow/): Live Open-Meteo temperature, snow depth, today's snowfall, and 7-day snowfall with Beginner/Intermediate/Live Cam filters.
+- [Official Multi-Resort Area Passes (2026–27)](https://japan-ski-guide-html.vercel.app/en/passes/): Verified coverage rules and example rates for Hakuba Valley, Niseko United, YUZAWA SNOW LINK, and ELEVEN+.

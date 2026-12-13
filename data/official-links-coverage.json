@@ -1,0 +1,41 @@
+{
+  "retrieved_at_hkt": "2026-12-05 (Hong Kong Time, UTC+8)",
+  "previous_pass_retrieved_at_hkt": "2026-12-04 (Hong Kong Time, UTC+8)",
+  "directory_total": 478,
+  "official_website": 189,
+  "official_website_pending": 289,
+  "official_map": 158,
+  "official_map_pending": 320,
+  "official_ticket_page": 156,
+  "official_ticket_page_pending": 322,
+  "dated_official_example_price_on_resort_ticket_page": 102,
+  "dated_official_example_price_on_resort_ticket_page_pending": 376,
+  "dated_official_example_price_including_area_pass_coverage": 113,
+  "dated_official_example_price_including_area_pass_coverage_pending": 365,
+  "official_lift_or_trail_or_snow_status": 96,
+  "official_lift_or_trail_or_snow_status_pending": 382,
+  "fully_complete_five_fields": 59,
+  "group_a_this_pass": {
+    "started": 150,
+    "fully_resolved": 20,
+    "still_missing_at_least_one_field_after_official_site_search": 130,
+    "still_missing_map": 31,
+    "still_missing_ticket_page": 33,
+    "still_missing_dated_price": 87,
+    "still_missing_status": 93
+  },
+  "area_passes_official": 4,
+  "official_map_records": 118,
+  "official_ticket_records": 136,
+  "official_status_records": 81,
+  "before_this_pass_2026_12_04": {
+    "official_website": 189,
+    "official_map": 142,
+    "official_ticket_page": 144,
+    "dated_official_example_price_on_resort_ticket_page": 87,
+    "dated_official_example_price_including_area_pass_coverage": 100,
+    "official_lift_or_trail_or_snow_status": 75,
+    "fully_complete_five_fields": 39
+  },
+  "notes": "Pending (待確認) means this field could not be verified after searching the official site (Group A) or no official site was verified (B/C). Do not invent URLs or prices."
+}

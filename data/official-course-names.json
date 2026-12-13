@@ -1,0 +1,680 @@
+{
+    "retrieved_at_hkt":  "2026-12-13 (UTC+8)",
+    "rule":  "Only official trail names published on official resort websites or official trail maps. Resorts without listed named courses remain empty and display \u0027官方未有列出雪道名\u0027 / \u0027Official trail names not listed\u0027.",
+    "resorts":  {
+                    "gala-yuzawa-mountain-field":  {
+                                                       "beginner_runs":  [
+                                                                             "Edelweiss",
+                                                                             "Melody",
+                                                                             "Swan",
+                                                                             "Barouche"
+                                                                         ],
+                                                       "intermediate_runs":  [
+                                                                                 "Roman Holiday",
+                                                                                 "Broadway",
+                                                                                 "Super Broadway",
+                                                                                 "Grenoble"
+                                                                             ],
+                                                       "source_url":  "https://gala.co.jp/winter/gelande/"
+                                                   },
+                    "hoshino-resorts-tomamu":  {
+                                                   "beginner_runs":  [
+                                                                         "Beginners Choice",
+                                                                         "Silver Bell"
+                                                                     ],
+                                                   "intermediate_runs":  [
+                                                                             "Highway Coaster",
+                                                                             "Exhibition",
+                                                                             "Dragon Ridge",
+                                                                             "Panorama Ridge",
+                                                                             "Venus"
+                                                                         ],
+                                                   "source_url":  "https://www.snowtomamu.jp/winter/ski/ski-slope/"
+                                               },
+                    "aizu-kogen-daikura":  {
+                                               "beginner_runs":  [
+                                                                     "初心者滑道"
+                                                                 ],
+                                               "intermediate_runs":  [
+                                                                         "中央雪道區",
+                                                                         "駒止雪道區",
+                                                                         "駒止尾根滑道"
+                                                                     ],
+                                               "source_url":  "https://daikura.net/skislope"
+                                           },
+                    "maiko-snow-resort":  {
+                                              "beginner_runs":  [
+                                                                    "Maiko Long Run",
+                                                                    "Manjo Shinden Course"
+                                                                ],
+                                              "intermediate_runs":  [
+                                                                        "GinGin Course",
+                                                                        "GuiGui Course",
+                                                                        "Nagamine Slope"
+                                                                    ],
+                                              "source_url":  "https://www.maiko-resort.com/winter/gelande.html"
+                                          },
+                    "tsugaike-mountain-resort":  {
+                                                     "beginner_runs":  [
+                                                                           "Kane-no-Naru-Oka Slope",
+                                                                           "Karinoki Slope",
+                                                                           "Oya-no-Hara Slope"
+                                                                       ],
+                                                     "intermediate_runs":  [
+                                                                               "Hannoki Slope",
+                                                                               "Shirakaba Slope",
+                                                                               "Tsuganomori Slope",
+                                                                               "Maruyama Slope"
+                                                                           ],
+                                                     "source_url":  "https://www.tsugaike.gr.jp/snow/gelande"
+                                                 },
+                    "kiroro-snow-world":  {
+                                              "beginner_runs":  [
+                                                                    "Family Course",
+                                                                    "Gateway Course",
+                                                                    "Nagamine Course 1",
+                                                                    "Asari Course 1-A",
+                                                                    "Yoichi Course 2-A"
+                                                                ],
+                                              "intermediate_runs":  [
+                                                                        "Asari Dynamic",
+                                                                        "Asari Panorama",
+                                                                        "Center A",
+                                                                        "Center B",
+                                                                        "Yoichi Course 1-A"
+                                                                    ],
+                                              "source_url":  "https://www.kiroro.co.jp/ja/guide_map/"
+                                          },
+                    "ryuoo-ski-park":  {
+                                           "beginner_runs":  [
+                                                                 "1.Base 雪道區",
+                                                                 "3.Valley第3雪道區",
+                                                                 "6.A滑道",
+                                                                 "1. Base 雪道區 (初級)"
+                                                             ],
+                                           "intermediate_runs":  [
+                                                                     "3.Mid 雪道區",
+                                                                     "4.Green 雪道區",
+                                                                     "5.Blue 雪道區",
+                                                                     "6.B滑道",
+                                                                     "6.C滑道"
+                                                                 ],
+                                           "source_url":  "https://ryuoo.com/winter/gelande/"
+                                       },
+                    "oku-kannabe":  {
+                                        "beginner_runs":  [
+                                                              "初學者滑道",
+                                                              "家庭滑道"
+                                                          ],
+                                        "intermediate_runs":  [
+
+                                                              ],
+                                        "source_url":  "https://okukan.com/gelande/"
+                                    },
+                    "mountain-field-miyagi-zao-sumikawa-snow-park":  {
+                                                                         "beginner_runs":  [
+                                                                                               "初級者滑道"
+                                                                                           ],
+                                                                         "intermediate_runs":  [
+                                                                                                   "中級者滑道"
+                                                                                               ],
+                                                                         "source_url":  "https://www.zao-sumikawa.jp/slope-info"
+                                                                     },
+                    "sapporo-kokusai":  {
+                                            "beginner_runs":  [
+                                                                  "Forest Trail",
+                                                                  "Marchen Trail"
+                                                              ],
+                                            "intermediate_runs":  [
+                                                                      "Woody Trail",
+                                                                      "Swing Trail",
+                                                                      "Family Trail",
+                                                                      "Echo Trail"
+                                                                  ],
+                                            "source_url":  "https://www.sapporo-kokusai.jp/slopes/"
+                                        },
+                    "fujimi-panorama-resort":  {
+                                                   "beginner_runs":  [
+                                                                         "滑走不可",
+                                                                         "G 初級 家庭雪道區"
+                                                                     ],
+                                                   "intermediate_runs":  [
+                                                                             "滑走不可"
+                                                                         ],
+                                                   "source_url":  "https://www.fujimipanorama.com/snow/course"
+                                               },
+                    "zao-onsen":  {
+                                      "beginner_runs":  [
+                                                            "Uwanodai Slope",
+                                                            "Nakamori Slope",
+                                                            "Utopia Slope"
+                                                        ],
+                                      "intermediate_runs":  [
+                                                                "Juhyogen Course",
+                                                                "Chuo Slope",
+                                                                "Utopia Course",
+                                                                "Kurohime Course"
+                                                            ],
+                                      "source_url":  "https://zaomountainresort.com/course-gelande-infomation/"
+                                  },
+                    "muica-snow-resort":  {
+                                              "beginner_runs":  [
+                                                                    "初級滑道名"
+                                                                ],
+                                              "intermediate_runs":  [
+                                                                        "中級滑道名"
+                                                                    ],
+                                              "source_url":  "https://www.muikamachi.com/ski/course.php"
+                                          },
+                    "hakuba-cortina":  {
+                                           "beginner_runs":  [
+                                                                 "Ikenota Slope",
+                                                                 "Ipponmatsu Course"
+                                                             ],
+                                           "intermediate_runs":  [
+                                                                     "Itadaira Course",
+                                                                     "Itadaira Forest Course",
+                                                                     "Mt. Hieda Forest Course",
+                                                                     "Kamoshika Course"
+                                                                 ],
+                                           "source_url":  "https://www.hgp.co.jp/cortina/ski/"
+                                       },
+                    "hakuba-norikura-onsen":  {
+                                                  "beginner_runs":  [
+                                                                        "Hakunori Family Course",
+                                                                        "Wakaguri Forest Course",
+                                                                        "Wakaguri Central Slope"
+                                                                    ],
+                                                  "intermediate_runs":  [
+                                                                            "Kamoshika Course",
+                                                                            "Highway Course",
+                                                                            "Satomi Ridge Course"
+                                                                        ],
+                                                  "source_url":  "https://www.hakunori.com/guide/"
+                                              },
+                    "niseko-annupuri-kokusai":  {
+                                                    "beginner_runs":  [
+                                                                          "Family Course",
+                                                                          "Paradise Course",
+                                                                          "Junior Course"
+                                                                      ],
+                                                    "intermediate_runs":  [
+                                                                              "Utopia Course",
+                                                                              "Panorama Course",
+                                                                              "S-Ji Course",
+                                                                              "Shirakaba Course"
+                                                                          ],
+                                                    "source_url":  "https://annupuri.info/gelande/"
+                                                },
+                    "geto-kogen":  {
+                                       "beginner_runs":  [
+                                                             "A5 Course",
+                                                             "A6 Course"
+                                                         ],
+                                       "intermediate_runs":  [
+                                                                 "A1 Course",
+                                                                 "A4 Course",
+                                                                 "B1 Course",
+                                                                 "C2 Course",
+                                                                 "C3 Course"
+                                                             ],
+                                       "source_url":  "https://www.getokogen.com/winter/02gelande/index.html"
+                                   },
+                    "karuizawa-prince-hotel":  {
+                                                   "beginner_runs":  [
+                                                                         "Mimatsu Area",
+                                                                         "Family Course",
+                                                                         "West Beginner Slope"
+                                                                     ],
+                                                   "intermediate_runs":  [
+                                                                             "Panorama Course",
+                                                                             "Usagiyama Slope"
+                                                                         ],
+                                                   "source_url":  "https://www.princehotels.com/en/ski/karuizawa/"
+                                               },
+                    "appi":  {
+                                 "beginner_runs":  [
+                                                       "Shirakaba Run",
+                                                       "Sailer Beginner",
+                                                       "Central Beginner"
+                                                   ],
+                                 "intermediate_runs":  [
+                                                           "Yamabato Run",
+                                                           "Hayabusa Run",
+                                                           "Otaka Run",
+                                                           "Sailer Long Run"
+                                                       ],
+                                 "source_url":  "https://www.appi.co.jp/snow-mountain-resort/course/"
+                             },
+                    "ishiuchi-maruyama":  {
+                                              "beginner_runs":  [
+                                                                    "Angel Course",
+                                                                    "Ginza Slope",
+                                                                    "Omaruyama Slope",
+                                                                    "Kitamaruyama Family Slope"
+                                                                ],
+                                              "intermediate_runs":  [
+                                                                        "Dynamic B Course",
+                                                                        "Sailer Course",
+                                                                        "Sunrise Line",
+                                                                        "Gengoro Course",
+                                                                        "Forest Course"
+                                                                    ],
+                                              "source_url":  "https://ishiuchi.or.jp/winter/ski/lift-course/"
+                                          },
+                    "white-resort-hakuba-sanosaka":  {
+                                                         "beginner_runs":  [
+                                                                               "First Ride Zone",
+                                                                               "Paradise Slope",
+                                                                               "Carmen Course",
+                                                                               "Lake View Course"
+                                                                           ],
+                                                         "intermediate_runs":  [
+                                                                                   "Lake Down Course",
+                                                                                   "Paradise Downhill",
+                                                                                   "No. 2 Quad Slope"
+                                                                               ],
+                                                         "source_url":  "https://sanosaka.jp/course/"
+                                                     },
+                    "okutone-snow-park":  {
+                                              "beginner_runs":  [
+                                                                    "向山雪道區",
+                                                                    "万治平雪道區",
+                                                                    "林道連絡路"
+                                                                ],
+                                              "intermediate_runs":  [
+                                                                        "初中級",
+                                                                        "林間連絡路",
+                                                                        "1,000m"
+                                                                    ],
+                                              "source_url":  "https://okutone.jp/gelande/#todays"
+                                          },
+                    "naeba":  {
+                                  "beginner_runs":  [
+                                                        "Takenokodaira Trail",
+                                                        "Hiuchi Trail",
+                                                        "Trail No. 4",
+                                                        "Trail No. 5",
+                                                        "Waku-Waku Trail"
+                                                    ],
+                                  "intermediate_runs":  [
+                                                            "Takenokoyama Skyline Trail",
+                                                            "Women\u0027s Riesen Slalom Trail",
+                                                            "High-Speed Lift No. 4 Trail",
+                                                            "Trail No. 3"
+                                                        ],
+                                  "source_url":  "https://www.princehotels.com/en/ski/naeba/"
+                              },
+                    "kagura":  {
+                                   "beginner_runs":  [
+                                                         "Tashiro Lake Course",
+                                                         "Mitsumata Family Course"
+                                                     ],
+                                   "intermediate_runs":  [
+                                                             "Kagura Main Trail (F1)",
+                                                             "Panorama Trail (H1)",
+                                                             "Challenge Trail (Y3)",
+                                                             "Sunshine Trail (C1)"
+                                                         ],
+                                   "source_url":  "https://www.princehotels.com/en/ski/kagura/"
+                               },
+                    "kamui-ski-links":  {
+                                            "beginner_runs":  [
+                                                                  "First Timer",
+                                                                  "Center Course",
+                                                                  "Family Course",
+                                                                  "Next Step"
+                                                              ],
+                                            "intermediate_runs":  [
+                                                                      "Gold 3",
+                                                                      "Gold 2",
+                                                                      "Roller Coaster",
+                                                                      "Silky"
+                                                                  ],
+                                            "source_url":  "https://www.kamui-skilinks.com/today/"
+                                        },
+                    "hakuba-iwatake-snow-field":  {
+                                                      "beginner_runs":  [
+                                                                            "South Slope",
+                                                                            "Sunny Valley Course"
+                                                                        ],
+                                                      "intermediate_runs":  [
+                                                                                "Sunny Valley Course",
+                                                                                "View C",
+                                                                                "View D",
+                                                                                "East Slope"
+                                                                            ],
+                                                      "source_url":  "https://iwatake-mountain-resort.com/winter/course_lift"
+                                                  },
+                    "yuzawa-nakazato-snow-resort":  {
+                                                        "beginner_runs":  [
+                                                                              "初級者滑道"
+                                                                          ],
+                                                        "intermediate_runs":  [
+                                                                                  "中級者滑道"
+                                                                              ],
+                                                        "source_url":  "https://www.yuzawa-nakazato.com/winter/gerende/course/"
+                                                    },
+                    "akakura-onsen":  {
+                                          "beginner_runs":  [
+                                                                "Family Gelande",
+                                                                "Elegant Course",
+                                                                "Downhill Chuo Course",
+                                                                "Utopia B Course"
+                                                            ],
+                                          "intermediate_runs":  [
+                                                                    "Alpen Course",
+                                                                    "Panorama Course",
+                                                                    "Slalom Course",
+                                                                    "Utopia A Course"
+                                                                ],
+                                          "source_url":  "https://akakura-ski.com/gelande/"
+                                      },
+                    "sapporo-teine":  {
+                                          "beginner_runs":  [
+                                                                "Shirakaba Sun Shine",
+                                                                "Shirakaba Sun Rise",
+                                                                "Seikadai Ocean Stream"
+                                                            ],
+                                          "intermediate_runs":  [
+                                                                    "Rainbow Course",
+                                                                    "City View Cruise",
+                                                                    "City View Panorama",
+                                                                    "Paradise Course"
+                                                                ],
+                                          "source_url":  "https://sapporo-teine.com/snow/course"
+                                      },
+                    "shizukuishi":  {
+                                        "beginner_runs":  [
+                                                              "Family Slopes",
+                                                              "Paradise Trail",
+                                                              "Crystal Trail"
+                                                          ],
+                                        "intermediate_runs":  [
+                                                                  "Downhill Trail",
+                                                                  "Prince Panorama Trail",
+                                                                  "Romance Trail",
+                                                                  "Sunshine Trail"
+                                                              ],
+                                        "source_url":  "https://www.princehotels.com/en/ski/shizukuishi/"
+                                    },
+                    "adatara-kogen":  {
+                                          "beginner_runs":  [
+
+                                                            ],
+                                          "intermediate_runs":  [
+                                                                    "初-中級"
+                                                                ],
+                                          "source_url":  "https://www.adatara-resort.com/ski/guide/index.html"
+                                      },
+                    "able-hakuba-goryu":  {
+                                              "beginner_runs":  [
+                                                                    "Toomi Slope",
+                                                                    "Family Land Iimori",
+                                                                    "Soft Cream Course",
+                                                                    "Merry Land Course"
+                                                                ],
+                                              "intermediate_runs":  [
+                                                                        "Grand Prix Course",
+                                                                        "Panorama Course",
+                                                                        "Sunnyway Course",
+                                                                        "Powder Snow Course"
+                                                                    ],
+                                              "source_url":  "https://www.hakubagoryu.jp/en/ski-en/gelande/course-map/"
+                                          },
+                    "niseko-hanazono-resort":  {
+                                                   "beginner_runs":  [
+                                                                         "Juicy Fruit",
+                                                                         "Silver Dream",
+                                                                         "Mango Salad"
+                                                                     ],
+                                                   "intermediate_runs":  [
+                                                                             "Crystal Garden",
+                                                                             "Stairway to Heaven",
+                                                                             "Colly\u0027s Folly",
+                                                                             "Parallel"
+                                                                         ],
+                                                   "source_url":  "https://hanazononiseko.com/ja/winter/resort/maps"
+                                               },
+                    "megahira-onsen-megahira":  {
+                                                    "beginner_runs":  [
+                                                                          "初級 1000林間",
+                                                                          "滑走不可",
+                                                                          "初級 800林間",
+                                                                          "初級 700林間",
+                                                                          "初級 家庭雪道區"
+                                                                      ],
+                                                    "intermediate_runs":  [
+                                                                              "滑走不可"
+                                                                          ],
+                                                    "source_url":  "https://www.megahira.co.jp/ski/map/"
+                                                },
+                    "pippu":  {
+                                  "beginner_runs":  [
+                                                        "Beginner course"
+                                                    ],
+                                  "intermediate_runs":  [
+                                                            "Intermediate course"
+                                                        ],
+                                  "source_url":  "https://www.town.pippu.hokkaido.jp/ski/course.html"
+                              },
+                    "amihari-onsen":  {
+                                          "beginner_runs":  [
+                                                                "Futago Forest Course",
+                                                                "Shirakaba Slope",
+                                                                "Karamatsu Slope",
+                                                                "Family Slope"
+                                                            ],
+                                          "intermediate_runs":  [
+                                                                    "Futago Course",
+                                                                    "Todomatsu Slope",
+                                                                    "Mizunara Slope"
+                                                                ],
+                                          "source_url":  "https://qkamura.or.jp/iwate/ski/"
+                                      },
+                    "yonezawa":  {
+                                     "beginner_runs":  [
+                                                           "（1）初級",
+                                                           "（3）初級",
+                                                           "（8）初級"
+                                                       ],
+                                     "intermediate_runs":  [
+                                                               "（4）中級",
+                                                               "（5）中級",
+                                                               "（6）中級",
+                                                               "（7）中級"
+                                                           ],
+                                     "source_url":  "https://www.yonezawa-ski.co.jp/course.html"
+                                 },
+                    "iwate-kogen-snow-park":  {
+                                                  "beginner_runs":  [
+                                                                        "W2 Course",
+                                                                        "W4 Course"
+                                                                    ],
+                                                  "intermediate_runs":  [
+                                                                            "W1 Course",
+                                                                            "W3 Course",
+                                                                            "E2 Course"
+                                                                        ],
+                                                  "source_url":  "https://iwatekogen.jp/gelande/"
+                                              },
+                    "madarao-mountain-resort":  {
+                                                    "beginner_runs":  [
+                                                                          "Champion Course",
+                                                                          "Shirakaba Course",
+                                                                          "Family Line"
+                                                                      ],
+                                                    "intermediate_runs":  [
+                                                                              "Giant Course",
+                                                                              "Crystal Course",
+                                                                              "Powder Wave",
+                                                                              "Powder Line"
+                                                                          ],
+                                                    "source_url":  "https://www.madarao.jp/en/course"
+                                                },
+                    "tateyama-sanroku":  {
+                                             "beginner_runs":  [
+                                                                   "500ｍ"
+                                                               ],
+                                             "intermediate_runs":  [
+                                                                       "1,400m"
+                                                                   ],
+                                             "source_url":  "https://www.tateyama36.co.jp/course"
+                                         },
+                    "gunma-minakami-hodaigi":  {
+                                                   "beginner_runs":  [
+                                                                         "No. 2 Link",
+                                                                         "No. 1 Link",
+                                                                         "No. 2 East",
+                                                                         "No.2 West",
+                                                                         "Family",
+                                                                         "Tampopo"
+                                                                     ],
+                                                   "intermediate_runs":  [
+                                                                             "Shirakaba",
+                                                                             "No. 9",
+                                                                             "Nandaira",
+                                                                             "No. 10",
+                                                                             "No. 5",
+                                                                             "Panorama"
+                                                                         ],
+                                                   "source_url":  "https://en.hodaigi.jp/slope-guide/"
+                                               },
+                    "niseko-village-ski-resort":  {
+                                                      "beginner_runs":  [
+                                                                            "Country Road",
+                                                                            "Banzai Chair Slope",
+                                                                            "Community Chair Slope"
+                                                                        ],
+                                                      "intermediate_runs":  [
+                                                                                "Superstition",
+                                                                                "Joyshin",
+                                                                                "Dabesa",
+                                                                                "Junkyard"
+                                                                            ],
+                                                      "source_url":  "https://www.niseko-village.com/ja/trail-map/"
+                                                  },
+                    "togakushi":  {
+                                      "beginner_runs":  [
+                                                            "林間滑道（初級者） 最大斜度10°/ 平均斜度8°/ 距離800m"
+                                                        ],
+                                      "intermediate_runs":  [
+                                                                "高妻滑道（中級者） 最大斜度27°/ 平均斜度18°/ 距離600m",
+                                                                "全景滑道（中級者） 最大斜度18°/ 平均斜度15°/ 距離340m"
+                                                            ],
+                                      "source_url":  "https://www.togakusi.com/ski/course/"
+                                  },
+                    "shirakabako-royal-hill":  {
+                                                   "beginner_runs":  [
+                                                                         "家庭滑道",
+                                                                         "Park 1"
+                                                                     ],
+                                                   "intermediate_runs":  [
+                                                                             "雷鳥滑道"
+                                                                         ],
+                                                   "source_url":  "https://royalhill.co.jp/gelande"
+                                               },
+                    "sugadaira-kogen-snow-resort":  {
+                                                        "beginner_runs":  [
+                                                                              "大松山新富士見",
+                                                                              "大松山 連絡路",
+                                                                              "天狗林間",
+                                                                              "白金初級",
+                                                                              "初級①",
+                                                                              "初級②"
+                                                                          ],
+                                                        "intermediate_runs":  [
+                                                                                  "大松山富士見"
+                                                                              ],
+                                                        "source_url":  "https://sugadaira-snowresort.com/condition/"
+                                                    },
+                    "rusutsu-resort":  {
+                                           "beginner_runs":  [
+                                                                 "Family Course",
+                                                                 "White Lover",
+                                                                 "Easy Trail",
+                                                                 "Isola Grand Bypass"
+                                                             ],
+                                           "intermediate_runs":  [
+                                                                     "Bambi",
+                                                                     "Eva",
+                                                                     "East Vivaldi",
+                                                                     "East Tignes",
+                                                                     "Steamboat-A",
+                                                                     "Heavenly View"
+                                                                 ],
+                                           "source_url":  "https://rusutsu.com/en/trail-map/"
+                                       },
+                    "aomori-spring-ski-resort":  {
+                                                     "beginner_runs":  [
+                                                                           "全景滑道"
+                                                                       ],
+                                                     "intermediate_runs":  [
+
+                                                                           ],
+                                                     "source_url":  "https://aomorispring.com/ja/ski/mountain"
+                                                 },
+                    "myoko-suginohara":  {
+                                             "beginner_runs":  [
+                                                                   "Family R Trail",
+                                                                   "Shirakaba Trail",
+                                                                   "Mitahara Connection Trail"
+                                                               ],
+                                             "intermediate_runs":  [
+                                                                       "Panorama Trail",
+                                                                       "Bunanoki Trail",
+                                                                       "Giant Trail"
+                                                                   ],
+                                             "source_url":  "https://www.princehotels.cn/zh-hans/ski/myoko_kogen/"
+                                         },
+                    "nozawa-onsen":  {
+                                         "beginner_runs":  [
+                                                               "Uenotaira Slope",
+                                                               "Paradise Slope",
+                                                               "Hikage Slope",
+                                                               "Nagasaka Slope"
+                                                           ],
+                                         "intermediate_runs":  [
+                                                                   "Yamabiko Course A",
+                                                                   "Yamabiko Course B",
+                                                                   "Yamabiko Course C",
+                                                                   "Karasawa Course"
+                                                               ],
+                                         "source_url":  "https://en.nozawaski.com/"
+                                     },
+                    "ninox-snow-park":  {
+                                            "beginner_runs":  [
+                                                                  "滑道"
+                                                              ],
+                                            "intermediate_runs":  [
+                                                                      "滑道"
+                                                                  ],
+                                            "source_url":  "https://www.ninox.co.jp/course/"
+                                        },
+                    "miyagi-zao-eboshi-resort":  {
+                                                     "beginner_runs":  [
+                                                                           "1 動感滑道",
+                                                                           "4 石子雪道區",
+                                                                           "6 全景滑道",
+                                                                           "8 家庭雪道區"
+                                                                       ],
+                                                     "intermediate_runs":  [
+                                                                               "1 動感滑道1-2",
+                                                                               "中級者",
+                                                                               "9 高原雪道區"
+                                                                           ],
+                                                     "source_url":  "https://eboshi.co.jp/winter/condition/"
+                                                 },
+                    "miyagi-zao-shiroishi":  {
+                                                 "beginner_runs":  [
+                                                                       "7 8",
+                                                                       "家庭滑道"
+                                                                   ],
+                                                 "intermediate_runs":  [
+                                                                           "P滑道",
+                                                                           "A滑道"
+                                                                       ],
+                                                 "source_url":  "https://nposki.com/gerende/"
+                                             }
+                }
+}

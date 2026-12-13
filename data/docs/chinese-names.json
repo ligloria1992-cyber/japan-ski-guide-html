@@ -1,0 +1,181 @@
+{
+  "retrieved_at_hkt": "2026-11-30 (Hong Kong Time, UTC+8)",
+  "rule": "Only official Traditional Chinese names or well-established conventional names. Do not invent or mechanically translate marketing English. If only Japanese or Simplified Chinese is attested, keep the attested form and mark a Traditional Chinese rendering 待確認 when not confident.",
+  "already_in_directory_name_zh_hant_usable_now": [
+    {
+      "slug": "inawashiro",
+      "name_zh_hant": "豬苗代滑雪場"
+    },
+    {
+      "slug": "akakura-onsen",
+      "name_zh_hant": "赤倉溫泉滑雪場"
+    },
+    {
+      "slug": "karuizawa-prince",
+      "name_zh_hant": "輕井澤滑雪場",
+      "kind": "official_zh_hant"
+    },
+    {
+      "slug": "tsugaike",
+      "name_zh_hant": "栂池高原滑雪場"
+    },
+    {
+      "slug": "jigatake",
+      "name_zh_hant": "爺岳滑雪場"
+    },
+    {
+      "slug": "marunuma-kogen",
+      "name_zh_hant": "丸沼高原滑雪場"
+    },
+    {
+      "slug": "niseko-grand-hirafu",
+      "name_zh_hant": "二世谷・比羅夫滑雪場"
+    },
+    {
+      "slug": "zao-onsen",
+      "name_zh_hant": "藏王溫泉滑雪場"
+    },
+    {
+      "slug": "nozawa-onsen",
+      "name_zh_hant": "野澤溫泉滑雪場"
+    },
+    {
+      "slug": "hakuba-sanosaka",
+      "name_zh_hant": "白馬佐野坂滑雪場"
+    },
+    {
+      "slug": "hakuba-goryu",
+      "name_zh_hant": "白馬五龍滑雪場"
+    },
+    {
+      "slug": "meiho",
+      "name_zh_hant": "明寶滑雪場"
+    },
+    {
+      "slug": "takasu-snow-park",
+      "name_zh_hant": "高鷲滑雪場"
+    },
+    {
+      "slug": "furano",
+      "name_zh_hant": "富良野滑雪場",
+      "kind": "official_zh_hant"
+    },
+    {
+      "slug": "tomamu",
+      "name_zh_hant": "星野TOMAMU滑雪場"
+    },
+    {
+      "slug": "gala-yuzawa",
+      "name_zh_hant": "GALA湯澤",
+      "kind": "official_zh_hant"
+    },
+    {
+      "slug": "joetsu-kokusai",
+      "name_zh_hant": "上越國際滑雪場"
+    },
+    {
+      "slug": "happo-one",
+      "name_zh_hant": "白馬八方尾根滑雪場"
+    },
+    {
+      "slug": "hakuba-iwatake",
+      "name_zh_hant": "白馬岩岳滑雪場"
+    },
+    {
+      "slug": "kagura",
+      "name_zh_hant": "神樂滑雪場",
+      "kind": "official_zh_hant"
+    },
+    {
+      "slug": "rusutsu",
+      "name_zh_hant": "留壽都度假村"
+    },
+    {
+      "slug": "appi-kogen",
+      "name_zh_hant": "安比高原滑雪場"
+    },
+    {
+      "slug": "ishiuchi-maruyama",
+      "name_zh_hant": "石打丸山滑雪場"
+    },
+    {
+      "slug": "naeba",
+      "name_zh_hant": "苗場滑雪場",
+      "kind": "official_zh_hant"
+    },
+    {
+      "slug": "sugadaira-kogen",
+      "name_zh_hant": "菅平高原滑雪場"
+    }
+  ],
+  "can_add_now_conventional_place_name": [
+    {
+      "slug": "kawaba",
+      "name_zh_hant": "川場滑雪場",
+      "basis": "官方日文名川場スキー場；川場為地名漢字，用法與既有「丸沼高原滑雪場」相同，不是從英文行銷名硬譯。"
+    },
+    {
+      "slug": "kashimayari",
+      "name_zh_hant": "鹿島槍滑雪場",
+      "basis": "官方日文名含鹿島槍スキー場；鹿島槍為山名。圖源另用舊品牌名 Sun Alpina，中文主標題用鹿島槍即可，不要另造音譯。"
+    },
+    {
+      "slug": "hakuba-norikura-onsen",
+      "name_zh_hant": "白馬乘鞍溫泉滑雪場",
+      "basis": "官方日文名白馬乗鞍温泉スキー場；乘鞍、溫泉為既有繁中用字，與野澤溫泉、赤倉溫泉同一類。"
+    },
+    {
+      "slug": "madarao",
+      "name_zh_hant": "斑尾高原滑雪場",
+      "basis": "官方日文名斑尾高原スキー場；斑尾為地名漢字。"
+    },
+    {
+      "slug": "sahoro",
+      "name_zh_hant": "佐幌度假村",
+      "basis": "サホロリゾート的慣用繁中寫法（佐幌）；主標題可用「佐幌度假村」，日英文作次要標註。"
+    },
+    {
+      "slug": "gransnow-okuibuki",
+      "name_zh_hant": "奧伊吹滑雪場",
+      "basis": "奥伊吹為地名漢字。品牌前綴 GRANSNOW／グランスノー不要自創中文譯名，可保留原文作次要標註。"
+    }
+  ],
+  "pending_zh_hant": [
+    {
+      "slug": "snow-park-yeti",
+      "note": "本輪未核實官方繁中譯名。主標題可用官方日文「スノーパークイエティ」或英文 Snow Park Yeti，並加「以下為官方名稱」。不要自創「雪人樂園」等。"
+    },
+    {
+      "slug": "nekoma-mountain",
+      "note": "現名為星野度假村 NEKOMA Mountain；舊稱裏磐梯貓魔。貓魔是山名讀法，但本輪未核實單一官方繁中標題，標待確認。主標題可保留 NEKOMA／官方日文，次行註舊稱。"
+    },
+    {
+      "slug": "hakuba47",
+      "note": "品牌名 Hakuba47／白馬47 可保留；不要發明更長的中文行銷名。"
+    },
+    {
+      "slug": "tangram",
+      "note": "タングラムスキーサーカス 未核實慣用繁中譯。不要自創「唐格拉姆」。"
+    },
+    {
+      "slug": "hunter-mountain-shiobara",
+      "note": "塩原／鹽原是地名，可寫。Hunter Mountain 是品牌，本輪不把「獵人山」寫成已核實譯名。主標題可作「鹽原 Hunter Mountain 滑雪場」或保留官方名並標待確認。"
+    },
+    {
+      "slug": "jam-fukui-katsuyama",
+      "note": "勝山是地名。Ski Jam／スキージャム是品牌，本輪不自創「滑雪果醬」等譯名。"
+    },
+    {
+      "slug": "shiga-kogen-central",
+      "note": "「志賀高原」已是慣用繁中；「中央エリア」的中文（中央區／中央範圍）待確認。不要只用「志賀高原」冒充已核實的中央區專名。"
+    },
+    {
+      "slug": "hakuba-cortina",
+      "note": "Cortina／コルチナ為品牌／意大利地名，本輪不把「科爾蒂納」寫成已核實譯名。主標題可保留白馬コルチナ或 Hakuba Cortina。"
+    },
+    {
+      "slug": "kiroro",
+      "note": "不要自創「喜樂樂」。主標題保留キロロ／KIRORO，標待確認。"
+    }
+  ]
+}

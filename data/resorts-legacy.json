@@ -1,0 +1,2103 @@
+[
+  {
+    "slug": "inawashiro",
+    "ja": "猪苗代スキー場",
+    "en": "Inawashiro Ski Resort",
+    "region": "東北",
+    "prefecture": "福島縣",
+    "town": "豬苗代町",
+    "beginnerFriendly": true,
+    "intermediateFriendly": false,
+    "beginnerReason": "50% 初級；列入初級建議",
+    "intermediateReason": "中級道約35%；可作初中級銜接，但不列為中級友善首選。",
+    "courses": "18 條",
+    "difficulty": "初級 50%／中級 35%／高級 15%",
+    "lifts": "9",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "JR 猪苗代站搭免費接駁約20分鐘；JNTO 2025年11月資料另列郡山站約80分鐘免費接駁。當季班次待確認。",
+    "school": "待確認",
+    "official": "https://www.inawashiro-ski.com/?locale=en",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Inawashiro Ski Resort 官方網站",
+        "url": "https://www.inawashiro-ski.com/?locale=en",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "akakura-onsen",
+    "ja": "赤倉温泉スキー場",
+    "en": "Akakura Onsen Ski Area",
+    "region": "信越",
+    "prefecture": "新潟縣",
+    "town": "妙高市",
+    "beginnerFriendly": true,
+    "intermediateFriendly": true,
+    "beginnerReason": "50% 初級；列入初級建議",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "17 條",
+    "difficulty": "初級 50%／中級 40%／高級 10%",
+    "lifts": "14",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "妙高高原站搭免費接駁約8分鐘，或市營巴士約20分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "赤倉 Yodel Snow School（雪場官方列出）；授課語言及當季課程待確認。",
+    "official": "https://akakura-ski.com/english/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Akakura Onsen Ski Area 官方網站",
+        "url": "https://akakura-ski.com/english/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ],
+    "rental": {
+      "name": "KUMADO RENTAL（雪場官方頁列出）",
+      "location": "赤倉溫泉滑雪區；精確位置待確認",
+      "url": "https://akakura-ski.com/english/",
+      "language": "待確認",
+      "source": {
+        "title": "赤倉溫泉：官方英文頁",
+        "url": "https://akakura-ski.com/english/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "租賃名稱",
+          "位置"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "karuizawa-prince",
+    "ja": "軽井沢プリンスホテルスキー場",
+    "en": "Prince Snow Resorts Karuizawa",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "輕井澤町",
+    "beginnerFriendly": true,
+    "intermediateFriendly": false,
+    "beginnerReason": "58% 初級；列入初級建議",
+    "intermediateReason": "中級道約 21%；中級適合度需按實際路線確認。",
+    "courses": "14 條",
+    "difficulty": "初級 58%／中級 21%／高級 21%",
+    "lifts": "8",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "輕井澤站步行約10分鐘，雪場另有免費接駁（Prince Hotels 官方交通頁，檢索 2026-11-27）。",
+    "school": "Karuizawa Ski School、RITMO Snow Academy（Prince 官方列出）；授課語言按當季頁確認。",
+    "official": "https://www.princehotels.com/en/ski/karuizawa/index.html",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Prince Snow Resorts Karuizawa 官方網站",
+        "url": "https://www.princehotels.com/en/ski/karuizawa/index.html",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ],
+    "rental": {
+      "name": "East Rental Ski（官方場內租賃）",
+      "location": "Prince Hotel East 內",
+      "url": "https://www.princehotels.co.jp/ski/karuizawa/winter/info/",
+      "language": "待確認",
+      "source": {
+        "title": "Prince Hotels：租賃資訊",
+        "url": "https://www.princehotels.co.jp/ski/karuizawa/winter/info/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "租賃名稱",
+          "位置"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "tsugaike",
+    "ja": "つがいけマウンテンリゾート",
+    "en": "Tsugaike Mountain Resort",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "小谷村",
+    "beginnerFriendly": true,
+    "intermediateFriendly": false,
+    "beginnerReason": "50% 初級；列入初級建議",
+    "intermediateReason": "中級道約 30%；中級適合度需按實際路線確認。",
+    "courses": "11 條",
+    "difficulty": "初級 50%／中級 30%／高級 20%",
+    "lifts": "1 gondola + 13 chairs",
+    "elevation": "800–1,704 m",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.tsugaike.gr.jp/",
+    "sources": [
+      {
+        "title": "Hakuba Valley：雪場詳情",
+        "url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "以官網當期頁面為準",
+        "fields": [
+          "雪道比例",
+          "路線",
+          "纜車",
+          "海拔",
+          "學校（頁面列出者）"
+        ]
+      },
+      {
+        "title": "Tsugaike Mountain Resort 官方網站",
+        "url": "https://www.tsugaike.gr.jp/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jigatake",
+    "ja": "爺ガ岳スキー場",
+    "en": "Jigatake Ski Area",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "大町市",
+    "beginnerFriendly": true,
+    "intermediateFriendly": false,
+    "beginnerReason": "70% 初級；列入初級建議",
+    "intermediateReason": "中級道約 30%；中級適合度需按實際路線確認。",
+    "courses": "7 條",
+    "difficulty": "初級 70%／中級 30%／高級 0%",
+    "lifts": "4 chairs",
+    "elevation": "940–1,200 m",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "Hakuba Valley 列出英語及中文學校；課程安排按學校當季資料確認。",
+    "official": "http://www.jiigatake.com/",
+    "sources": [
+      {
+        "title": "Hakuba Valley：雪場詳情",
+        "url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "以官網當期頁面為準",
+        "fields": [
+          "雪道比例",
+          "路線",
+          "纜車",
+          "海拔",
+          "學校（頁面列出者）"
+        ]
+      },
+      {
+        "title": "Jigatake Ski Area 官方網站",
+        "url": "http://www.jiigatake.com/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "snow-park-yeti",
+    "ja": "スノーパークイエティ",
+    "en": "Snow Park Yeti",
+    "region": "東海",
+    "prefecture": "靜岡縣",
+    "town": "裾野市",
+    "beginnerFriendly": true,
+    "intermediateFriendly": true,
+    "beginnerReason": "50% 初級；列入初級建議",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "4 條",
+    "difficulty": "初級 50%／中級 40%／高級 10%",
+    "lifts": "3",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "JR 御殿場站巴士約55分鐘；亦有東京新宿方向巴士路線（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://www.yeti-resort.com/en/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Snow Park Yeti 官方網站",
+        "url": "https://www.yeti-resort.com/en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "marunuma-kogen",
+    "ja": "丸沼高原スキー場",
+    "en": "Marunuma Kogen Ski Resort",
+    "region": "關東",
+    "prefecture": "群馬縣",
+    "town": "片品村",
+    "beginnerFriendly": true,
+    "intermediateFriendly": true,
+    "beginnerReason": "45% 初級；列入初級建議",
+    "intermediateReason": "45% 中級；列入中級建議",
+    "courses": "16 條",
+    "difficulty": "初級 45%／中級 45%／高級 10%",
+    "lifts": "8",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "新宿巴士總站乘高速巴士至尾瀨片品道之驛，再轉免費接駁（JNTO 2025年11月資料；用時及班次待確認）。",
+    "school": "待確認",
+    "official": "https://www.marunuma.jp/winter/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Marunuma Kogen Ski Resort 官方網站",
+        "url": "https://www.marunuma.jp/winter/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "niseko-grand-hirafu",
+    "ja": "ニセコ東急 グラン・ヒラフスキー場",
+    "en": "Niseko Tokyu Grand Hirafu",
+    "region": "北海道",
+    "prefecture": "北海道",
+    "town": "俱知安町",
+    "beginnerFriendly": true,
+    "intermediateFriendly": false,
+    "beginnerReason": "41% 初級；列入初級建議",
+    "intermediateReason": "中級道約 27%；中級適合度需按實際路線確認。",
+    "courses": "22 條",
+    "difficulty": "初級 41%／中級 27%／高級 32%",
+    "lifts": "9 (JNTO; regional list: 21)",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "JR 倶知安站乘巴士／的士約15–20分鐘；新千歲機場巴士約210分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://www.grand-hirafu.jp/en/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Niseko Tokyu Grand Hirafu 官方網站",
+        "url": "https://www.grand-hirafu.jp/en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "zao-onsen",
+    "ja": "蔵王温泉スキー場",
+    "en": "ZAO ONSEN Ski Resort",
+    "region": "東北",
+    "prefecture": "山形縣",
+    "town": "山形市",
+    "beginnerFriendly": true,
+    "intermediateFriendly": true,
+    "beginnerReason": "40% 初級；列入初級建議",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "12 (JNTO Tohoku list: 23)",
+    "difficulty": "初級 40%／中級 40%／高級 20%",
+    "lifts": "28",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "山形站巴士約40分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://zaomountainresort.com/ski/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "ZAO ONSEN Ski Resort 官方網站",
+        "url": "https://zaomountainresort.com/ski/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nozawa-onsen",
+    "ja": "野沢温泉スキー場",
+    "en": "Nozawa Onsen Snow Resort",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "野澤溫泉村",
+    "beginnerFriendly": true,
+    "intermediateFriendly": false,
+    "beginnerReason": "40% 初級；列入初級建議",
+    "intermediateReason": "中級道約 30%；中級適合度需按實際路線確認。",
+    "courses": "43 條",
+    "difficulty": "初級 40%／中級 30%／高級 30%",
+    "lifts": "20",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "飯山站巴士至野澤溫泉巴士站約25分鐘，再轉免費接駁約20分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://en.nozawaski.com/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Nozawa Onsen Snow Resort 官方網站",
+        "url": "https://en.nozawaski.com/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hakuba-sanosaka",
+    "ja": "白馬さのさかスキー場",
+    "en": "White Resort Hakuba Sanosaka",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "白馬村",
+    "beginnerFriendly": true,
+    "intermediateFriendly": true,
+    "beginnerReason": "40% 初級；列入初級建議",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "10 條",
+    "difficulty": "初級 40%／中級 40%／高級 20%",
+    "lifts": "4 chairs",
+    "elevation": "740–1,200 m",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "Hakuba Valley 列出英語及中文授課學校；當季課程及語言支援需預約前確認。",
+    "official": "https://sanosaka.jp/",
+    "sources": [
+      {
+        "title": "Hakuba Valley：雪場詳情",
+        "url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "以官網當期頁面為準",
+        "fields": [
+          "雪道比例",
+          "路線",
+          "纜車",
+          "海拔",
+          "學校（頁面列出者）"
+        ]
+      },
+      {
+        "title": "White Resort Hakuba Sanosaka 官方網站",
+        "url": "https://sanosaka.jp/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hakuba-goryu",
+    "ja": "エイブル白馬五竜スキー場",
+    "en": "ABLE Hakuba Goryu",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "白馬村",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 35%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "15 (JNTO: 16)",
+    "difficulty": "初級 35%／中級 40%／高級 25%",
+    "lifts": "1 gondola + 11 chairs (JNTO: 14)",
+    "elevation": "750–1,676 m",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "Hakuba Valley 列出英語及中文學校；另有日語學校，課程及年齡限制按官方頁確認。",
+    "official": "https://www.hakubaescal.com/winter-en/",
+    "sources": [
+      {
+        "title": "Hakuba Valley：雪場詳情",
+        "url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "以官網當期頁面為準",
+        "fields": [
+          "雪道比例",
+          "路線",
+          "纜車",
+          "海拔",
+          "學校（頁面列出者）"
+        ]
+      },
+      {
+        "title": "ABLE Hakuba Goryu 官方網站",
+        "url": "https://www.hakubaescal.com/winter-en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "meiho",
+    "ja": "めいほうスキー場",
+    "en": "Meiho Ski Area",
+    "region": "東海",
+    "prefecture": "岐阜縣",
+    "town": "郡上市",
+    "beginnerFriendly": true,
+    "intermediateFriendly": true,
+    "beginnerReason": "45% 初級；列入初級建議",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "13 條",
+    "difficulty": "初級 45%／中級 40%／高級 15%",
+    "lifts": "5",
+    "elevation": "900–1,600 m",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.meihoski.co.jp/winter/",
+    "sources": [
+      {
+        "title": "隨本次對話提供的研究摘要（「已核實詳情比較」表）",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2026-11-26（摘要記錄日）",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數"
+        ]
+      },
+      {
+        "title": "Meiho Ski Area 官方網站",
+        "url": "https://www.meihoski.co.jp/winter/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "takasu-snow-park",
+    "ja": "高鷲スノーパーク",
+    "en": "Takasu Snow Park",
+    "region": "東海",
+    "prefecture": "岐阜縣",
+    "town": "郡上市",
+    "beginnerFriendly": true,
+    "intermediateFriendly": false,
+    "beginnerReason": "42% 初級；列入初級建議",
+    "intermediateReason": "中級道約 30%；中級適合度需按實際路線確認。",
+    "courses": "13 條",
+    "difficulty": "初級 42%／中級 30%／高級 28%",
+    "lifts": "4",
+    "elevation": "950–1,550 m",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.takasumountains.com/ski/",
+    "sources": [
+      {
+        "title": "隨本次對話提供的研究摘要（「已核實詳情比較」表）",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2026-11-26（摘要記錄日）",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數"
+        ]
+      },
+      {
+        "title": "Takasu Snow Park 官方網站",
+        "url": "https://www.takasumountains.com/ski/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "furano",
+    "ja": "富良野スキー場",
+    "en": "Furano Ski Resort",
+    "region": "北海道",
+    "prefecture": "北海道",
+    "town": "富良野市",
+    "beginnerFriendly": true,
+    "intermediateFriendly": false,
+    "beginnerReason": "比例未公布；附件列明有初學區及多語課程。",
+    "intermediateReason": "中級適合度待確認。",
+    "courses": "官方路線未公布比例",
+    "difficulty": "比例未找到；待確認",
+    "lifts": "待確認",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "富良野官方列有日語、英語、普通話及粵語課程資訊；授課學校、時段與預約以官方當季頁為準。",
+    "official": "https://www.princehotels.com/en/ski/furano/index.html",
+    "sources": [
+      {
+        "title": "隨本次對話提供的研究摘要（「已核實詳情比較」表）",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2026-11-26（摘要記錄日）",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數"
+        ]
+      },
+      {
+        "title": "Furano Ski Resort 官方網站",
+        "url": "https://www.princehotels.com/en/ski/furano/index.html",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tomamu",
+    "ja": "星野リゾート トマムスキー場",
+    "en": "Hoshino Resorts TOMAMU",
+    "region": "北海道",
+    "prefecture": "北海道",
+    "town": "占冠村",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 35%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "45% 中級；列入中級建議",
+    "courses": "29 條",
+    "difficulty": "初級 35%／中級 45%／高級 20%",
+    "lifts": "6",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "JR Tomamu站免費接駁約5分鐘；新千歲機場巴士約120分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://www.snowtomamu.jp/winter/en/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Hoshino Resorts TOMAMU 官方網站",
+        "url": "https://www.snowtomamu.jp/winter/en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gala-yuzawa",
+    "ja": "ガーラ湯沢スキー場",
+    "en": "GALA Yuzawa",
+    "region": "信越",
+    "prefecture": "新潟縣",
+    "town": "湯澤町",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 35%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "45% 中級；列入中級建議",
+    "courses": "16 條",
+    "difficulty": "初級 35%／中級 45%／高級 20%",
+    "lifts": "11",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "GALA 湯澤站與雪場相連；越後湯澤站有免費接駁（JNTO 2025年11月資料；當季班次待確認）。",
+    "school": "官方雪校名單包括多語言學校；語言、課程與預約按當季頁面確認。",
+    "official": "https://gala.co.jp/en/winter/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "GALA Yuzawa 官方網站",
+        "url": "https://gala.co.jp/en/winter/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ],
+    "rental": {
+      "name": "Cowabunga 場內租賃",
+      "location": "GALA Yuzawa 雪場設施內",
+      "url": "https://gala.co.jp/winter/rental/",
+      "language": "待確認",
+      "source": {
+        "title": "GALA Yuzawa：官方租賃",
+        "url": "https://gala.co.jp/winter/rental/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "租賃名稱",
+          "位置"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "joetsu-kokusai",
+    "ja": "上越国際スキー場",
+    "en": "Joetsu Kokusai Ski Resort",
+    "region": "信越",
+    "prefecture": "新潟縣",
+    "town": "南魚沼市",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "50% 中級；列入中級建議",
+    "courses": "22 條",
+    "difficulty": "初級 30%／中級 50%／高級 20%",
+    "lifts": "19",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "JR 上越國際滑雪場前站直連雪場（JNTO 2025年11月資料）。",
+    "school": "待確認",
+    "official": "https://jokokusai.co.jp/ski/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Joetsu Kokusai Ski Resort 官方網站",
+        "url": "https://jokokusai.co.jp/ski/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "happo-one",
+    "ja": "白馬八方尾根スキー場",
+    "en": "Hakuba Happo-One",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "白馬村",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "50% 中級；列入中級建議",
+    "courses": "16 條",
+    "difficulty": "初級 30%／中級 50%／高級 20%",
+    "lifts": "JNTO: 21; Hakuba Valley: 1 gondola + 22 chairs",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "長野站巴士約75分鐘；白馬站乘的士約5分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "Hakuba Valley 列出日語學校及可提供英語、中文的學校；部分語言僅私人課，請核對當季安排。",
+    "official": "https://www.happo-one.jp/en/",
+    "sources": [
+      {
+        "title": "Hakuba Valley：雪場詳情",
+        "url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "以官網當期頁面為準",
+        "fields": [
+          "雪道比例",
+          "路線",
+          "纜車",
+          "海拔",
+          "學校（頁面列出者）"
+        ]
+      },
+      {
+        "title": "Hakuba Happo-One 官方網站",
+        "url": "https://www.happo-one.jp/en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hakuba-iwatake",
+    "ja": "白馬岩岳スノーフィールド",
+    "en": "Hakuba Iwatake Snow Field",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "白馬村",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "50% 中級；列入中級建議",
+    "courses": "13 條",
+    "difficulty": "初級 30%／中級 50%／高級 20%",
+    "lifts": "1 gondola + 8 chairs",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "Hakuba Valley 列有英語及中文／粵語學校；當季課程及名額需確認。",
+    "official": "https://iwatake-mountain-resort.com/",
+    "sources": [
+      {
+        "title": "Hakuba Valley：雪場詳情",
+        "url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "以官網當期頁面為準",
+        "fields": [
+          "雪道比例",
+          "路線",
+          "纜車",
+          "海拔",
+          "學校（頁面列出者）"
+        ]
+      },
+      {
+        "title": "Hakuba Iwatake Snow Field 官方網站",
+        "url": "https://iwatake-mountain-resort.com/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kagura",
+    "ja": "かぐらスキー場",
+    "en": "Prince Snow Resorts Kagura",
+    "region": "信越",
+    "prefecture": "新潟縣",
+    "town": "湯澤町",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 37%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "44% 中級；列入中級建議",
+    "courses": "30 條",
+    "difficulty": "初級 37%／中級 44%／高級 19%",
+    "lifts": "18",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "越後湯澤站巴士約30分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://www.princehotels.com/en/ski/kagura/index.html",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Prince Snow Resorts Kagura 官方網站",
+        "url": "https://www.princehotels.com/en/ski/kagura/index.html",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kawaba",
+    "ja": "川場スキー場",
+    "en": "Kawaba Ski Area",
+    "region": "關東",
+    "prefecture": "群馬縣",
+    "town": "川場村",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "50% 中級；列入中級建議",
+    "courses": "11 條",
+    "difficulty": "初級 30%／中級 50%／高級 20%",
+    "lifts": "5",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.kawaba.co.jp/en/",
+    "sources": [
+      {
+        "title": "隨本次對話提供的研究摘要（「已核實詳情比較」表）",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2026-11-26（摘要記錄日）",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數"
+        ]
+      },
+      {
+        "title": "Kawaba Ski Area 官方網站",
+        "url": "https://www.kawaba.co.jp/en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rusutsu",
+    "ja": "ルスツリゾート",
+    "en": "Rusutsu Resort",
+    "region": "北海道",
+    "prefecture": "北海道",
+    "town": "留壽都村",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "37 條",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "18",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "新千歲機場巴士約120分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://rusutsu.com/en/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Rusutsu Resort 官方網站",
+        "url": "https://rusutsu.com/en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "appi-kogen",
+    "ja": "安比高原スキー場",
+    "en": "APPI Snow Mountain Resort",
+    "region": "東北",
+    "prefecture": "岩手縣",
+    "town": "八幡平市",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "21 條",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "7 (JNTO Tohoku list: 16)",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "盛岡站巴士約60分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://www.appi.co.jp/snow-mountain-resort/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "APPI Snow Mountain Resort 官方網站",
+        "url": "https://www.appi.co.jp/snow-mountain-resort/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ishiuchi-maruyama",
+    "ja": "石打丸山スキー場",
+    "en": "Ishiuchi Maruyama",
+    "region": "信越",
+    "prefecture": "新潟縣",
+    "town": "南魚沼市",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "27 條",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "13",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "越後湯澤站免費接駁約10分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://ishiuchi.or.jp/winter/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Ishiuchi Maruyama 官方網站",
+        "url": "https://ishiuchi.or.jp/winter/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nekoma-mountain",
+    "ja": "星野リゾート ネコマ マウンテン",
+    "en": "Hoshino Resorts NEKOMA Mountain",
+    "region": "東北",
+    "prefecture": "福島縣",
+    "town": "北塩原村",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "33 條",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "13",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://en.nekoma.co.jp/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Hoshino Resorts NEKOMA Mountain 官方網站",
+        "url": "https://en.nekoma.co.jp/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hakuba47",
+    "ja": "Hakuba47マウンテンリゾート",
+    "en": "Hakuba47 Mountain Resort",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "白馬村",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "8 條",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "1 gondola + 6 chairs (JNTO: 5)",
+    "elevation": "820–1,614 m",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.hakuba47.co.jp/winter/en/",
+    "sources": [
+      {
+        "title": "Hakuba Valley：雪場詳情",
+        "url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "以官網當期頁面為準",
+        "fields": [
+          "雪道比例",
+          "路線",
+          "纜車",
+          "海拔",
+          "學校（頁面列出者）"
+        ]
+      },
+      {
+        "title": "Hakuba47 Mountain Resort 官方網站",
+        "url": "https://www.hakuba47.co.jp/winter/en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tangram",
+    "ja": "タングラムスキーサーカス",
+    "en": "Tangram Ski Circus",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "信濃町",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "19 條",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "5",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "飯山站巴士約45分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://www.tangram.jp/ski/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Tangram Ski Circus 官方網站",
+        "url": "https://www.tangram.jp/ski/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hunter-mountain-shiobara",
+    "ja": "ハンターマウンテン塩原スキー場",
+    "en": "Hunter Mountain Shiobara",
+    "region": "關東",
+    "prefecture": "栃木縣",
+    "town": "那須塩原市",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "12 條",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "6",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.hunter.co.jp/",
+    "sources": [
+      {
+        "title": "隨本次對話提供的研究摘要（「已核實詳情比較」表）",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2026-11-26（摘要記錄日）",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數"
+        ]
+      },
+      {
+        "title": "Hunter Mountain Shiobara 官方網站",
+        "url": "https://www.hunter.co.jp/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gransnow-okuibuki",
+    "ja": "グランスノー奥伊吹スキー場",
+    "en": "GRANSNOW Okuibuki",
+    "region": "近畿・西日本",
+    "prefecture": "滋賀縣",
+    "town": "米原市",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "14 條",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "9",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://okuibuki.com/",
+    "sources": [
+      {
+        "title": "隨本次對話提供的研究摘要（「已核實詳情比較」表）",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2026-11-26（摘要記錄日）",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數"
+        ]
+      },
+      {
+        "title": "GRANSNOW Okuibuki 官方網站",
+        "url": "https://okuibuki.com/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jam-fukui-katsuyama",
+    "ja": "JAM福井勝山マウンテンリゾート",
+    "en": "JAM Fukui Katsuyama",
+    "region": "北陸",
+    "prefecture": "福井縣",
+    "town": "勝山市",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "16 條",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "6",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.skijam.jp/",
+    "sources": [
+      {
+        "title": "隨本次對話提供的研究摘要（「已核實詳情比較」表）",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2026-11-26（摘要記錄日）",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數"
+        ]
+      },
+      {
+        "title": "JAM Fukui Katsuyama 官方網站",
+        "url": "https://www.skijam.jp/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shiga-kogen-central",
+    "ja": "志賀高原中央エリア",
+    "en": "SHIGAKOGEN Central Area",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "山之內町",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "33 條",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "34",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "湯田中站巴士約35分鐘；長野站巴士約70分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://shigakogen.co.jp/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "SHIGAKOGEN Central Area 官方網站",
+        "url": "https://shigakogen.co.jp/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kashimayari",
+    "ja": "鹿島槍スキー場 ファミリーパーク",
+    "en": "Kashimayari Family Park",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "大町市",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 33%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "50% 中級；列入中級建議",
+    "courses": "12 條",
+    "difficulty": "初級 33%／中級 50%／高級 17%",
+    "lifts": "5 chairs",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.kashimayari.net/snow/",
+    "sources": [
+      {
+        "title": "Hakuba Valley：雪場詳情",
+        "url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "以官網當期頁面為準",
+        "fields": [
+          "雪道比例",
+          "路線",
+          "纜車",
+          "海拔",
+          "學校（頁面列出者）"
+        ]
+      },
+      {
+        "title": "Kashimayari Family Park 官方網站",
+        "url": "https://www.kashimayari.net/snow/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "naeba",
+    "ja": "苗場スキー場",
+    "en": "Prince Snow Resorts Naeba",
+    "region": "信越",
+    "prefecture": "新潟縣",
+    "town": "湯澤町",
+    "beginnerFriendly": true,
+    "intermediateFriendly": false,
+    "beginnerReason": "42% 初級；列入初級建議",
+    "intermediateReason": "中級道約 25%；中級適合度需按實際路線確認。",
+    "courses": "24 條",
+    "difficulty": "初級 42%／中級 25%／高級 33%",
+    "lifts": "12",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "越後湯澤站巴士約45分鐘，或的士約35分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://www.princehotels.com/en/ski/naeba/index.html",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Prince Snow Resorts Naeba 官方網站",
+        "url": "https://www.princehotels.com/en/ski/naeba/index.html",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hakuba-cortina",
+    "ja": "白馬コルチナスキー場",
+    "en": "Hakuba Cortina",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "小谷村",
+    "beginnerFriendly": true,
+    "intermediateFriendly": false,
+    "beginnerReason": "40% 初級；列入初級建議",
+    "intermediateReason": "中級道約 30%；中級適合度需按實際路線確認。",
+    "courses": "16 條",
+    "difficulty": "初級 40%／中級 30%／高級 30%",
+    "lifts": "6 chairs",
+    "elevation": "872–1,402 m",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.hgp.co.jp/cortina/ski/",
+    "sources": [
+      {
+        "title": "Hakuba Valley：雪場詳情",
+        "url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "以官網當期頁面為準",
+        "fields": [
+          "雪道比例",
+          "路線",
+          "纜車",
+          "海拔",
+          "學校（頁面列出者）"
+        ]
+      },
+      {
+        "title": "Hakuba Cortina 官方網站",
+        "url": "https://www.hgp.co.jp/cortina/ski/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hakuba-norikura-onsen",
+    "ja": "白馬乗鞍温泉スキー場",
+    "en": "Hakuba Norikura Onsen",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "小谷村",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "14 (JNTO: 12)",
+    "difficulty": "初級 30%／中級 40%／高級 30%",
+    "lifts": "9 chairs",
+    "elevation": "800–1,598 m",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.hakunori.com/en/",
+    "sources": [
+      {
+        "title": "Hakuba Valley：雪場詳情",
+        "url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "以官網當期頁面為準",
+        "fields": [
+          "雪道比例",
+          "路線",
+          "纜車",
+          "海拔",
+          "學校（頁面列出者）"
+        ]
+      },
+      {
+        "title": "Hakuba Norikura Onsen 官方網站",
+        "url": "https://www.hakunori.com/en/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sahoro",
+    "ja": "サホロリゾート",
+    "en": "SAHORO Ski Resort",
+    "region": "北海道",
+    "prefecture": "北海道",
+    "town": "新得町",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 25%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "40% 中級；列入中級建議",
+    "courses": "21 條",
+    "difficulty": "初級 25%／中級 40%／高級 35%",
+    "lifts": "8",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "新得站接駁／的士約15–30分鐘；帶廣機場巴士約80分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://sahoro-resort.com/winter/ski?lang=en",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "SAHORO Ski Resort 官方網站",
+        "url": "https://sahoro-resort.com/winter/ski?lang=en",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sugadaira-kogen",
+    "ja": "菅平高原スノーリゾート",
+    "en": "Sugadaira Kogen Snow Resort",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "上田市",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 20%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "60% 中級；列入中級建議",
+    "courses": "60 條",
+    "difficulty": "初級 20%／中級 60%／高級 20%",
+    "lifts": "19",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://sugadaira-snowresort.com/",
+    "sources": [
+      {
+        "title": "隨本次對話提供的研究摘要（「已核實詳情比較」表）",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2026-11-26（摘要記錄日）",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數"
+        ]
+      },
+      {
+        "title": "Sugadaira Kogen Snow Resort 官方網站",
+        "url": "https://sugadaira-snowresort.com/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kiroro",
+    "ja": "キロロスノーワールド",
+    "en": "KIRORO Snow World",
+    "region": "北海道",
+    "prefecture": "北海道",
+    "town": "赤井川村",
+    "beginnerFriendly": false,
+    "intermediateFriendly": true,
+    "beginnerReason": "初級道約 14%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "44% 中級；列入中級建議",
+    "courses": "23 條",
+    "difficulty": "初級 14%／中級 44%／高級 42%",
+    "lifts": "9",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "小樽站乘的士約40分鐘或巴士約75分鐘（JNTO 2025年11月資料；班次待確認）。",
+    "school": "待確認",
+    "official": "https://www.kiroro.co.jp/snowworld/",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "KIRORO Snow World 官方網站",
+        "url": "https://www.kiroro.co.jp/snowworld/",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "madarao",
+    "ja": "斑尾高原スキー場",
+    "en": "Madarao Mountain Resort",
+    "region": "信越",
+    "prefecture": "長野縣",
+    "town": "飯山市",
+    "beginnerFriendly": false,
+    "intermediateFriendly": false,
+    "beginnerReason": "初級道約 30%；初級道比例偏少，不建議作純初學首選。",
+    "intermediateReason": "中級道約 35%；中級適合度需按實際路線確認。",
+    "courses": "32 條",
+    "difficulty": "初級 30%／中級 35%／高級 35%",
+    "lifts": "9",
+    "elevation": "待確認",
+    "season": "待確認（當季日期請看官方公告）",
+    "access": "待確認（檢查官方交通及當季接駁）",
+    "school": "待確認",
+    "official": "https://www.madarao.jp/en",
+    "sources": [
+      {
+        "title": "JNTO《Major Ski Resorts in Japan》",
+        "url": "https://asset.japan.travel/image/upload/v1764663070/pdf/2025_TIC/202512/Major_Ski_Resorts_in_Japan.pdf",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "dataDate": "2025-11",
+        "fields": [
+          "雪道比例",
+          "道數",
+          "纜車數",
+          "雪季計劃",
+          "交通"
+        ]
+      },
+      {
+        "title": "Madarao Mountain Resort 官方網站",
+        "url": "https://www.madarao.jp/en",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "官方網站入口"
+        ]
+      },
+      {
+        "title": "SnowJapan：雪場名錄",
+        "url": "https://www.snowjapan.com/ski-areas-in-japan/search-advanced",
+        "accessed": "2026-11-27（Asia/Hong_Kong）",
+        "fields": [
+          "名稱",
+          "地區、縣市索引"
+        ]
+      }
+    ]
+  }
+]

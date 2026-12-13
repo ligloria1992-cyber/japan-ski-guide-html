@@ -1,0 +1,107 @@
+{
+ "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+ "disclaimer": "This is planning guidance, not a forecast and not a live snow API. Official dates and conditions change with snowfall, wind, and operations. There is no guarantee of snow quality. Always re-check the official snow report / trail status and official webcam of the resort you will visit. The official livestream is authoritative for what the camera shows; cameras may be off, delayed, or weather-affected.",
+ "regional_season_differences": {
+  "text": "Japan’s ski season is not one date for the whole country. In this research set, official 2026–27 opening windows already differ by resort: for example Appi official course guide lists operations from 2026-12-05 (early season) through as late as 2027-05-05; GALA official hours-pricing lists ゲレンデ営業 2026-12-19 to 2027-05-05 (with earlier sightseeing-only gondola dates 2026-12-12 to 12-18 when skiing is not allowed); Inawashiro official business page lists 2026-12-18 to 2027-03-22. Hokkaido destination resorts in official materials often advertise longer springs (Appi, and GALA in Niigata also lists a long official window). Honshu inland and Tohoku dates must be taken resort by resort. Do not turn these examples into a nationwide calendar, and do not use a stale JNTO yen lift-pass band as a current price.",
+  "sources": [
+   {
+    "source_name": "APPI 公式コースガイド（営業期間 2026-27）",
+    "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+   },
+   {
+    "source_name": "ガーラ湯沢公式 営業時間・リフト料金",
+    "source_url": "https://gala.co.jp/winter/hours-pricing/",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+   },
+   {
+    "source_name": "絶景・猪苗代スキー場 営業案内",
+    "source_url": "https://www.inawashiro-ski.com/business/",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+   },
+   {
+    "source_name": "JNTO Major Ski Resorts in Japan (PDF, November 2025)",
+    "source_url": "https://www.japan.travel/en/japan-magazine/major-ski-resorts-in-japan/",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+    "note": "Use only for high-level destination context as printed in Nov 2025; do not treat older price bands as current. File was previously archived for research under the ski-research workspace; quote the official JNTO publication, not a scraped copy on the public site."
+   }
+  ]
+ },
+ "official_season_date_examples": [
+  {
+   "resort": "Inawashiro",
+   "dates": "2026-12-18 to 2027-03-22",
+   "source_url": "https://www.inawashiro-ski.com/business/",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort": "GALA Yuzawa",
+   "dates": "ゲレンデ営業 2026-12-19 to 2027-05-05; 観光営業（ゴンドラ等、滑走不可）2026-12-12 to 2026-12-18",
+   "source_url": "https://gala.co.jp/winter/hours-pricing/",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort": "APPI",
+   "dates": "2026-12-05 to as late as 2027-05-05, with official early / regular / spring / night partitions on the course guide",
+   "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort": "Tsugaike",
+   "dates": "Official gelande data: 滑走可能日～5月7日（積雪状況により変動）; year not fully spelled in the extracted block — confirm the season year on the official page before quoting a calendar year.",
+   "source_url": "https://www.tsugaike.gr.jp/gelande",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  }
+ ],
+ "how_to_check_snow": {
+  "steps": [
+   "Open the official trail / snow-status page of the resort (examples below). Treat open/closed marks and official comments as operational status, not as a promise of powder quality.",
+   "Open the official livestream / webcam page if one exists. This is a live view, not a snow API. If the official camera page 404s or is empty, do not show a broken button.",
+   "Use official condition pages (for example Happo trail conditions) and, for weather context, a clearly labelled public weather source such as tenki.jp. tenki.jp is not a resort snow API.",
+   "Re-check close to the visit date. Early season and spring windows in official calendars are often “as late as” or “depending on snow”."
+  ],
+  "official_status_or_condition_pages": [
+   {
+    "resort": "Grand Hirafu",
+    "url": "https://en.grand-hirafu.jp/snow/status/",
+    "http_status": "200",
+    "source_name": "Grand HIRAFU official snow status",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+   },
+   {
+    "resort": "Happo-One",
+    "url": "https://www.happo-one.jp/en/gelande/condition",
+    "http_status": "200",
+    "source_name": "Happo official trail conditions",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+   },
+   {
+    "resort": "GALA Yuzawa",
+    "url": "https://gala.co.jp/winter/gelande/",
+    "http_status": "200",
+    "source_name": "GALA official gelande / opening status table",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+   },
+   {
+    "resort": "Zao Onsen",
+    "url": "https://zaomountainresort.com/course-gelande-infomation/",
+    "http_status": "200",
+    "source_name": "蔵王温泉公式 コース・ゲレンデ最新状況",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+   },
+   {
+    "resort": "Rusutsu",
+    "url": "https://rusutsu.com/en/lift-and-trail-status/",
+    "http_status": "",
+    "source_name": "Rusutsu official lift and trail status (linked from official English site; confirm HTTP before buttoning)",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+   }
+  ],
+  "weather_source_example": {
+   "name": "tenki.jp",
+   "note": "Public Japanese weather site. Previously used in earlier research as a 2025–26 ski-area weather list (updates ended for that season). Use as weather context only, with retrieval date, not as a live snow-depth API and not as a substitute for official resort reports.",
+   "url": "https://tenki.jp/"
+  }
+ },
+ "site_wording_required": "The website must state clearly that official livestreams and official snow reports are authoritative, that cameras may be closed or affected by weather, and that the site does not provide a live snow API or a guarantee of snow quality."
+}

@@ -1,0 +1,2894 @@
+> Note: llms.txt is the lightweight index with summaries; this llms-full.txt bundles the full cleaned body text of key pages (navigation, scripts, styles, and duplicated footers removed) while preserving exact figures, prices, trail names, and dates.
+
+# 雪程日本 / Yukimichi Japan
+
+> 專為初級與中級滑雪者打造的繁體中文／英文雙語日本滑雪場指南，精選 177 個實景日本雪場，直接提供官方具名初／中級雪道、141 個雪場即時雪況與 7 日降雪、48 個官方 Live Cam、雪道地圖、區域通票、交通與住宿官方入口。
+
+## 首頁 / Home (zh-Hant)
+Source URL: https://japan-ski-guide-html.vercel.app/
+
+日本雪場實景圖鑑 一按篩選程度、睇雪況與 Live Cam
+在首頁直接按地區、初／中／高級程度或關鍵字篩選日本雪場；每個雪場內齊備即時雪況、Live Cam、地圖、門票、交通與住宿。
+初級緩坡（7°–10°）
+中級滑道
+高級急坡（最高 38°）
+📹 有 Live Cam 雪場
+睇雪況 & 雪友回報
+官方區域通票
+攝影：MIKI Yoshihito · Wikimedia Commons 原檔 · CC BY 2.0
+精選日本雪場
+瀏覽全部 177 個實景雪場 →
+北海道 Niseko Tokyu Grand Hirafu Ski Area
+初級 Family Course、Green Course、Kogen, Boyo, Holiday, Sennoki, Konayuki, Shirakaba
+中級 Alpen Course、Center, Furiko, Kokutai, Rinkan, Jumbo
+📹 Live Cam
+詳情 →
+信越 · 長野縣 白馬八方尾根滑雪場
+初級 Shirakaba slope、Sakka slope
+中級 Panorama course、Riesen Slalom / Skyline
+📹 Live Cam
+詳情 →
+北海道 富良野滑雪場
+初級 Kitanomine F1、Furano Zone D1, D2, B1, B2, C1
+中級 A2, H1, K1 and other official Intermediate trails
+📹 Live Cam
+詳情 →
+信越 · 長野縣 栂池高原滑雪場
+初級 Kane-no-Naru-Oka Slope、Karinoki Slope、Oya-no-Hara Slope
+中級 Hannoki Slope、Shirakaba Slope、Tsuganomori Slope
+📹 Live Cam
+詳情 →
+信越 · 長野縣 野澤溫泉滑雪場
+初級 Uenotaira Slope、Paradise Slope、Hikage Slope
+中級 Yamabiko Course A、Yamabiko Course B、Yamabiko Course C
+📹 Live Cam
+詳情 →
+東北 · 山形縣 藏王溫泉滑雪場
+初級 Uwanodai Slope、Nakamori Slope、Utopia Slope
+中級 Juhyogen Course、Chuo Slope、Utopia Course
+最大坡度 38° 📹 Live Cam
+詳情 →
+信越 · 新潟縣 GALA湯澤
+初級 Edelweiss、Melody、Swan
+中級 Roman Holiday、Broadway、Super Broadway
+詳情 →
+北海道 留壽都度假村
+初級 Family Course、White Lover、Easy Trail
+中級 Bambi、Eva、East Vivaldi
+📹 Live Cam
+詳情 →
+東北 · 岩手縣 安比高原滑雪場
+初級 Shirakaba Run、Sailer Beginner、Central Beginner
+中級 Yamabato Run、Hayabusa Run、Otaka Run
+最大坡度 34° 📹 Live Cam
+詳情 →
+按地域探索日本雪場
+27 場 北海道 27 場 東北 14 場 關東 79 場 信越 8 場 北陸 12 場 東海 2 場 甲信 8 場 近畿・西日本
+常見問題
+雪程日本收錄幾多個日本滑雪場？點樣揀適合初級或中級嘅雪場？
+雪程日本精選 177 個附帶實景相片的日本滑雪場，當中 51 場提供官方具名初級雪道、50 場提供官方具名中級雪道。你可以直接在「日本雪場」或「初級／中級」頁面按地區與程度即時篩選，每張卡片及詳情頁最頂端均列出官方雪道名稱。
+雪況數據係點樣更新？係咪官方纜車開放狀態？
+睇雪況頁面透過 Open-Meteo 公開氣象介面即時載入 141 個日本雪場的目前氣溫、積雪深度、今日降雪與未來 7 日總降雪量；實際纜車與雪道開放情況，請點擊每張卡片上的官方雪況頁或官方 Live Cam 連結確認。
+日本主要區域通票（例如湯澤三山、白馬、二世谷）有咩分別？
+YUZAWA SNOW LINK 三山共通券只涵蓋湯澤高原、GALA 湯澤與石打丸山（2026-12-24 至 2027-03-22 窗口 1 日成人 ¥10,300、兒童 ¥6,500）；Hakuba Valley 全山共通券涵蓋白馬山谷 10 個官方成員雪場；Niseko United 全山共通券涵蓋比羅夫、HANAZONO、Niseko Village 及 Annupuri 四場（不包括 Niseko Moiwa）。
+點解部分雪場會寫「官方未有列出雪道名」？
+本站嚴格只採用雪場官方網站或官方雪道圖實際公佈的雪道名稱，絕不猜測或編造。若該雪場官網未提供文字版具名雪道表，頁面會如實標註「官方未有列出雪道名」並附上官方雪道地圖連結供直接查閱。
+
+## 日本雪場總覽 / Japan Ski Resorts (zh-Hant)
+Source URL: https://japan-ski-guide-html.vercel.app/resorts/
+
+日本滑雪場總覽 日本雪場
+揀選程度、地區或輸入關鍵字即自動顯示結果。每張卡片直接列出適合初級與中級的雪道名，點擊「詳情」即可查看雪況、地圖、門票、交通與住宿。
+全部雪場 初級推薦 中級推薦 高級急坡 📹 有 Live Cam 北海道 長野／新潟 東北
+顯示 177 / 177 個精選實景日本雪場
+暫時找不到符合目前篩選條件的雪場。
+建議清空關鍵字或按下方按鈕重設程度與地區條件。
+重設全部篩選條件
+北海道 Niseko Tokyu Grand Hirafu Ski Area
+初級 Family Course、Green Course、Kogen, Boyo, Holiday, Sennoki, Konayuki, Shirakaba
+中級 Alpen Course、Center, Furiko, Kokutai, Rinkan, Jumbo
+📹 Live Cam
+詳情 →
+信越 · 長野縣 白馬八方尾根滑雪場
+初級 Shirakaba slope、Sakka slope
+中級 Panorama course、Riesen Slalom / Skyline
+📹 Live Cam
+詳情 →
+北海道 富良野滑雪場
+初級 Kitanomine F1、Furano Zone D1, D2, B1, B2, C1
+中級 A2, H1, K1 and other official Intermediate trails
+📹 Live Cam
+詳情 →
+信越 · 長野縣 栂池高原滑雪場
+初級 Kane-no-Naru-Oka Slope、Karinoki Slope、Oya-no-Hara Slope
+中級 Hannoki Slope、Shirakaba Slope、Tsuganomori Slope
+📹 Live Cam
+詳情 →
+信越 · 長野縣 野澤溫泉滑雪場
+初級 Uenotaira Slope、Paradise Slope、Hikage Slope
+中級 Yamabiko Course A、Yamabiko Course B、Yamabiko Course C
+📹 Live Cam
+詳情 →
+東北 · 山形縣 藏王溫泉滑雪場
+初級 Uwanodai Slope、Nakamori Slope、Utopia Slope
+中級 Juhyogen Course、Chuo Slope、Utopia Course
+最大坡度 38° 📹 Live Cam
+詳情 →
+信越 · 新潟縣 GALA湯澤
+初級 Edelweiss、Melody、Swan
+中級 Roman Holiday、Broadway、Super Broadway
+詳情 →
+北海道 留壽都度假村
+初級 Family Course、White Lover、Easy Trail
+中級 Bambi、Eva、East Vivaldi
+📹 Live Cam
+詳情 →
+東北 · 岩手縣 安比高原滑雪場
+初級 Shirakaba Run、Sailer Beginner、Central Beginner
+中級 Yamabato Run、Hayabusa Run、Otaka Run
+最大坡度 34° 📹 Live Cam
+詳情 →
+信越 · 長野縣 輕井澤滑雪場
+初級 Mimatsu Area、Family Course、West Beginner Slope
+中級 Panorama Course、Usagiyama Slope、A1 Parallel, B1 Panorama, D4 Forest
+詳情 →
+信越 · 新潟縣 赤倉溫泉滑雪場
+初級 Family Gelande、Elegant Course、Downhill Chuo Course
+中級 Alpen Course、Panorama Course、Slalom Course
+📹 Live Cam
+詳情 →
+東北 · 福島縣 豬苗代滑雪場
+初級 Chuo / Central Gelande
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+北海道 星野TOMAMU滑雪場
+初級 Beginners Choice、Silver Bell、Beginners Choice / Silver Bell
+中級 Highway Coaster、Exhibition、Dragon Ridge
+詳情 →
+北海道 Kiroro 滑雪場
+初級 Family Course、Gateway Course、Nagamine Course 1
+中級 Asari Dynamic、Asari Panorama、Center A
+📹 Live Cam
+詳情 →
+信越 · 新潟縣 苗場滑雪場
+初級 Takenokodaira Trail、Hiuchi Trail、Trail No. 4
+中級 Takenokoyama Skyline Trail、Women's Riesen Slalom Trail、High-Speed Lift No. 4 Trail
+詳情 →
+信越 · 新潟縣 神樂滑雪場
+初級 Tashiro Lake Course、Mitsumata Family Course
+中級 Kagura Main Trail (F1)、Panorama Trail (H1)、Challenge Trail (Y3)
+詳情 →
+信越 · 新潟縣 石打丸山滑雪場
+初級 Angel Course、Ginza Slope、Omaruyama Slope
+中級 Dynamic B Course、Sailer Course、Sunrise Line
+📹 Live Cam
+詳情 →
+信越 · 長野縣 白馬五龍滑雪場
+初級 Toomi Slope、Family Land Iimori、Soft Cream Course
+中級 Grand Prix Course、Panorama Course、Sunnyway Course
+📹 Live Cam
+詳情 →
+信越 · 長野縣 白馬47（Hakuba47）滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 白馬岩岳滑雪場
+初級 South Slope、Sunny Valley Course
+中級 Sunny Valley Course、View C、View D
+📹 Live Cam
+詳情 →
+信越 · 長野縣 斑尾高原滑雪場
+初級 Champion Course、Shirakaba Course、Family Line
+中級 Giant Course、Crystal Course、Powder Wave
+📹 Live Cam
+詳情 →
+信越 · 長野縣 菅平高原滑雪場
+初級 大松山新富士見、大松山 連絡路、天狗林間
+中級 大松山富士見、Tengu rinkan、Omatsuyama GO-no-hara / Fujimi
+📹 Live Cam
+詳情 →
+北海道 朝里川溫泉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 Canmore 滑雪村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 Fu's 札幌滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+北海道 萩之山市民滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 函館七飯滑雪公園
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 神居岳國際滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 神居滑雪場（Kamui Ski Links）
+初級 First Timer、Center Course、Family Course
+中級 Gold 3、Gold 2、Roller Coaster
+詳情 →
+北海道 名寄 Piyashiri 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 二世谷安努普利國際滑雪場
+初級 Family Course、Paradise Course、Junior Course
+中級 Utopia Course、Panorama Course、S-Ji Course
+詳情 →
+北海道 二世谷花園度假村（HANAZONO）
+初級 Juicy Fruit、Silver Dream、Mango Salad
+中級 Crystal Garden、Stairway to Heaven、Colly's Folly
+📹 Live Cam
+詳情 →
+北海道 二世谷藻岩滑雪度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 二世谷村滑雪度假村
+初級 Country Road、Banzai Chair Slope、Community Chair Slope
+中級 Superstition、Joyshin、Dabesa
+詳情 →
+北海道 糠平源泉鄉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 小樽天狗山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 比布滑雪場
+初級 Beginner course
+中級 Intermediate course
+詳情 →
+北海道 佐幌度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 旭川 Santa Present 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 札幌盤溪滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北海道 札幌國際滑雪場
+初級 Forest Trail、Marchen Trail
+中級 Woody Trail、Swing Trail、Family Trail
+詳情 →
+北海道 札幌藻岩山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+北海道 札幌手稻滑雪場
+初級 Shirakaba Sun Shine、Shirakaba Sun Rise、Seikadai Ocean Stream
+中級 Rainbow Course、City View Cruise、City View Panorama
+詳情 →
+北海道 Snow Cruise Onze 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 宮城縣 泉岳滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 山形縣 月山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 山形縣 山形赤倉溫泉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 山形縣 米澤滑雪場
+初級 （1）初級、（3）初級、（8）初級
+中級 （4）中級、（5）中級、（6）中級
+📹 Live Cam
+詳情 →
+東北 · 岩手縣 網張溫泉滑雪場
+初級 Futago Forest Course、Shirakaba Slope、Karamatsu Slope
+中級 Futago Course、Todomatsu Slope、Mizunara Slope
+最大坡度 37°
+詳情 →
+東北 · 岩手縣 岩手高原滑雪公園
+初級 W2 Course、W4 Course
+中級 W1 Course、W3 Course、E2 Course
+最大坡度 34°
+詳情 →
+東北 · 岩手縣 奧中山高原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+東北 · 岩手縣 雫石滑雪場
+初級 Family Slopes、Paradise Trail、Crystal Trail
+中級 Downhill Trail、Prince Panorama Trail、Romance Trail
+最大坡度 33° 📹 Live Cam
+詳情 →
+東北 · 福島縣 安達太良高原滑雪場
+初級 官方未有列出雪道名
+中級 初-中級
+詳情 →
+東北 · 福島縣 Grandeco 滑雪度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 福島縣 星野 NEKOMA Mountain 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 福島縣 只見滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 秋田縣 阿仁滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 秋田縣 鳥海高原矢島滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 秋田縣 藤里町營滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 秋田縣 花輪滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 秋田縣 Jeunesse 栗駒滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 秋田縣 協和滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 秋田縣 大台滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 秋田縣 水晶山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 秋田縣 太平山 Opas 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+東北 · 秋田縣 田澤湖滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東北 · 青森縣 青森 Spring 滑雪度假村
+初級 全景滑道
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+東北 · 青森縣 陸奧市釜臥山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+關東 · 栃木縣 Hunter Mountain 鹽原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+關東 · 群馬縣 群馬水上寶台樹滑雪場
+初級 No. 2 Link、No. 1 Link、No. 2 East
+中級 Shirakaba、No. 9、Nandaira
+詳情 →
+關東 · 群馬縣 片品高原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+關東 · 群馬縣 川場滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+關東 · 群馬縣 鹿澤雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+關東 · 群馬縣 草津溫泉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+關東 · 群馬縣 萬座溫泉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+關東 · 群馬縣 丸沼高原滑雪場
+初級 Red、Orange、Blue / Yellow A-C
+中級 Shirane A/B、Rose, Green, Violet A/B
+📹 Live Cam
+詳情 →
+關東 · 群馬縣 水上高原滑雪度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+關東 · 群馬縣 星野 Mt. T 谷川岳滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+關東 · 群馬縣 Norn 水上滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+關東 · 群馬縣 Palcall 嬬戀滑雪度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+關東 · 群馬縣 玉原滑雪公園
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+關東 · 群馬縣 尾瀨岩鞍滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+信越 · 新潟縣 Charmant 火打滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 Cupid Valley 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+信越 · 新潟縣 池之平溫泉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 一本杉滑雪公園
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 糸魚川海濱谷滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 岩原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 上越國際滑雪場
+初級 Riesen Family Forest、Hotel-front gelande、Mina Family Forest
+中級 Panorama No.3 Main / Ridge、Mina No.2、Nagamine 1–3
+詳情 →
+信越 · 新潟縣 神立滑雪度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 古志高原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 舞子滑雪度假村
+初級 Maiko Long Run、Manjo Shinden Course
+中級 GinGin Course、GuiGui Course、Nagamine Slope
+📹 Live Cam
+詳情 →
+信越 · 新潟縣 松代家庭滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 松之山溫泉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 Muica 滑雪度假村
+初級 初級滑道名
+中級 中級滑道名
+詳情 →
+信越 · 新潟縣 妙高杉之原滑雪場
+初級 Family R Trail、Shirakaba Trail、Mitahara Connection Trail
+中級 Panorama Trail、Bunanoki Trail、Giant Trail
+詳情 →
+信越 · 新潟縣 NASPA 滑雪花園
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 Ninox 滑雪公園
+初級 滑道
+中級 滑道
+詳情 →
+信越 · 新潟縣 奧只見丸山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 胎內滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 栃尾家庭滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 藥師滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 湯澤高原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 新潟縣 湯澤中里滑雪度假村
+初級 初級者滑道
+中級 中級者滑道
+詳情 →
+信越 · 長野縣 Blanche 高山滑雪度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 Chuo-do Ina Ski Resort
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 富士見高原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 富士見全景度假村
+初級 滑走不可、G 初級 家庭雪道區
+中級 滑走不可
+📹 Live Cam
+詳情 →
+信越 · 長野縣 白馬 Cortina 滑雪場
+初級 Ikenota Slope、Ipponmatsu Course
+中級 Itadaira Course、Itadaira Forest Course、Mt. Hieda Forest Course
+詳情 →
+信越 · 長野縣 飯綱度假村滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+信越 · 長野縣 開田高原 Mia 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 鹿島槍滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 木曾福島滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 駒根滑雪度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 黑姬高原滑雪公園
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 車山高原 SKYPARK 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 乘鞍高原滑雪度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+信越 · 長野縣 野麥峠滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 御嶽滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 Pilatus 蓼科滑雪度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 龍王滑雪公園
+初級 1.Base 雪道區、3.Valley第3雪道區、6.A滑道
+中級 3.Mid 雪道區、4.Green 雪道區、5.Blue 雪道區
+詳情 →
+信越 · 長野縣 榮俱樂部滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原 Giant 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+信越 · 長野縣 志賀高原蓮池滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原東館山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原熊之湯滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原丸池滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原西館山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原奧志賀高原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原澀峠滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原 Sun Valley 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+信越 · 長野縣 志賀高原高天原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+信越 · 長野縣 志賀高原 Tanne 之森滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原寺小屋滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原燒額山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 志賀高原橫手山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 白樺 2in1 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+信越 · 長野縣 白樺高原國際滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+信越 · 長野縣 白樺度假村池之平滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 白樺湖 Royal Hill 滑雪場
+初級 家庭滑道、Park 1
+中級 雷鳥滑道
+詳情 →
+信越 · 長野縣 Tangram 斑尾滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 戶隱滑雪場
+初級 林間滑道（初級者） 最大斜度10°/ 平均斜度8°/ 距離800m
+中級 高妻滑道（中級者） 最大斜度27°/ 平均斜度18°/ 距離600m、全景滑道（中級者） 最大斜度18°/ 平均斜度15°/ 距離340m
+📹 Live Cam
+詳情 →
+信越 · 長野縣 戶狩溫泉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+信越 · 長野縣 白馬佐野坂滑雪場
+初級 First Ride Zone、Paradise Slope、Carmen Course
+中級 Lake Down Course、Paradise Downhill、No. 2 Quad Slope
+詳情 →
+信越 · 長野縣 藪原高原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 YAMABOKU 野生雪公園
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+信越 · 長野縣 湯之丸滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+甲信 · 山梨縣 富士天（Fujiten）滑雪度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+甲信 · 山梨縣 Sun Meadows 清里滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北陸 · 富山縣 粟巢野滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北陸 · 富山縣 IOX-AROSA 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+北陸 · 富山縣 高坊（Takanbo）滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北陸 · 富山縣 立山山麓滑雪場
+初級 500ｍ
+中級 1,400m
+詳情 →
+北陸 · 富山縣 牛岳溫泉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北陸 · 石川縣 白山一里野溫泉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北陸 · 福井縣 今庄 365 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+北陸 · 福井縣 Ski Jam 勝山滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東海 · 三重縣 御在所滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+東海 · 岐阜縣 Dynaland 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東海 · 岐阜縣 飛驒流葉滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+東海 · 岐阜縣 朴之木平滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東海 · 岐阜縣 明寶滑雪場
+初級 Alpha 5000、Alpha 1400, 1100, 350
+中級 Beta 1000, 900, 500、Beta 300
+詳情 →
+東海 · 岐阜縣 白鳥高原滑雪公園
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東海 · 岐阜縣 高鷲滑雪場
+初級 Beginners Course、Bamboo Course
+中級 Diamond Course、Gold Course
+📹 Live Cam
+詳情 →
+東海 · 岐阜縣 鷲岳滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東海 · 岐阜縣 White Pia 高鷲滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東海 · 岐阜縣 Winghills 白鳥度假村
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東海 · 愛知縣 茶臼山高原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+東海 · 靜岡縣 Snow Park Yeti 滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+近畿・西日本 · 兵庫縣 小代（Ojiro）滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+近畿・西日本 · 大分縣 九重森林公園滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+近畿・西日本 · 宮崎縣 五瀨高原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+近畿・西日本 · 島根縣 瑞穗高原滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+近畿・西日本 · 廣島縣 女鹿平溫泉滑雪場
+初級 初級 1000林間、滑走不可、初級 800林間
+中級 滑走不可
+詳情 →
+近畿・西日本 · 廣島縣 恐羅漢滑雪公園
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+近畿・西日本 · 滋賀縣 奧伊吹滑雪場
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+📹 Live Cam
+詳情 →
+近畿・西日本 · 鳥取縣 大山升水高原滑雪公園
+初級 官方未有列出雪道名
+中級 官方未有列出雪道名
+詳情 →
+
+## 日本雪場即時雪況與 Live Cam / Snow & Live Cams (zh-Hant)
+Source URL: https://japan-ski-guide-html.vercel.app/snow/
+
+日本雪場即時雪況與 Live Cam
+即時掌握 141 個日本雪場積雪深度與 7 日降雪，支援按初級、中級、Live Cam 及地區快速篩選。
+攝影：Raita Futo · Wikimedia Commons 原檔 · CC BY 2.0
+搜尋雪場
+程度 / Live Cam 全部雪場 初級推薦 中級推薦 有 Live Cam
+地域篩選 全部地域 北海道 東北 關東 信越 北陸 東海 甲信 近畿・西日本
+排序方式 熱門雪場優先 按積雪深度（最深優先） 按未來 7 日降雪（最多優先）
+顯示 141 / 141 個即時雪況雪場
+北海道 詳情 →
+Niseko Tokyu Grand Hirafu Ski Area
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+白馬八方尾根滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+北海道 詳情 →
+富良野滑雪場
+初級推薦 中級推薦 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+野澤溫泉滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+北海道 詳情 →
+留壽都度假村
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+東北 · 岩手縣 詳情 →
+安比高原滑雪場
+初級推薦 中級推薦 最大坡度 34° 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+輕井澤滑雪場
+初級推薦 中級推薦
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+赤倉溫泉滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+北海道 詳情 →
+星野TOMAMU滑雪場
+初級推薦 中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+Kiroro 滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 新潟縣 詳情 →
+苗場滑雪場
+初級推薦 中級推薦
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+神樂滑雪場
+初級推薦 中級推薦
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+石打丸山滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+白馬岩岳滑雪場
+初級推薦 中級推薦 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+斑尾高原滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+菅平高原滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+北海道 詳情 →
+朝里川溫泉滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+Canmore 滑雪村
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+Fu's 札幌滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+北海道 詳情 →
+函館七飯滑雪公園
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+神居岳國際滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+神居滑雪場（Kamui Ski Links）
+初級推薦 中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+名寄 Piyashiri 滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+二世谷安努普利國際滑雪場
+初級推薦 中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+二世谷花園度假村（HANAZONO）
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+北海道 詳情 →
+二世谷藻岩滑雪度假村
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+二世谷村滑雪度假村
+初級推薦 中級推薦
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+糠平源泉鄉滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+小樽天狗山滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+比布滑雪場
+初級推薦 中級推薦
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+佐幌度假村
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+旭川 Santa Present 滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+札幌盤溪滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+札幌國際滑雪場
+初級推薦 中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+札幌藻岩山滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+北海道 詳情 →
+札幌手稻滑雪場
+初級推薦 中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北海道 詳情 →
+Snow Cruise Onze 滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 宮城縣 詳情 →
+泉岳滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 山形縣 詳情 →
+月山滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 山形縣 詳情 →
+山形赤倉溫泉滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 山形縣 詳情 →
+米澤滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+東北 · 岩手縣 詳情 →
+岩手高原滑雪公園
+初級推薦 中級推薦 最大坡度 34° 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 岩手縣 詳情 →
+奧中山高原滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+東北 · 岩手縣 詳情 →
+雫石滑雪場
+初級推薦 中級推薦 最大坡度 33° 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+東北 · 福島縣 詳情 →
+安達太良高原滑雪場
+中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 福島縣 詳情 →
+Grandeco 滑雪度假村
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 秋田縣 詳情 →
+阿仁滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 秋田縣 詳情 →
+鳥海高原矢島滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 秋田縣 詳情 →
+藤里町營滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 秋田縣 詳情 →
+花輪滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 秋田縣 詳情 →
+Jeunesse 栗駒滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 秋田縣 詳情 →
+協和滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 秋田縣 詳情 →
+大台滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 秋田縣 詳情 →
+水晶山滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 秋田縣 詳情 →
+太平山 Opas 滑雪場
+📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+東北 · 秋田縣 詳情 →
+田澤湖滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東北 · 青森縣 詳情 →
+青森 Spring 滑雪度假村
+初級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+關東 · 栃木縣 詳情 →
+Hunter Mountain 鹽原滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+關東 · 群馬縣 詳情 →
+片品高原滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+關東 · 群馬縣 詳情 →
+川場滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+關東 · 群馬縣 詳情 →
+鹿澤雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+關東 · 群馬縣 詳情 →
+草津溫泉滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+關東 · 群馬縣 詳情 →
+萬座溫泉滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+關東 · 群馬縣 詳情 →
+丸沼高原滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+關東 · 群馬縣 詳情 →
+水上高原滑雪度假村
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+關東 · 群馬縣 詳情 →
+Norn 水上滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+關東 · 群馬縣 詳情 →
+玉原滑雪公園
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+關東 · 群馬縣 詳情 →
+尾瀨岩鞍滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 新潟縣 詳情 →
+Charmant 火打滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+Cupid Valley 滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 新潟縣 詳情 →
+池之平溫泉滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+一本杉滑雪公園
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+糸魚川海濱谷滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+岩原滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+上越國際滑雪場
+初級推薦 中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+神立滑雪度假村
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+古志高原滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+舞子滑雪度假村
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 新潟縣 詳情 →
+松代家庭滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+松之山溫泉滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+Muica 滑雪度假村
+初級推薦 中級推薦
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+妙高杉之原滑雪場
+初級推薦 中級推薦
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+NASPA 滑雪花園
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+Ninox 滑雪公園
+初級推薦 中級推薦
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+奧只見丸山滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+栃尾家庭滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+藥師滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+湯澤高原滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 新潟縣 詳情 →
+湯澤中里滑雪度假村
+初級推薦 中級推薦
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+Blanche 高山滑雪度假村
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+Chuo-do Ina Ski Resort
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+富士見高原滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+富士見全景度假村
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+白馬 Cortina 滑雪場
+初級推薦 中級推薦
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+飯綱度假村滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+開田高原 Mia 滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+木曾福島滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+駒根滑雪度假村
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+黑姬高原滑雪公園
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+車山高原 SKYPARK 滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+乘鞍高原滑雪度假村
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+野麥峠滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+御嶽滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+Pilatus 蓼科滑雪度假村
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+龍王滑雪公園
+初級推薦 中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+榮俱樂部滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+白樺 2in1 滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+白樺高原國際滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+白樺湖 Royal Hill 滑雪場
+初級推薦 中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+Tangram 斑尾滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+戶隱滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+戶狩溫泉滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+信越 · 長野縣 詳情 →
+藪原高原滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+YAMABOKU 野生雪公園
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+信越 · 長野縣 詳情 →
+湯之丸滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+甲信 · 山梨縣 詳情 →
+富士天（Fujiten）滑雪度假村
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+甲信 · 山梨縣 詳情 →
+Sun Meadows 清里滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北陸 · 富山縣 詳情 →
+粟巢野滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北陸 · 富山縣 詳情 →
+IOX-AROSA 滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+北陸 · 富山縣 詳情 →
+高坊（Takanbo）滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北陸 · 富山縣 詳情 →
+立山山麓滑雪場
+初級推薦 中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北陸 · 富山縣 詳情 →
+牛岳溫泉滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北陸 · 石川縣 詳情 →
+白山一里野溫泉滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+北陸 · 福井縣 詳情 →
+今庄 365 滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東海 · 三重縣 詳情 →
+御在所滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+東海 · 岐阜縣 詳情 →
+Dynaland 滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東海 · 岐阜縣 詳情 →
+飛驒流葉滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+東海 · 岐阜縣 詳情 →
+明寶滑雪場
+初級推薦 中級推薦 官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東海 · 岐阜縣 詳情 →
+白鳥高原滑雪公園
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東海 · 岐阜縣 詳情 →
+高鷲滑雪場
+初級推薦 中級推薦 官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+東海 · 岐阜縣 詳情 →
+鷲岳滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東海 · 岐阜縣 詳情 →
+White Pia 高鷲滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東海 · 岐阜縣 詳情 →
+Winghills 白鳥度假村
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東海 · 愛知縣 詳情 →
+茶臼山高原滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+東海 · 靜岡縣 詳情 →
+Snow Park Yeti 滑雪場
+官方雪況 📹 Live Cam
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗ 📹 Live Cam ↗
+近畿・西日本 · 兵庫縣 詳情 →
+小代（Ojiro）滑雪場
+官方雪況
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+近畿・西日本 · 大分縣 詳情 →
+九重森林公園滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+近畿・西日本 · 宮崎縣 詳情 →
+五瀨高原滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+近畿・西日本 · 島根縣 詳情 →
+瑞穗高原滑雪場
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+近畿・西日本 · 廣島縣 詳情 →
+恐羅漢滑雪公園
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+近畿・西日本 · 鳥取縣 詳情 →
+大山升水高原滑雪公園
+氣溫 載入中
+積雪 載入中
+今日降雪 載入中
+7日降雪 載入中
+地圖 交通 住宿
+官方雪況頁 ↗
+
+## 日本官方區域通票總覽 / Official Area Passes (zh-Hant)
+Source URL: https://japan-ski-guide-html.vercel.app/passes/
+
+區域通票 日本官方區域通票總覽
+官方區域通票 Hakuba Valley 全山共通券（2026–27）
+覆蓋白馬山谷官方 10 個成員雪場。
+2026–27 官方 1–10 日通票。
+票種 年齡區 示例價 季節
+1 day pass Adult ¥11,100 JPY 2026–27 All-Mountain Day Pass（公式英表）
+1 day pass Child ¥6,400 JPY 2026–27 All-Mountain Day Pass（公式英表）
+2 day pass Adult ¥21,800 JPY 2026–27 All-Mountain Day Pass（公式英表）
+2 day pass Child ¥12,500 JPY 2026–27 All-Mountain Day Pass（公式英表）
+3 day pass Adult ¥32,200 JPY 2026–27 All-Mountain Day Pass（公式英表）
+3 day pass Child ¥18,100 JPY 2026–27 All-Mountain Day Pass（公式英表）
+4 day pass Adult ¥42,800 JPY 2026–27 All-Mountain Day Pass（公式英表）
+4 day pass Child ¥23,900 JPY 2026–27 All-Mountain Day Pass（公式英表）
+5 day pass Adult ¥53,400 JPY 2026–27 All-Mountain Day Pass（公式英表）
+5 day pass Child ¥29,700 JPY 2026–27 All-Mountain Day Pass（公式英表）
+6 day pass Adult ¥63,900 JPY 2026–27 All-Mountain Day Pass（公式英表）
+6 day pass Child ¥35,900 JPY 2026–27 All-Mountain Day Pass（公式英表）
+票價會因季節、日期、年齡區分與優惠活動而變動，購票前請以官方票務頁最新公告為準。
+查看官方區域通票 ↗
+官方區域通票 Niseko United 全山共通券（2026–27）
+覆蓋比羅夫、HANAZONO、Niseko Village、Annupuri 四場； 不包括 Niseko Moiwa 。
+以官方價目表為準；另設全山季票。
+票種 年齡區 示例價 季節
+12點數券 成人 ¥7,500 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+12點數券 4才～12才 ¥5,700 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+12點數券 初中生 13才～15才 ¥6,800 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+12點數券 長者 65才以上 ¥6,800 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+1日券 成人 ¥13,500 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+1日券 4才～12才 ¥8,100 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+1日券 初中生 13才～15才 ¥11,500 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+1日券 長者 65才以上 ¥11,500 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+2日券 成人 ¥26,500 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+2日券 4才～12才 ¥15,900 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+2日券 初中生 13才～15才 ¥22,500 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+2日券 長者 65才以上 ¥22,500 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
+票價會因季節、日期、年齡區分與優惠活動而變動，購票前請以官方票務頁最新公告為準。
+查看官方區域通票 ↗
+官方區域通票 YUZAWA SNOW LINK 三山共通券（2026–27）
+只包括 湯澤高原、GALA湯澤、石打丸山； 不包括岩原、神立 。
+窗口 1 日成人 ¥10,300／兒童 ¥6,500；販售／使用 2026-12-24～2027-03-22。
+票種 年齡區 示例價 季節
+三山共通1日券 成人（当日窓口販売） ¥10,300 JPY
+三山共通1日券 （当日窓口販売） ¥6,500 JPY
+三山共通1日券 成人（預售販売） ¥9,300 JPY
+三山共通1日券 （預售販売） ¥6,000 JPY
+三山共通2日券 成人（当日窓口販売） ¥18,500 JPY
+三山共通2日券 （当日窓口販売） ¥11,000 JPY
+三山共通2日券 成人（預售販売） ¥17,500 JPY
+三山共通2日券 （預售販売） ¥10,000 JPY
+三山共通3日券 成人（当日窓口販売） ¥26,500 JPY
+三山共通3日券 （当日窓口販売） ¥15,500 JPY
+三山共通3日券 成人（預售販売） ¥24,500 JPY
+三山共通3日券 （預售販売） ¥14,000 JPY
+票價會因季節、日期、年齡區分與優惠活動而變動，購票前請以官方票務頁最新公告為準。
+查看官方區域通票 ↗
+官方區域通票 湯澤・南魚沼共通纜車券（ELEVEN+ 等）
+ELEVEN+ 涵蓋官方 17 場（含 NASPA 滑雪花園）。
+重要說明： 屬於「 兌換其中一場一日券（或時數券） 」，並非當日無限走遍所有山。
+票種 年齡區 示例價 季節
+ELEVEN＋（）預售1日券 （單一價格） ¥7,500 JPY
+越後湯沢SnowPass12 預售1日券 （單一價格） ¥6,000 JPY
+越後湯沢AreaSeasonPass5 （單一價格） ¥150,000 JPY
+《早鳥》湯沢７（）共通時間券 （單一價格） ¥18,000 JPY
+湯沢７（）共通時間券 （單一價格） ¥15,000 JPY
+票價會因季節、日期、年齡區分與優惠活動而變動，購票前請以官方票務頁最新公告為準。
+查看官方區域通票 ↗
+
+## 初級日本雪場與官方雪道推薦 / Beginner Guide (zh-Hant)
+Source URL: https://japan-ski-guide-html.vercel.app/levels/beginner/
+
+程度與坡度指南 初級日本雪場與官方雪道推薦（共 51 場）
+坡度與程度參考 如何按坡度選擇初級、中級、高級雪場
+日本初級滑道多落於 平均 7°–10° ，中級道坡度較陡且路線較長，高級急坡最大斜度可達 33°–38° 。點擊下方任何雪場卡片即可查看即時雪況、地圖、門票、交通與住宿。
+北海道 · 初級
+北海道
+北海道 Niseko Tokyu Grand Hirafu Ski Area
+初級可以先滑 Family Course、Green Course、Kogen, Boyo, Holiday, Sennoki, Konayuki, Shirakaba。（雪道分佈：初級 9 條 ／ 中級 6 條 ／ 高級 7 條）
+Family Course
+Green Course
+Kogen, Boyo, Holiday, Sennoki, Konayuki, Shirakaba
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 富良野滑雪場
+初級可以先滑 Kitanomine F1、Furano Zone D1, D2, B1, B2, C1。部分初級道最大斜度可達 25–28°，新手建議先從北之峰 F1 或免費初學練習區開始。
+Kitanomine F1 平均斜度 10° · 最大斜度 17° · 長度 1,900m
+Furano Zone D1, D2, B1, B2, C1
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 留壽都度假村
+初級可以先滑 Family Course、White Lover、Easy Trail、Isola Grand Bypass。
+Family Course 平均斜度 10° · 最大斜度 12° · 長度 650m
+White Lover
+Easy Trail
+Isola Grand Bypass
+Rainbow 長度 2,000m
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 星野TOMAMU滑雪場
+初級可以先滑 Beginners Choice、Silver Bell、Beginners Choice / Silver Bell。（雪道分佈：初級 10 條 ／ 中級 14 條 ／ 高級 4 條）
+Beginners Choice
+Silver Bell
+Beginners Choice / Silver Bell 長度 4,200m
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 Kiroro 滑雪場
+初級可以先滑 Family Course、Gateway Course、Nagamine Course 1、Asari Course 1-A。
+Family Course
+Gateway Course
+Nagamine Course 1
+Asari Course 1-A
+Yoichi Course 2-A
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 神居滑雪場（Kamui Ski Links）
+初級可以先滑 First Timer、Center Course、Family Course、Next Step。
+First Timer
+Center Course
+Family Course
+Next Step
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 二世谷安努普利國際滑雪場
+初級可以先滑 Family Course、Paradise Course、Junior Course。
+Family Course
+Paradise Course
+Junior Course
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 二世谷花園度假村（HANAZONO）
+初級可以先滑 Juicy Fruit、Silver Dream、Mango Salad。
+Juicy Fruit
+Silver Dream
+Mango Salad
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 二世谷村滑雪度假村
+初級可以先滑 Country Road、Banzai Chair Slope、Community Chair Slope。
+Country Road
+Banzai Chair Slope
+Community Chair Slope
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 比布滑雪場
+初級可以先滑 Beginner course。
+Beginner course
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 札幌國際滑雪場
+初級可以先滑 Forest Trail、Marchen Trail。
+Forest Trail
+Marchen Trail
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 札幌手稻滑雪場
+初級可以先滑 Shirakaba Sun Shine、Shirakaba Sun Rise、Seikadai Ocean Stream。
+Shirakaba Sun Shine
+Shirakaba Sun Rise
+Seikadai Ocean Stream
+查看該場雪況、地圖、門票、交通、住宿 →
+東北 · 初級
+山形縣
+東北 · 山形縣 藏王溫泉滑雪場
+初級可以先滑 Uwanodai Slope、Nakamori Slope、Utopia Slope。
+Uwanodai Slope
+Nakamori Slope
+Utopia Slope
+查看該場雪況、地圖、門票、交通、住宿 →
+東北 · 山形縣 米澤滑雪場
+初級可以先滑 （1）初級、（3）初級、（8）初級。
+（1）初級
+（3）初級
+（8）初級
+查看該場雪況、地圖、門票、交通、住宿 →
+岩手縣
+東北 · 岩手縣 安比高原滑雪場
+初級可以先滑 Shirakaba Run、Sailer Beginner、Central Beginner、Shirakaba。（全場比例：初級 30% ／ 中級 40% ／ 高級 30%）
+Shirakaba Run
+Sailer Beginner
+Central Beginner
+Shirakaba 平均斜度 9° · 長度 300m
+Karugamo
+Sailer No.2 C
+查看該場雪況、地圖、門票、交通、住宿 →
+東北 · 岩手縣 網張溫泉滑雪場
+初級可以先滑 Futago Forest Course、Shirakaba Slope、Karamatsu Slope、Family Slope。
+Futago Forest Course
+Shirakaba Slope
+Karamatsu Slope
+Family Slope
+查看該場雪況、地圖、門票、交通、住宿 →
+東北 · 岩手縣 岩手高原滑雪公園
+初級可以先滑 W2 Course、W4 Course。
+W2 Course
+W4 Course
+查看該場雪況、地圖、門票、交通、住宿 →
+東北 · 岩手縣 雫石滑雪場
+初級可以先滑 Family Slopes、Paradise Trail、Crystal Trail。
+Family Slopes
+Paradise Trail
+Crystal Trail
+查看該場雪況、地圖、門票、交通、住宿 →
+福島縣
+東北 · 福島縣 豬苗代滑雪場
+初級可以先滑 Chuo / Central Gelande。（全場比例：初級 50% ／ 中級 35% ／ 高級 15%）
+Chuo / Central Gelande
+查看該場雪況、地圖、門票、交通、住宿 →
+青森縣
+東北 · 青森縣 青森 Spring 滑雪度假村
+初級可以先滑 全景滑道。
+全景滑道
+查看該場雪況、地圖、門票、交通、住宿 →
+關東 · 初級
+群馬縣
+關東 · 群馬縣 群馬水上寶台樹滑雪場
+初級可以先滑 No. 2 Link、No. 1 Link、No. 2 East、No.2 West。
+No. 2 Link
+No. 1 Link
+No. 2 East
+No.2 West
+Family
+Tampopo
+查看該場雪況、地圖、門票、交通、住宿 →
+關東 · 群馬縣 丸沼高原滑雪場
+初級可以先滑 Red、Orange、Blue / Yellow A-C。
+Red 平均斜度 8° · 長度 865m
+Orange
+Blue / Yellow A-C
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 初級
+長野縣
+信越 · 長野縣 白馬八方尾根滑雪場
+初級可以先滑 Shirakaba slope、Sakka slope。（全場比例：初級 30% ／ 中級 50% ／ 高級 20%）
+Shirakaba slope
+Sakka slope
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 栂池高原滑雪場
+初級可以先滑 Kane-no-Naru-Oka Slope、Karinoki Slope、Oya-no-Hara Slope、Kane-no-naru-oka / Bell Hill gelande。（全場比例：初級 50% ／ 中級 30% ／ 高級 20%）
+Kane-no-Naru-Oka Slope
+Karinoki Slope
+Oya-no-Hara Slope
+Kane-no-naru-oka / Bell Hill gelande 長度 1,200m
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 野澤溫泉滑雪場
+初級可以先滑 Uenotaira Slope、Paradise Slope、Hikage Slope、Nagasaka Slope。
+Uenotaira Slope
+Paradise Slope
+Hikage Slope
+Nagasaka Slope
+Uenotaira
+Paradise
+Forest trail (Rinkan) 長度 5km
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 輕井澤滑雪場
+初級可以先滑 Mimatsu Area、Family Course、West Beginner Slope、D2 Family Trail。
+Mimatsu Area
+Family Course
+West Beginner Slope
+D2 Family Trail 長度 1,013m
+D1 Top Cruise 長度 1,519m
+Kurinoki, Prince, Mominoki, Free Valley, Usagiyama, Alyeska Diversion
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 白馬五龍滑雪場
+初級可以先滑 Toomi Slope、Family Land Iimori、Soft Cream Course、Merry Land Course。新手建議先由遠見（Toomi）及飯森（Iimori）斜面起步。（全場比例：初級 35% ／ 中級 40% ／ 高級 25%）
+Toomi Slope
+Family Land Iimori
+Soft Cream Course
+Merry Land Course
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 白馬岩岳滑雪場
+初級可以先滑 South Slope、Sunny Valley Course。
+South Slope
+Sunny Valley Course
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 斑尾高原滑雪場
+初級可以先滑 Champion Course、Shirakaba Course、Family Line。
+Champion Course
+Shirakaba Course
+Family Line
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 菅平高原滑雪場
+初級可以先滑 大松山新富士見、大松山 連絡路、天狗林間、白金初級。
+大松山新富士見
+大松山 連絡路
+天狗林間
+白金初級
+初級①
+初級②
+Okudavos beginner courses
+Shirogane beginner
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 富士見全景度假村
+初級可以先滑 滑走不可、G 初級 家庭雪道區。
+滑走不可
+G 初級 家庭雪道區
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 白馬 Cortina 滑雪場
+初級可以先滑 Ikenota Slope、Ipponmatsu Course。
+Ikenota Slope
+Ipponmatsu Course
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 龍王滑雪公園
+初級可以先滑 1.Base 雪道區、3.Valley第3雪道區、6.A滑道、1. Base 雪道區 (初級)。
+1.Base 雪道區
+3.Valley第3雪道區
+6.A滑道
+1. Base 雪道區 (初級)
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 白樺湖 Royal Hill 滑雪場
+初級可以先滑 家庭滑道、Park 1。
+家庭滑道
+Park 1
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 戶隱滑雪場
+初級可以先滑 林間滑道（初級者） 最大斜度10°/ 平均斜度8°/ 距離800m。
+林間滑道（初級者） 最大斜度10°/ 平均斜度8°/ 距離800m
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 白馬佐野坂滑雪場
+初級可以先滑 First Ride Zone、Paradise Slope、Carmen Course、Lake View Course。（全場比例：初級 40% ／ 中級 40% ／ 高級 20%）
+First Ride Zone
+Paradise Slope
+Carmen Course
+Lake View Course
+查看該場雪況、地圖、門票、交通、住宿 →
+新潟縣
+信越 · 新潟縣 GALA湯澤
+初級可以先滑 Edelweiss、Melody、Swan、Barouche。
+Edelweiss
+Melody
+Swan
+Barouche
+Edelweiss, Swan, Roman Holiday A/B, Batman
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 赤倉溫泉滑雪場
+初級可以先滑 Family Gelande、Elegant Course、Downhill Chuo Course、Utopia B Course。
+Family Gelande
+Elegant Course
+Downhill Chuo Course
+Utopia B Course
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 苗場滑雪場
+初級可以先滑 Takenokodaira Trail、Hiuchi Trail、Trail No. 4、Trail No. 5。
+Takenokodaira Trail
+Hiuchi Trail
+Trail No. 4
+Trail No. 5
+Waku-Waku Trail
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 神樂滑雪場
+初級可以先滑 Tashiro Lake Course、Mitsumata Family Course。
+Tashiro Lake Course
+Mitsumata Family Course
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 石打丸山滑雪場
+初級可以先滑 Angel Course、Ginza Slope、Omaruyama Slope、Kitamaruyama Family Slope。
+Angel Course
+Ginza Slope
+Omaruyama Slope
+Kitamaruyama Family Slope
+Hatsukaishi Family
+Green Course
+Märchen, Kita-Maruyama Family, Rinkan etc.
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 上越國際滑雪場
+初級可以先滑 Riesen Family Forest、Hotel-front gelande、Mina Family Forest。
+Riesen Family Forest 平均斜度 8° · 長度 1,000m
+Hotel-front gelande
+Mina Family Forest 平均斜度 7° · 長度 6,000m
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 舞子滑雪度假村
+初級可以先滑 Maiko Long Run、Manjo Shinden Course。
+Maiko Long Run
+Manjo Shinden Course
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 Muica 滑雪度假村
+初級可以先滑 初級滑道名。
+初級滑道名
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 妙高杉之原滑雪場
+初級可以先滑 Family R Trail、Shirakaba Trail、Mitahara Connection Trail。
+Family R Trail
+Shirakaba Trail
+Mitahara Connection Trail
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 Ninox 滑雪公園
+初級可以先滑 滑道。
+滑道
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 湯澤中里滑雪度假村
+初級可以先滑 初級者滑道。
+初級者滑道
+查看該場雪況、地圖、門票、交通、住宿 →
+北陸 · 初級
+富山縣
+北陸 · 富山縣 立山山麓滑雪場
+初級可以先滑 500ｍ。
+500ｍ
+查看該場雪況、地圖、門票、交通、住宿 →
+東海 · 初級
+岐阜縣
+東海 · 岐阜縣 明寶滑雪場
+初級可以先滑 Alpha 5000、Alpha 1400, 1100, 350。
+Alpha 5000 平均斜度 8° · 最大斜度 15° · 長度 5,000m
+Alpha 1400, 1100, 350
+查看該場雪況、地圖、門票、交通、住宿 →
+東海 · 岐阜縣 高鷲滑雪場
+初級可以先滑 Beginners Course、Bamboo Course。
+Beginners Course 平均斜度 11° · 最大斜度 13° · 長度 1,800m
+Bamboo Course 最大斜度 10° · 長度 3,100m
+查看該場雪況、地圖、門票、交通、住宿 →
+近畿・西日本 · 初級
+廣島縣
+近畿・西日本 · 廣島縣 女鹿平溫泉滑雪場
+初級可以先滑 初級 1000林間、滑走不可、初級 800林間、初級 700林間。
+初級 1000林間
+滑走不可
+初級 800林間
+初級 700林間
+初級 家庭雪道區
+查看該場雪況、地圖、門票、交通、住宿 →
+
+## 中級日本雪場與官方雪道推薦 / Intermediate Guide (zh-Hant)
+Source URL: https://japan-ski-guide-html.vercel.app/levels/intermediate/
+
+程度與坡度指南 中級日本雪場與官方雪道推薦（共 50 場）
+坡度與程度參考 如何按坡度選擇初級、中級、高級雪場
+日本初級滑道多落於 平均 7°–10° ，中級道坡度較陡且路線較長，高級急坡最大斜度可達 33°–38° 。點擊下方任何雪場卡片即可查看即時雪況、地圖、門票、交通與住宿。
+北海道 · 中級
+北海道
+北海道 Niseko Tokyu Grand Hirafu Ski Area
+中級推薦滑行 Alpen Course、Center, Furiko, Kokutai, Rinkan, Jumbo。
+Alpen Course
+Center, Furiko, Kokutai, Rinkan, Jumbo
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 富良野滑雪場
+中級推薦滑行 A2, H1, K1 and other official Intermediate trails。
+A2, H1, K1 and other official Intermediate trails
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 留壽都度假村
+中級推薦滑行 Bambi、Eva、East Vivaldi、East Tignes。
+Bambi 平均斜度 18° · 最大斜度 21° · 長度 650m
+Eva
+East Vivaldi
+East Tignes
+Steamboat-A
+Heavenly View
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 星野TOMAMU滑雪場
+中級推薦滑行 Highway Coaster、Exhibition、Dragon Ridge、Panorama Ridge。（雪道分佈：初級 10 條 ／ 中級 14 條 ／ 高級 4 條）
+Highway Coaster
+Exhibition
+Dragon Ridge
+Panorama Ridge
+Venus
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 Kiroro 滑雪場
+中級推薦滑行 Asari Dynamic、Asari Panorama、Center A、Center B。（雪道分佈：初級 6 條 ／ 中級 8 條 ／ 高級 9 條）
+Asari Dynamic
+Asari Panorama
+Center A
+Center B
+Yoichi Course 1-A
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 神居滑雪場（Kamui Ski Links）
+中級推薦滑行 Gold 3、Gold 2、Roller Coaster、Silky。
+Gold 3
+Gold 2
+Roller Coaster
+Silky
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 二世谷安努普利國際滑雪場
+中級推薦滑行 Utopia Course、Panorama Course、S-Ji Course、Shirakaba Course。
+Utopia Course
+Panorama Course
+S-Ji Course
+Shirakaba Course
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 二世谷花園度假村（HANAZONO）
+中級推薦滑行 Crystal Garden、Stairway to Heaven、Colly's Folly、Parallel。
+Crystal Garden
+Stairway to Heaven
+Colly's Folly
+Parallel
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 二世谷村滑雪度假村
+中級推薦滑行 Superstition、Joyshin、Dabesa、Junkyard。
+Superstition
+Joyshin
+Dabesa
+Junkyard
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 比布滑雪場
+中級推薦滑行 Intermediate course。
+Intermediate course
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 札幌國際滑雪場
+中級推薦滑行 Woody Trail、Swing Trail、Family Trail、Echo Trail。
+Woody Trail
+Swing Trail
+Family Trail
+Echo Trail
+查看該場雪況、地圖、門票、交通、住宿 →
+北海道 札幌手稻滑雪場
+中級推薦滑行 Rainbow Course、City View Cruise、City View Panorama、Paradise Course。
+Rainbow Course
+City View Cruise
+City View Panorama
+Paradise Course
+查看該場雪況、地圖、門票、交通、住宿 →
+東北 · 中級
+山形縣
+東北 · 山形縣 藏王溫泉滑雪場
+中級推薦滑行 Juhyogen Course、Chuo Slope、Utopia Course、Kurohime Course。
+Juhyogen Course
+Chuo Slope
+Utopia Course
+Kurohime Course
+查看該場雪況、地圖、門票、交通、住宿 →
+東北 · 山形縣 米澤滑雪場
+中級推薦滑行 （4）中級、（5）中級、（6）中級、（7）中級。
+（4）中級
+（5）中級
+（6）中級
+（7）中級
+查看該場雪況、地圖、門票、交通、住宿 →
+岩手縣
+東北 · 岩手縣 安比高原滑雪場
+中級推薦滑行 Yamabato Run、Hayabusa Run、Otaka Run、Sailer Long Run。（全場比例：初級 30% ／ 中級 40% ／ 高級 30%）
+Yamabato Run
+Hayabusa Run
+Otaka Run
+Sailer Long Run
+Second No.2
+Second No.1, Sailer 1A/1B, Sekirei 最大斜度 28°
+查看該場雪況、地圖、門票、交通、住宿 →
+東北 · 岩手縣 網張溫泉滑雪場
+中級推薦滑行 Futago Course、Todomatsu Slope、Mizunara Slope。
+Futago Course
+Todomatsu Slope
+Mizunara Slope
+查看該場雪況、地圖、門票、交通、住宿 →
+東北 · 岩手縣 岩手高原滑雪公園
+中級推薦滑行 W1 Course、W3 Course、E2 Course。
+W1 Course
+W3 Course
+E2 Course
+查看該場雪況、地圖、門票、交通、住宿 →
+東北 · 岩手縣 雫石滑雪場
+中級推薦滑行 Downhill Trail、Prince Panorama Trail、Romance Trail、Sunshine Trail。
+Downhill Trail
+Prince Panorama Trail
+Romance Trail
+Sunshine Trail
+查看該場雪況、地圖、門票、交通、住宿 →
+福島縣
+東北 · 福島縣 安達太良高原滑雪場
+中級推薦滑行 初-中級。
+初-中級
+查看該場雪況、地圖、門票、交通、住宿 →
+關東 · 中級
+群馬縣
+關東 · 群馬縣 群馬水上寶台樹滑雪場
+中級推薦滑行 Shirakaba、No. 9、Nandaira、No. 10。
+Shirakaba
+No. 9
+Nandaira
+No. 10
+No. 5
+Panorama
+查看該場雪況、地圖、門票、交通、住宿 →
+關東 · 群馬縣 丸沼高原滑雪場
+中級推薦滑行 Shirane A/B、Rose, Green, Violet A/B。
+Shirane A/B
+Rose, Green, Violet A/B
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 中級
+長野縣
+信越 · 長野縣 白馬八方尾根滑雪場
+中級推薦滑行 Panorama course、Riesen Slalom / Skyline。（全場比例：初級 30% ／ 中級 50% ／ 高級 20%）
+Panorama course
+Riesen Slalom / Skyline 長度 8,000m
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 栂池高原滑雪場
+中級推薦滑行 Hannoki Slope、Shirakaba Slope、Tsuganomori Slope、Maruyama Slope。
+Hannoki Slope
+Shirakaba Slope
+Tsuganomori Slope
+Maruyama Slope
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 野澤溫泉滑雪場
+中級推薦滑行 Yamabiko Course A、Yamabiko Course B、Yamabiko Course C、Karasawa Course。
+Yamabiko Course A
+Yamabiko Course B
+Yamabiko Course C
+Karasawa Course
+Yamabiko
+Skyline 長度 300m
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 輕井澤滑雪場
+中級推薦滑行 Panorama Course、Usagiyama Slope、A1 Parallel, B1 Panorama, D4 Forest。
+Panorama Course
+Usagiyama Slope
+A1 Parallel, B1 Panorama, D4 Forest
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 白馬五龍滑雪場
+中級推薦滑行 Grand Prix Course、Panorama Course、Sunnyway Course、Powder Snow Course。（全場比例：初級 35% ／ 中級 40% ／ 高級 25%）
+Grand Prix Course
+Panorama Course
+Sunnyway Course
+Powder Snow Course
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 白馬岩岳滑雪場
+中級推薦滑行 Sunny Valley Course、View C、View D、East Slope。（全場比例：初級 30% ／ 中級 50% ／ 高級 20%）
+Sunny Valley Course
+View C
+View D
+East Slope
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 斑尾高原滑雪場
+中級推薦滑行 Giant Course、Crystal Course、Powder Wave、Powder Line。
+Giant Course
+Crystal Course
+Powder Wave
+Powder Line
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 菅平高原滑雪場
+中級推薦滑行 大松山富士見、Tengu rinkan、Omatsuyama GO-no-hara / Fujimi。
+大松山富士見
+Tengu rinkan
+Omatsuyama GO-no-hara / Fujimi
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 富士見全景度假村
+中級推薦滑行 滑走不可。
+滑走不可
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 白馬 Cortina 滑雪場
+中級推薦滑行 Itadaira Course、Itadaira Forest Course、Mt. Hieda Forest Course、Kamoshika Course。
+Itadaira Course
+Itadaira Forest Course
+Mt. Hieda Forest Course
+Kamoshika Course
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 龍王滑雪公園
+中級推薦滑行 3.Mid 雪道區、4.Green 雪道區、5.Blue 雪道區、6.B滑道。
+3.Mid 雪道區
+4.Green 雪道區
+5.Blue 雪道區
+6.B滑道
+6.C滑道
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 白樺湖 Royal Hill 滑雪場
+中級推薦滑行 雷鳥滑道。
+雷鳥滑道
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 戶隱滑雪場
+中級推薦滑行 高妻滑道（中級者） 最大斜度27°/ 平均斜度18°/ 距離600m、全景滑道（中級者） 最大斜度18°/ 平均斜度15°/ 距離340m。
+高妻滑道（中級者） 最大斜度27°/ 平均斜度18°/ 距離600m
+全景滑道（中級者） 最大斜度18°/ 平均斜度15°/ 距離340m
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 長野縣 白馬佐野坂滑雪場
+中級推薦滑行 Lake Down Course、Paradise Downhill、No. 2 Quad Slope。（全場比例：初級 40% ／ 中級 40% ／ 高級 20%）
+Lake Down Course
+Paradise Downhill
+No. 2 Quad Slope
+查看該場雪況、地圖、門票、交通、住宿 →
+新潟縣
+信越 · 新潟縣 GALA湯澤
+中級推薦滑行 Roman Holiday、Broadway、Super Broadway、Grenoble。
+Roman Holiday
+Broadway
+Super Broadway
+Grenoble
+Gigi, Broadway, Grenoble, Falcon
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 赤倉溫泉滑雪場
+中級推薦滑行 Alpen Course、Panorama Course、Slalom Course、Utopia A Course。
+Alpen Course
+Panorama Course
+Slalom Course
+Utopia A Course
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 苗場滑雪場
+中級推薦滑行 Takenokoyama Skyline Trail、Women's Riesen Slalom Trail、High-Speed Lift No. 4 Trail、Trail No. 3。
+Takenokoyama Skyline Trail
+Women's Riesen Slalom Trail
+High-Speed Lift No. 4 Trail
+Trail No. 3
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 神樂滑雪場
+中級推薦滑行 Kagura Main Trail (F1)、Panorama Trail (H1)、Challenge Trail (Y3)、Sunshine Trail (C1)。
+Kagura Main Trail (F1)
+Panorama Trail (H1)
+Challenge Trail (Y3)
+Sunshine Trail (C1)
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 石打丸山滑雪場
+中級推薦滑行 Dynamic B Course、Sailer Course、Sunrise Line、Gengoro Course。
+Dynamic B Course
+Sailer Course
+Sunrise Line
+Gengoro Course
+Forest Course
+Ginza gelande
+Sailer, Daimaruyama, Ridge etc.
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 上越國際滑雪場
+中級推薦滑行 Panorama No.3 Main / Ridge、Mina No.2、Nagamine 1–3。
+Panorama No.3 Main / Ridge
+Mina No.2
+Nagamine 1–3
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 舞子滑雪度假村
+中級推薦滑行 GinGin Course、GuiGui Course、Nagamine Slope。
+GinGin Course
+GuiGui Course
+Nagamine Slope
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 Muica 滑雪度假村
+中級推薦滑行 中級滑道名。
+中級滑道名
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 妙高杉之原滑雪場
+中級推薦滑行 Panorama Trail、Bunanoki Trail、Giant Trail。
+Panorama Trail
+Bunanoki Trail
+Giant Trail
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 Ninox 滑雪公園
+中級推薦滑行 滑道。
+滑道
+查看該場雪況、地圖、門票、交通、住宿 →
+信越 · 新潟縣 湯澤中里滑雪度假村
+中級推薦滑行 中級者滑道。
+中級者滑道
+查看該場雪況、地圖、門票、交通、住宿 →
+北陸 · 中級
+富山縣
+北陸 · 富山縣 立山山麓滑雪場
+中級推薦滑行 1,400m。
+1,400m
+查看該場雪況、地圖、門票、交通、住宿 →
+東海 · 中級
+岐阜縣
+東海 · 岐阜縣 明寶滑雪場
+中級推薦滑行 Beta 1000, 900, 500、Beta 300。
+Beta 1000, 900, 500
+Beta 300
+查看該場雪況、地圖、門票、交通、住宿 →
+東海 · 岐阜縣 高鷲滑雪場
+中級推薦滑行 Diamond Course、Gold Course。
+Diamond Course 最大斜度 17° · 長度 2,500m
+Gold Course 最大斜度 18° · 長度 520m
+查看該場雪況、地圖、門票、交通、住宿 →
+近畿・西日本 · 中級
+廣島縣
+近畿・西日本 · 廣島縣 女鹿平溫泉滑雪場
+中級推薦滑行 滑走不可。
+滑走不可
+查看該場雪況、地圖、門票、交通、住宿 →
+
+## English Home & Official Area Passes
+Source URL: https://japan-ski-guide-html.vercel.app/en/passes/
+
+Area Passes Official Multi-Resort Ski Passes
+Official Area Pass Hakuba Valley All-Mountain Day Pass (2026–27)
+Covers 10 official Hakuba Valley member resorts.
+Official 1–10 day pass table.
+Ticket Age Price Season
+1 day pass Adult ¥11,100 JPY Official Pass Rate (see resort page)
+1 day pass Child ¥6,400 JPY Official Pass Rate (see resort page)
+2 day pass Adult ¥21,800 JPY Official Pass Rate (see resort page)
+2 day pass Child ¥12,500 JPY Official Pass Rate (see resort page)
+3 day pass Adult ¥32,200 JPY Official Pass Rate (see resort page)
+3 day pass Child ¥18,100 JPY Official Pass Rate (see resort page)
+4 day pass Adult ¥42,800 JPY Official Pass Rate (see resort page)
+4 day pass Child ¥23,900 JPY Official Pass Rate (see resort page)
+5 day pass Adult ¥53,400 JPY Official Pass Rate (see resort page)
+5 day pass Child ¥29,700 JPY Official Pass Rate (see resort page)
+6 day pass Adult ¥63,900 JPY Official Pass Rate (see resort page)
+6 day pass Child ¥35,900 JPY Official Pass Rate (see resort page)
+Prices fluctuate by season, date, and age band — always recheck the official ticket page before booking.
+Official Area Pass Page ↗
+Official Area Pass Niseko United All Mountain Pass (2026–27)
+Covers Grand Hirafu, HANAZONO, Niseko Village, Annupuri. Excludes Niseko Moiwa.
+Official lift ticket & season pass rates.
+Ticket Age Price Season
+12Point Ticket Adult ¥7,500 JPY Official Pass Rate (see resort page)
+12Point Ticket Official Pass Rate (see resort page) ¥5,700 JPY Official Pass Rate (see resort page)
+12Point Ticket Official Pass Rate (see resort page) ¥6,800 JPY Official Pass Rate (see resort page)
+12Point Ticket Official Pass Rate (see resort page) ¥6,800 JPY Official Pass Rate (see resort page)
+1-Day Pass Adult ¥13,500 JPY Official Pass Rate (see resort page)
+1-Day Pass Official Pass Rate (see resort page) ¥8,100 JPY Official Pass Rate (see resort page)
+1-Day Pass Official Pass Rate (see resort page) ¥11,500 JPY Official Pass Rate (see resort page)
+1-Day Pass Official Pass Rate (see resort page) ¥11,500 JPY Official Pass Rate (see resort page)
+2-Day Pass Adult ¥26,500 JPY Official Pass Rate (see resort page)
+2-Day Pass Official Pass Rate (see resort page) ¥15,900 JPY Official Pass Rate (see resort page)
+2-Day Pass Official Pass Rate (see resort page) ¥22,500 JPY Official Pass Rate (see resort page)
+2-Day Pass Official Pass Rate (see resort page) ¥22,500 JPY Official Pass Rate (see resort page)
+Prices fluctuate by season, date, and age band — always recheck the official ticket page before booking.
+Official Area Pass Page ↗
+Official Area Pass YUZAWA SNOW LINK Three-Mountain Pass (2026–27)
+ONLY Yuzawa Kogen, GALA Yuzawa, Ishiuchi Maruyama. Excludes Iwappara & Kandatsu.
+1-day Adult ¥10,300 / Child ¥6,500 (2026-12-24 to 2027-03-22).
+Ticket Age Price Season
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥10,300 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥6,500 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥9,300 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥6,000 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥18,500 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥11,000 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥17,500 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥10,000 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥26,500 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥15,500 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥24,500 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥14,000 JPY
+Prices fluctuate by season, date, and age band — always recheck the official ticket page before booking.
+Official Area Pass Page ↗
+Official Area Pass Yuzawa &amp; Minami-Uonuma Common Lift Tickets (ELEVEN+)
+ELEVEN+ covers 17 official resorts (incl. NASPA Ski Garden).
+Important: Exchange-for-one-resort-1-day-ticket (or hour-pass), NOT unlimited same-day roaming.
+Ticket Age Price Season
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥7,500 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥6,000 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥150,000 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥18,000 JPY
+Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥15,000 JPY
+Prices fluctuate by season, date, and age band — always recheck the official ticket page before booking.
+Official Area Pass Page ↗
+

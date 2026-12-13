@@ -1,0 +1,60 @@
+{
+  "title": "日本滑雪場完整資料包（官方地圖／門票／纜車雪況連結擴充，2026-12-04）",
+  "retrieved_at_hkt": "2026-12-05 (Hong Kong Time, UTC+8)",
+  "snowjapan_directory_retrieved_at_hkt": "2026-11-26 (Hong Kong Time, UTC+8)",
+  "audience_note": "資料供之後的日本滑雪網站使用。對訪客文字以繁體中文為主；日文英文官方名只作次要標註。不要把網站寫成只限香港用。",
+  "files": {
+    "directory.json": "478 筆目錄，部分有 Wikidata 座標、本輪已核實官方站／地圖／直播，以及僅限慣用或官方繁中譯名的 name_zh_hant。",
+    "beginner-index.json": "初級索引：8 個地域、32 個有名單場的都道府縣全部列出；已核實建議與「尚未核實適合程度」的具名場分開。",
+    "intermediate-index.json": "中級索引：結構與初級索引相同。",
+    "official-maps.json": "已核實官方地圖／課程頁 URL（PDF 只連不存）＋ OSM／OpenSnowMap 說明。",
+    "livestreams.json": "已核實官方直播頁。",
+    "recommended-runs.json": "較早整理的官方具名滑道；本輪新增的官方滑道亦已寫入兩個索引。",
+    "rentals.json": "官方租賃入口。",
+    "lodging.json": "住宿原則＋官方住宿連結。",
+    "tickets-passes.json": "官方票務與區域通票（含 Niseko United 2026–27 示例價、YUZAWA SNOW LINK、ELEVEN+）。",
+    "schools.json": "官方學校／課程頁。",
+    "season-snow-check.json": "何時去、如何查官方雪況。",
+    "meta.json": "本檔。",
+    "official-status.json": "已核實官方纜車運作／雪況／科目狀態頁（只連出，不做本站即時 API）。",
+    "official-links.json": "478 場官方站／地圖／門票／雪況欄位總表（2026-12-04）。",
+    "official-links-coverage.json": "本輪覆蓋率計數。"
+  },
+  "coverage": {
+    "directory_total": 478,
+    "name_zh_hant": 43,
+    "official_websites": 189,
+    "official_maps_in_directory": 158,
+    "livestreams_in_directory": 12,
+    "wikidata_coords": 264,
+    "official_map_records": 118,
+    "livestream_records": 16,
+    "rental_entries": 19,
+    "official_lodging_pages": 13,
+    "resort_ticket_pages": 136,
+    "area_passes": 4,
+    "school_pages": 20,
+    "beginner_index": {
+      "regions": 8,
+      "prefectures": 32,
+      "resorts_in_directory": 478,
+      "verified_recommendations": 20,
+      "named_only_unverified": 458
+    },
+    "intermediate_index": {
+      "regions": 8,
+      "prefectures": 32,
+      "resorts_in_directory": 478,
+      "verified_recommendations": 20,
+      "named_only_unverified": 458
+    },
+    "new_legal_images_in_this_pass": 0,
+    "official_websites_http200_wikidata_this_pass": 88,
+    "official_ticket_pages": 156,
+    "dated_official_example_price_on_resort_ticket_page": 102,
+    "dated_official_example_price_including_area_pass_coverage": 113,
+    "official_lift_or_trail_or_snow_status": 96,
+    "official_websites_pending": 289,
+    "fully_complete_five_fields": 59
+  }
+}

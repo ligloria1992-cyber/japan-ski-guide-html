@@ -1,0 +1,346 @@
+{
+ "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+ "rule": "Only official resort rental pages or shops named on official pages. No invented shops, hours, or prices. Do not treat prices visible in the GALA rental-counter photo as current. City/airport shops were not systematically verified in this pass and are left blank rather than guessed.",
+ "city_and_airport_shops": {
+  "status": "待確認 / not verified in this pass",
+  "note": "No Tokyo, Sapporo, or airport rental shops were independently verified with official pages in this pass. Prefer official on-mountain rental pages. Do not invent city shop names or prices."
+ },
+ "items": [
+  {
+   "resort_name_ja": "猪苗代スキー場",
+   "resort_name_en": "Inawashiro Ski Area",
+   "place_name": "レンタルショップ（スキー・スノーボード）",
+   "location": "Official on-mountain rental shop page (address details on the official page).",
+   "url": "https://www.inawashiro-ski.com/service/rentalshop/",
+   "kind": "official_resort_rental",
+   "notes": "Official FAQ states goggles, gloves and hats are not rented and should be prepared by the guest (also sold at the shop). Equipment swap ski↔snowboard is possible with a fee stated on the FAQ as 1,000 yen per swap — quote with date and “confirm current fee on official page”. There is also /lift/rental/ on the official site (confirm what that page covers before labelling it).",
+   "sources": [
+    {
+     "source_name": "絶景・猪苗代スキー場 レンタルショップ",
+     "source_url": "https://www.inawashiro-ski.com/service/rentalshop/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "絶景・猪苗代スキー場 FAQ",
+     "source_url": "https://www.inawashiro-ski.com/faq/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "白馬八方尾根スキー場",
+   "resort_name_en": "Hakuba Happo-One Snow Resort",
+   "place_name": "Official Happo gear rental listing (multiple named shops)",
+   "location": "Hakuba village / Happo base; individual shop addresses are on the official rental page.",
+   "url": "https://www.happo-one.jp/en/shop/rental/",
+   "kind": "official_resort_rental_directory",
+   "named_shops_on_official_page": [
+    "SPICY RENTAL (Echoland and Wadano)",
+    "Rhythm (Rhythm Hakuba and Rhythm Happo)",
+    "CENTRAL SNOWSPORTS",
+    "WOODY RENTAL (Shop 1 near Happo Info Center; Shop 2 near Happo Gondola)",
+    "HEAD Sports Station",
+    "RAINBOW RENTAL (Echoland Store and Highland Store)"
+   ],
+   "language_note": "Official rental page: shops provide information in English, some Chinese as well as Japanese; English-speaking staff can assist with boot fitting. The page does not specify Cantonese vs Mandarin.",
+   "sources": [
+    {
+     "source_name": "Hakuba Happo-One official English gear rental",
+     "source_url": "https://www.happo-one.jp/en/shop/rental/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "ガーラ湯沢スキー場",
+   "resort_name_en": "GALA Yuzawa",
+   "place_name": "GALA official rental",
+   "location": "On-mountain / official rental page.",
+   "url": "https://gala.co.jp/winter/rental/",
+   "kind": "official_resort_rental",
+   "notes": "Official rental page (HTTP 200). Do not quote prices from the Wikimedia rental-counter photograph.",
+   "sources": [
+    {
+     "source_name": "ガーラ湯沢公式 レンタル",
+     "source_url": "https://gala.co.jp/winter/rental/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "つがいけマウンテンリゾート",
+   "resort_name_en": "Tsugaike Mountain Resort",
+   "place_name": "Official Tsugaike rental page (lists named shops on the official gelande/rental pages)",
+   "location": "Official page names shops including a location under Hotel Sunplaza Tsugaike (about 2 minutes on foot from the gondola base, B1) and レンタルジャムスポーツ らくらくレンタル in front of 鐘の鳴る丘ゲレンデ, plus A&M スポーツ. Confirm current details on the official rental page.",
+   "url": "https://www.tsugaike.gr.jp/rental",
+   "kind": "official_resort_rental",
+   "notes": "Official rental page HTTP 200. Official gelande page also mentions these shops and a rental_price.pdf on the official domain — link the PDF if used, do not store it as a site asset, and do not invent prices.",
+   "sources": [
+    {
+     "source_name": "公式 つがいけ レンタル",
+     "source_url": "https://www.tsugaike.gr.jp/rental",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "公式 つがいけ ゲレンデ（店舗案内を含む）",
+     "source_url": "https://www.tsugaike.gr.jp/gelande",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "野沢温泉スキー場",
+   "resort_name_en": "Nozawa Onsen Snow Resort",
+   "place_name": "Official resort rental shop + other rental shops listing",
+   "location": "Official hire pages (resort shop and other shops).",
+   "url": "https://en.nozawaski.com/the-mountain/hire/resort-rental-shop/",
+   "related_url": "https://en.nozawaski.com/the-mountain/hire/other-rental-shops/",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "Nozawa official resort rental shop",
+     "source_url": "https://en.nozawaski.com/the-mountain/hire/resort-rental-shop/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "Nozawa official other rental shops",
+     "source_url": "https://en.nozawaski.com/the-mountain/hire/other-rental-shops/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "グランヒラフ",
+   "resort_name_en": "Niseko Tokyu Grand HIRAFU",
+   "place_name": "Official Hirafu rentals page (includes .Base SHOP and other official listings)",
+   "location": "Official page; .Base SHOP is presented as next to the Ace Gondola base on official site materials. Confirm current shop list on the rentals page.",
+   "url": "https://en.grand-hirafu.jp/snow/rentals/",
+   "related_url": "https://en.grand-hirafu.jp/snow/shops/base-shop/",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "Grand HIRAFU official rentals",
+     "source_url": "https://en.grand-hirafu.jp/snow/rentals/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "Grand HIRAFU official .Base SHOP",
+     "source_url": "https://en.grand-hirafu.jp/snow/shops/base-shop/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "ニセコユナイテッド",
+   "resort_name_en": "Niseko United",
+   "place_name": "Niseko United official rentals portal",
+   "location": "Area-wide official rental listing.",
+   "url": "https://www.niseko.ne.jp/en/niseko-rentals/",
+   "kind": "official_area_rental_directory",
+   "sources": [
+    {
+     "source_name": "Niseko United official rentals",
+     "source_url": "https://www.niseko.ne.jp/en/niseko-rentals/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "ルスツリゾート",
+   "resort_name_en": "Rusutsu Resort",
+   "place_name": "Official rentals station / ski rentals",
+   "location": "On-resort official rental pages.",
+   "url": "https://rusutsu.com/en/rentals-station/",
+   "related_urls": [
+    "https://rusutsu.com/en/ski-rentals/",
+    "https://rusutsu.com/en/snowboard-rentals/",
+    "https://rusutsu.com/en/other-rentals/"
+   ],
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "Rusutsu official rentals station",
+     "source_url": "https://rusutsu.com/en/rentals-station/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "Rusutsu official ski rentals",
+     "source_url": "https://rusutsu.com/en/ski-rentals/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "富良野スキー場",
+   "resort_name_en": "Furano Ski Area",
+   "place_name": "Sports Plaza Furano official rental page (linked from Prince Furano official site)",
+   "location": "Official Prince Furano page also states rentals at Prince Hotels, Furano Ropeway Station, and Kitanomine Gondola Station — confirm current wording on the official HTML before quoting locations as a definitive list.",
+   "url": "https://www.spfurano.com/en/rentalski.html",
+   "kind": "official_linked_rental",
+   "notes": "HTTP 200. Linked from https://www.princehotels.com/en/ski/furano/.",
+   "sources": [
+    {
+     "source_name": "Sports Plaza Furano official rental (EN)",
+     "source_url": "https://www.spfurano.com/en/rentalski.html",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "Prince Snow Resorts Furano official site",
+     "source_url": "https://www.princehotels.com/en/ski/furano/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "安比高原スキー場",
+   "resort_name_en": "APPI / Appi Kogen",
+   "place_name": "APPI official rental",
+   "location": "On-resort official rental page.",
+   "url": "https://www.appi.co.jp/snow-mountain-resort/rental/",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "APPI 公式レンタル",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/rental/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "蔵王温泉スキー場",
+   "resort_name_en": "Zao Onsen Ski Area",
+   "place_name": "蔵王温泉公式レンタル",
+   "location": "Official rental page (extracted text is short; confirm shop names on the page).",
+   "url": "https://zaomountainresort.com/rental/",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "蔵王温泉公式レンタル",
+     "source_url": "https://zaomountainresort.com/rental/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "爺ガ岳スキー場",
+   "resort_name_en": "Jigatake",
+   "place_name": "官方施設ガイド（レンタル）／公式頁",
+   "location": "On-resort; details on official guide page.",
+   "url": "https://jiigatake.com/guide/",
+   "kind": "official_resort_rental_or_facilities",
+   "sources": [
+    {
+     "source_name": "爺ガ岳公式 施設ガイド",
+     "source_url": "https://jiigatake.com/guide/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "白馬岩岳",
+   "resort_name_en": "Iwatake",
+   "place_name": "白馬岩岳公式レンタル",
+   "location": "On-resort official rental page.",
+   "url": "https://iwatake-mountain-resort.com/winter/rental",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "白馬岩岳公式レンタル",
+     "source_url": "https://iwatake-mountain-resort.com/winter/rental",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "エイブル白馬五竜",
+   "resort_name_en": "ABLE Hakuba GORYU",
+   "place_name": "Official Goryu / Iimori rentals",
+   "location": "Official rental pages.",
+   "url": "https://www.hakubagoryu.jp/en/ski-en/rental/goryu-rentals/",
+   "related_url": "https://www.hakubagoryu.jp/en/ski-en/rental/iimori-rentals/",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "Goryu official rentals",
+     "source_url": "https://www.hakubagoryu.jp/en/ski-en/rental/goryu-rentals/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "めいほうスキー場",
+   "resort_name_en": "Meiho",
+   "place_name": "めいほう公式レンタル",
+   "location": "On-resort.",
+   "url": "https://www.meihoski.co.jp/rentals/",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "めいほう公式レンタル",
+     "source_url": "https://www.meihoski.co.jp/rentals/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "高鷲スノーパーク",
+   "resort_name_en": "Takasu",
+   "place_name": "高鷲公式レンタル",
+   "location": "On-resort.",
+   "url": "https://www.takasu.gr.jp/rental/",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "高鷲公式レンタル",
+     "source_url": "https://www.takasu.gr.jp/rental/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "丸沼高原",
+   "resort_name_en": "Marunuma",
+   "place_name": "丸沼公式レンタル",
+   "location": "On-resort.",
+   "url": "https://www.marunuma.jp/winter/rental/",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "丸沼公式レンタル",
+     "source_url": "https://www.marunuma.jp/winter/rental/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "上越国際",
+   "resort_name_en": "Joetsu Kokusai",
+   "place_name": "上越国際公式レンタル",
+   "location": "On-resort.",
+   "url": "https://jkokusai.co.jp/ski/rental/",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "上越国際公式レンタル",
+     "source_url": "https://jkokusai.co.jp/ski/rental/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "石打丸山",
+   "resort_name_en": "Ishiuchi",
+   "place_name": "石打丸山公式レンタル",
+   "location": "On-resort.",
+   "url": "https://ishiuchi.or.jp/winter/rental/",
+   "kind": "official_resort_rental",
+   "sources": [
+    {
+     "source_name": "石打丸山公式レンタル",
+     "source_url": "https://ishiuchi.or.jp/winter/rental/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  }
+ ]
+}

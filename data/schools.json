@@ -1,0 +1,342 @@
+{
+ "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+ "rule": "Only official school/lesson pages. Languages (Cantonese / Mandarin / English) only if the official page says so. No invented timetables or tuition. Lesson price PDFs may be linked, not stored as required site assets, and figures must not be copied as if they were confirmed current without a date note.",
+ "items": [
+  {
+   "resort_name_ja": "猪苗代スキー場",
+   "resort_name_en": "Inawashiro Ski Area",
+   "school_name": "ほめちぎる猪苗代グローバルスノースクール（H-IGSS）",
+   "url": "https://www.inawashiro-ski.com/school/inawashiro-global-snow-school/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "language_note": "Official school page exists. A language-of-instruction statement (English / Mandarin / Cantonese) was not clearly extracted in this pass — leave languages blank rather than assume from the word グローバル or from a shuttle menu item 「英会話＆スキーレッスン無料送迎」.",
+   "sources": [
+    {
+     "source_name": "絶景・猪苗代スキー場 公式スクール",
+     "source_url": "https://www.inawashiro-ski.com/school/inawashiro-global-snow-school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "白馬八方尾根スキー場",
+   "resort_name_en": "Hakuba Happo-One Snow Resort",
+   "school_name": "Official Happo school page (lists Evergreen International Ski School and Hakuba Happo-one Ski & Snowboard School)",
+   "url": "https://www.happo-one.jp/en/school/",
+   "http_status": "200",
+   "languages_officially_stated": "English (Evergreen International Ski School, as stated on the official school page: English-language snowsport school, teaching in Hakuba since 2000).",
+   "language_note": "Official Happo language switcher labels Traditional Chinese (Taiwan / Hong Kong) pages as “link for unofficial page” — do not treat those as official Happo Chinese lesson pages. No official Cantonese/Mandarin lesson claim was copied from the official school page in this pass.",
+   "sources": [
+    {
+     "source_name": "Hakuba Happo-One official school page",
+     "source_url": "https://www.happo-one.jp/en/school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "つがいけマウンテンリゾート",
+   "resort_name_en": "Tsugaike Mountain Resort",
+   "school_name": "公式 つがいけ スクール（公式頁同時連結 Evergreen）",
+   "url": "https://www.tsugaike.gr.jp/school",
+   "http_status": "200",
+   "related_urls": [
+    "https://www.evergreen-skischool.com/jp/"
+   ],
+   "languages_officially_stated": "",
+   "language_note": "Official school page HTTP 200. Official gelande/rental pages link https://www.evergreen-skischool.com/jp/. Evergreen’s own language offer should be quoted only from Evergreen or from a statement on the Tsugaike official page, not assumed.",
+   "sources": [
+    {
+     "source_name": "公式 つがいけ スクール",
+     "source_url": "https://www.tsugaike.gr.jp/school",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "ガーラ湯沢スキー場",
+   "resort_name_en": "GALA Yuzawa",
+   "school_name": "GALA official examination / school page",
+   "url": "https://gala.co.jp/winter/examination-school/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "language_note": "Official page exists. Language of instruction not recorded as an official quote in this pass.",
+   "sources": [
+    {
+     "source_name": "ガーラ湯沢公式 スクール",
+     "source_url": "https://gala.co.jp/winter/examination-school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "野沢温泉スキー場",
+   "resort_name_en": "Nozawa Onsen Snow Resort",
+   "school_name": "Official Nozawa ski school page",
+   "url": "https://en.nozawaski.com/the-mountain/lesson/ski-school/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "language_note": "Official lesson page HTTP 200. Languages only if re-quoted from that page at publish time.",
+   "sources": [
+    {
+     "source_name": "Nozawa official ski school",
+     "source_url": "https://en.nozawaski.com/the-mountain/lesson/ski-school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "グランヒラフ",
+   "resort_name_en": "Niseko Tokyu Grand HIRAFU",
+   "school_name": "Official Hirafu schools page",
+   "url": "https://en.grand-hirafu.jp/snow/schools/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "sources": [
+    {
+     "source_name": "Grand HIRAFU official schools",
+     "source_url": "https://en.grand-hirafu.jp/snow/schools/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "ニセコユナイテッド",
+   "resort_name_en": "Niseko United",
+   "school_name": "Niseko United official ski school / affiliate school pages",
+   "url": "https://www.niseko.ne.jp/en/niseko-ski-school/",
+   "http_status": "200",
+   "related_urls": [
+    "https://www.niseko.ne.jp/en/affiliate-school/"
+   ],
+   "languages_officially_stated": "",
+   "sources": [
+    {
+     "source_name": "Niseko United official ski school",
+     "source_url": "https://www.niseko.ne.jp/en/niseko-ski-school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "ルスツリゾート",
+   "resort_name_en": "Rusutsu Resort",
+   "school_name": "Official international ski / snowboard / kids lessons pages",
+   "url": "https://rusutsu.com/en/international-ski-lessons/",
+   "http_status": "",
+   "related_urls": [
+    "https://rusutsu.com/en/international-snowboard-lessons/",
+    "https://rusutsu.com/en/kids-ski-lessons/",
+    "https://rusutsu.com/en/nursery-school/"
+   ],
+   "notes": "https://rusutsu.com/en/international-snowboard-lessons/ was fetched HTTP 200 in this pass. The international-ski and kids-lesson URLs are linked from the official site but were not separately re-fetched; confirm HTTP 200 before making buttons.",
+   "languages_officially_stated": "",
+   "language_note": "Pages are labelled International lessons on the official English site; quote specific languages only if the official lesson page lists them.",
+   "sources": [
+    {
+     "source_name": "Rusutsu official international snowboard lessons",
+     "source_url": "https://rusutsu.com/en/international-snowboard-lessons/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "富良野スキー場",
+   "resort_name_en": "Furano Ski Area",
+   "school_name": "Official Prince Furano “Lessons and Guides” / official school overview PDF (link only) and official-linked schools",
+   "url": "https://www.princehotels.com/en/ski/furano/",
+   "related_urls": [
+    "https://www.princehotels.com/en/ski/furano/overview_of_official_ski_snowboard_schools.pdf",
+    "https://www.pandarumankidsschool.com/en/furano",
+    "http://www.furanosnowsportschool.com/daycare/daycare.html",
+    "http://www.fiss.jp/english_speaking_ski_snowboard_lessons_in_japan/"
+   ],
+   "notes": "The official Furano page links an official schools overview PDF (HEAD 200) — link, do not store — plus Pandaruman Kids School, Furano Snow Sport School daycare, and FISS “English speaking ski snowboard lessons in Japan”. Treat linked third-party school sites as official-linked, and confirm languages on those pages. Official Prince text also strongly recommends lessons for beginners (safety section).",
+   "languages_officially_stated": "English is named in the official-linked FISS page title “english_speaking_ski_snowboard_lessons_in_japan”; confirm current offer on that site. Other languages 待確認.",
+   "sources": [
+    {
+     "source_name": "Prince Snow Resorts Furano official site",
+     "source_url": "https://www.princehotels.com/en/ski/furano/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "Furano official ski/snowboard schools overview PDF (link only, HEAD 200)",
+     "source_url": "https://www.princehotels.com/en/ski/furano/overview_of_official_ski_snowboard_schools.pdf",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "安比高原スキー場",
+   "resort_name_en": "APPI / Appi Kogen",
+   "school_name": "APPI official school page (also links APPI Ski and Snowboard School site)",
+   "url": "https://www.appi.co.jp/snow-mountain-resort/school/",
+   "http_status": "200",
+   "related_urls": [
+    "https://www.appi-ski-and-snowboard-school.com/"
+   ],
+   "languages_officially_stated": "",
+   "sources": [
+    {
+     "source_name": "APPI 公式スクール",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "蔵王温泉スキー場",
+   "resort_name_en": "Zao Onsen Ski Area",
+   "school_name": "蔵王温泉公式スクール",
+   "url": "https://zaomountainresort.com/school/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "notes": "Official page exists; extracted text is short. Confirm lesson languages on the page before stating them.",
+   "sources": [
+    {
+     "source_name": "蔵王温泉公式スクール",
+     "source_url": "https://zaomountainresort.com/school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "軽井沢プリンスホテルスキー場",
+   "resort_name_en": "Karuizawa Prince Hotel Ski Resort",
+   "school_name": "Official “Lessons and Guides” section on the Prince Karuizawa ski site",
+   "url": "https://www.princehotels.com/en/ski/karuizawa/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "language_note": "Official site has a Lessons and Guides section. A dedicated sub-URL and language list were not isolated in this pass.",
+   "notes": "Official safety text on the same site strongly recommends lessons for beginners.",
+   "sources": [
+    {
+     "source_name": "Prince Snow Resorts Karuizawa official site",
+     "source_url": "https://www.princehotels.com/en/ski/karuizawa/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "爺ガ岳スキー場",
+   "resort_name_en": "Jigatake",
+   "school_name": "爺ガ岳公式スクール",
+   "url": "https://jiigatake.com/school/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "sources": [
+    {
+     "source_name": "爺ガ岳公式スクール",
+     "source_url": "https://jiigatake.com/school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "白馬岩岳",
+   "resort_name_en": "Iwatake",
+   "school_name": "白馬岩岳公式スクール",
+   "url": "https://iwatake-mountain-resort.com/winter/school",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "sources": [
+    {
+     "source_name": "白馬岩岳公式スクール",
+     "source_url": "https://iwatake-mountain-resort.com/winter/school",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "エイブル白馬五竜",
+   "resort_name_en": "ABLE Hakuba GORYU",
+   "school_name": "Official school and lessons (page mentions multi-language lessons; quote specific languages only from that page)",
+   "url": "https://www.hakubagoryu.jp/en/ski-en/school-and-lessons/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "language_note": "Official English homepage text says “multi-language lessons”. Do not list Cantonese/Mandarin/English unless the lesson page itself names them.",
+   "sources": [
+    {
+     "source_name": "Goryu official school and lessons",
+     "source_url": "https://www.hakubagoryu.jp/en/ski-en/school-and-lessons/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "高鷲スノーパーク",
+   "resort_name_en": "Takasu",
+   "school_name": "高鷲公式スクール",
+   "url": "https://www.takasu.gr.jp/school/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "sources": [
+    {
+     "source_name": "高鷲公式スクール",
+     "source_url": "https://www.takasu.gr.jp/school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "丸沼高原",
+   "resort_name_en": "Marunuma",
+   "school_name": "丸沼公式スクール",
+   "url": "https://www.marunuma.jp/winter/school/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "sources": [
+    {
+     "source_name": "丸沼公式スクール",
+     "source_url": "https://www.marunuma.jp/winter/school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "上越国際",
+   "resort_name_en": "Joetsu Kokusai",
+   "school_name": "上越国際公式スクール",
+   "url": "https://jkokusai.co.jp/ski/school/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "sources": [
+    {
+     "source_name": "上越国際公式スクール",
+     "source_url": "https://jkokusai.co.jp/ski/school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "石打丸山",
+   "resort_name_en": "Ishiuchi",
+   "school_name": "石打丸山公式スキー学校",
+   "url": "https://ishiuchi.or.jp/winter/ski-school/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "sources": [
+    {
+     "source_name": "石打丸山公式スキー学校",
+     "source_url": "https://ishiuchi.or.jp/winter/ski-school/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "星野トマム",
+   "resort_name_en": "TOMAMU",
+   "school_name": "トマム公式レッスン",
+   "url": "https://www.snowtomamu.jp/winter/ski/lesson/",
+   "http_status": "200",
+   "languages_officially_stated": "",
+   "sources": [
+    {
+     "source_name": "星野トマム公式レッスン",
+     "source_url": "https://www.snowtomamu.jp/winter/ski/lesson/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  }
+ ]
+}

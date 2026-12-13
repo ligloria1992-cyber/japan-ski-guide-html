@@ -1,0 +1,147 @@
+{
+ "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+ "principles": {
+  "title": "How to choose lodging (principles, not prices or invented room counts)",
+  "items": [
+   {
+    "theme": "On-mountain / ski-in ski-out hotel",
+    "text": "Staying at an official on-mountain hotel or ski-in facility usually shortens the morning transfer and keeps rental and school close. This often suits beginners and families who want a simple day, but availability and cost vary — always check the official lodging page. Example official properties/pages: Rusutsu Resort Hotel (official hotel page), Prince hotels at Furano and Karuizawa, APPI official hotels page."
+   },
+   {
+    "theme": "Onsen village at the base",
+    "text": "Some resorts sit above a historic onsen village (official destinations include Nozawa Onsen and Zao Onsen, and Akakura Onsen as a place name). Lodging is often in the village rather than on the piste, with a walk, slope transfer, or local transport to the lifts. This suits travellers who want onsen and village life as part of the trip. Use official village / resort lodging directories; do not invent inn names or room counts."
+   },
+   {
+    "theme": "Downhill or station town",
+    "text": "Some areas concentrate lodging in a downhill or station town, with a lift, ropeway, or shuttle up to the snow (GALA Yuzawa is officially a station-connected resort; Yuzawa town lodging is commonly used but individual hotels were not verified as a list in this pass). This can be convenient for rail access. Confirm official access and lodging partners rather than assuming a walk to the piste."
+   },
+   {
+    "theme": "Beginner vs intermediate trip context",
+    "text": "For a first trip, official guidance across several resorts emphasises staying close to gentle base areas, rental, and ski school (for example Happo’s Sakka / Nakiyama school area, Hirafu Ace base shops, Tsugaike gondola-base rental). Intermediate skiers may accept a longer transfer to reach a connected valley or multi-resort pass (Hakuba Valley, Niseko United) — still use official lodging and access pages, and do not invent shuttle times."
+   },
+   {
+    "theme": "Onsen and transfer",
+    "text": "Onsen access and transfer time are practical filters, not quality ratings. Official sites and official lodging directories are the source for what is “officially associated” with a resort. Do not invent drive times, shuttle frequencies, or “best hotel” rankings."
+   }
+  ],
+  "note": "These principles are planning guidance. They are not reviews and do not replace official lodging pages."
+ },
+ "official_lodging_pages": [
+  {
+   "resort_name_ja": "猪苗代スキー場",
+   "resort_name_en": "Inawashiro Ski Area",
+   "url": "https://www.inawashiro-ski.com/hotels/",
+   "http_status": "200",
+   "source_name": "絶景・猪苗代スキー場 おすすめ宿泊施設",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "note": "Official recommended lodging list. Do not invent prices or room counts from this research file."
+  },
+  {
+   "resort_name_ja": "安比高原スキー場",
+   "resort_name_en": "APPI / Appi Kogen",
+   "url": "https://www.appi.co.jp/snow-mountain-resort/hotels/",
+   "http_status": "200",
+   "source_name": "APPI 公式ご宿泊",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "ルスツリゾート",
+   "resort_name_en": "Rusutsu Resort",
+   "url": "https://rusutsu.com/en/rusutsu-resort-hotel-and-convention/",
+   "http_status": "200",
+   "source_name": "Rusutsu Resort Hotel and Convention official page",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "富良野スキー場",
+   "resort_name_en": "Furano Ski Area",
+   "url": "https://www.princehotels.com/en/ski/furano/",
+   "http_status": "200",
+   "source_name": "Prince Snow Resorts Furano official site (links to Shin Furano and Furano Prince guest-room pages)",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "related_urls": [
+    "https://www.princehotels.com/shinfurano/guest-rooms/",
+    "https://www.princehotels.com/furano/guest-rooms/"
+   ],
+   "note": "Guest-room URLs are linked from the official Furano ski page; confirm they still resolve before featuring them as buttons."
+  },
+  {
+   "resort_name_ja": "軽井沢プリンスホテルスキー場",
+   "resort_name_en": "Karuizawa Prince Hotel Ski Resort",
+   "url": "https://www.princehotels.com/en/ski/karuizawa/",
+   "http_status": "200",
+   "source_name": "Prince Snow Resorts Karuizawa official site (Accommodation section)",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "白馬八方尾根スキー場",
+   "resort_name_en": "Hakuba Happo-One Snow Resort",
+   "url": "https://www.happo-one.jp/en/association/accommodation/",
+   "http_status": "200",
+   "source_name": "Hakuba Happo-One official accommodation",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "ニセコユナイテッド／グランヒラフ",
+   "resort_name_en": "Niseko United / Grand Hirafu",
+   "url": "https://www.niseko.ne.jp/en/niseko-accommodation/",
+   "http_status": "200",
+   "source_name": "Niseko United official accommodation",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "related_urls": [
+    "https://www.niseko.ne.jp/en/plan-your-stay/"
+   ]
+  },
+  {
+   "resort_name_ja": "野沢温泉スキー場",
+   "resort_name_en": "Nozawa Onsen Snow Resort",
+   "url": "https://en.nozawaski.com/",
+   "http_status": "200",
+   "source_name": "Nozawa Onsen official English portal",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "note": "A dedicated official English lodging-index URL was not separately confirmed in this pass. Use the official portal and on-site lodging navigation rather than inventing a directory URL. Official village context: overnight in the onsen village."
+  },
+  {
+   "resort_name_ja": "蔵王温泉スキー場",
+   "resort_name_en": "Zao Onsen Ski Area",
+   "url": "https://zaomountainresort.com/ski/",
+   "http_status": "200",
+   "source_name": "蔵王温泉マウンテン＆スノーリゾート公式",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "note": "Official destination site includes lodging navigation (“泊まる”). Use official pages; do not invent inns."
+  },
+  {
+   "resort_name_ja": "ガーラ湯沢スキー場",
+   "resort_name_en": "GALA Yuzawa",
+   "url": "https://gala.co.jp/winter/",
+   "http_status": "200",
+   "source_name": "ガーラ湯沢公式ウィンターサイト",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+   "note": "Station-connected official resort. A dedicated official hotel-directory URL was not isolated in this pass. Official site links JR East travel content; do not invent Yuzawa hotel names."
+  },
+  {
+   "resort_name_ja": "爺ガ岳スキー場",
+   "resort_name_en": "Jigatake",
+   "url": "https://jiigatake.com/stay/",
+   "http_status": "200",
+   "source_name": "爺ガ岳公式宿泊",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "白馬岩岳",
+   "resort_name_en": "Iwatake",
+   "url": "https://iwatake-mountain-resort.com/stay",
+   "http_status": "200",
+   "source_name": "白馬岩岳公式ステイ",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "高鷲スノーパーク",
+   "resort_name_en": "Takasu",
+   "url": "https://www.takasu.gr.jp/stay/",
+   "http_status": "200",
+   "source_name": "高鷲公式ステイ",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  }
+ ]
+}

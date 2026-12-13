@@ -1,0 +1,712 @@
+{
+    "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+    "stats":  {
+                  "lodging":  80,
+                  "scanned":  174,
+                  "ticket":  12,
+                  "status":  22,
+                  "livecam":  52,
+                  "access":  128
+              },
+    "items":  {
+                  "taiheizan-opas":  {
+                                         "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                         "livecam_url":  "http://www.theboon.net/opas/livecam.html"
+                                     },
+                  "yabuhara-kogen":  {
+                                         "lodging_url":  "https://www.yabuhara-kogen.jp/stay/",
+                                         "access_url":  "https://www.yabuhara-kogen.jp/access/",
+                                         "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                     },
+                  "marunuma-kogen":  {
+                                         "lodging_url":  "https://www.marunuma.jp/winter/chalet/",
+                                         "access_url":  "https://www.marunuma.jp/winter/access/",
+                                         "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                     },
+                  "ryuoo-ski-park":  {
+                                         "lodging_url":  "https://ryuoo.com/?page_id=738",
+                                         "access_url":  "https://ryuoo.com/access/",
+                                         "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                     },
+                  "nozawa-onsen":  {
+                                       "access_url":  "https://en.nozawaski.com/access/",
+                                       "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                       "livecam_url":  "https://en.nozawaski.com/the-mountain/moutain-info/livecams/"
+                                   },
+                  "shirakaba-resort-ikenotaira-snow-park":  {
+                                                                "lodging_url":  "https://www.shirakabaresort.jp/ikenotaira-hotel/",
+                                                                "access_url":  "https://www.shirakabaresort.jp/access/index.html#resort-map",
+                                                                "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                                            },
+                  "hoshino-resorts-tomamu":  {
+                                                 "lodging_url":  "https://www.snowtomamu.jp/summer/en/hotel/risonare/",
+                                                 "access_url":  "https://www.snowtomamu.jp/summer/en/access/",
+                                                 "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                             },
+                  "rusutsu-resort":  {
+                                         "lodging_url":  "https://rusutsu.com/en/hotel-policy/",
+                                         "access_url":  "https://rusutsu.com/en/access-shuttle-bus-new-chitose-airport/",
+                                         "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                         "livecam_url":  "https://rusutsu.com/en/live-mountain-cams/"
+                                     },
+                  "tangram-ski-circus":  {
+                                             "lodging_url":  "https://www.tangram.jp/chi/accommodation/",
+                                             "access_url":  "https://www.tangram.jp/chi/access/",
+                                             "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                         },
+                  "shizukuishi":  {
+                                      "livecam_url":  "https://www.princehotels.co.jp/ski/shizukuishi/livecamera/",
+                                      "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                      "access_url":  "https://www.princehotels.co.jp/ski/shizukuishi/winter/access/",
+                                      "status_url":  "https://www.princehotels.co.jp/ski/shizukuishi/winter/coursemap/",
+                                      "lodging_url":  "https://www.princehotels.co.jp/",
+                                      "ticket_url":  "https://www.princehotels.co.jp/ski/shizukuishi/winter/lift/#lift-fee"
+                                  },
+                  "aizu-kogen-daikura":  {
+                                             "lodging_url":  "https://daikura.net/stay/",
+                                             "access_url":  "https://daikura.net/access/",
+                                             "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                         },
+                  "hoshino-resorts-nekoma-mountain":  {
+                                                          "lodging_url":  "https://www.nekoma.co.jp/accomondation/",
+                                                          "access_url":  "https://www.nekoma.co.jp/access/",
+                                                          "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                                      },
+                  "takasu-snow-park":  {
+                                           "lodging_url":  "https://www.takasu.gr.jp/stay/",
+                                           "access_url":  "https://www.takasu.gr.jp/access/",
+                                           "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                           "livecam_url":  "https://www.takasu.gr.jp/condition/#livecamera"
+                                       },
+                  "komagane-ski-resort":  {
+                                              "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                              "access_url":  "https://komaganeski.com/category/access/"
+                                          },
+                  "hounokidaira":  {
+                                       "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                       "access_url":  "https://hounoki-daira.com/access/"
+                                   },
+                  "kamui-ski-links":  {
+                                          "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                          "access_url":  "https://www.kamui-skilinks.com/access/"
+                                      },
+                  "shiga-kogen-takamagahara-mammoth":  {
+                                                           "status_url":  "https://shigakogen.co.jp/lift/",
+                                                           "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                           "access_url":  "https://shigakogen.co.jp/access/",
+                                                           "ticket_url":  "https://shigakogen.co.jp/lift/",
+                                                           "livecam_url":  "https://shigakogen.co.jp/livecam/"
+                                                       },
+                  "tengendai-kogen":  {
+                                          "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                          "access_url":  "https://www.tengendai.jp/access"
+                                      },
+                  "kurohime-kogen-snow-park":  {
+                                                   "lodging_url":  "https://kurohime-kogen.co.jp/winter/accommodations/",
+                                                   "status_url":  "https://kurohime-kogen.co.jp/winter/caution/",
+                                                   "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                   "access_url":  "https://kurohime-kogen.co.jp/winter/access/",
+                                                   "ticket_url":  "https://kurohime-kogen.co.jp/winter/fee-guide/"
+                                               },
+                  "iwate-kogen-snow-park":  {
+                                                "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                                "access_url":  "https://iwatekogen.jp/#access"
+                                            },
+                  "megahira-onsen-megahira":  {
+                                                  "lodging_url":  "https://www.megahira.co.jp/ski/stay/",
+                                                  "access_url":  "https://www.megahira.co.jp/ski/access/",
+                                                  "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                              },
+                  "charmant-hiuchi":  {
+                                          "status_url":  "https://charmant-hiuchi.jp/gelande/",
+                                          "access_url":  "https://charmant-hiuchi.jp/access/",
+                                          "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                      },
+                  "white-resort-hakuba-sanosaka":  {
+                                                       "lodging_url":  "https://sanosaka.jp/official/",
+                                                       "access_url":  "https://sanosaka.jp/access/",
+                                                       "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                                   },
+                  "kurumayama-kogen-skypark":  {
+                                                   "lodging_url":  "https://winter.kurumayama-skypark.com/stay",
+                                                   "access_url":  "https://winter.kurumayama-skypark.com/access",
+                                                   "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                               },
+                  "akakura-onsen":  {
+                                        "lodging_url":  "https://akakura-ski.com/#stay",
+                                        "access_url":  "https://akakura-ski.com/#access",
+                                        "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                        "livecam_url":  "https://www.live-cam.pref.niigata.jp/text/camera_select.php?form=2\u0026city=13\u0026area=1\u0026class=1\u0026id=10\u0026highway="
+                                    },
+                  "hakuba47-mountain-resort":  {
+                                                   "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                                   "access_url":  "https://hakuba47.co.jp/ja/getting-here"
+                                               },
+                  "naspa-ski-garden":  {
+                                           "lodging_url":  "https://www.naspa.co.jp/",
+                                           "status_url":  "https://www.naspa.co.jp/ski/gerende/#operation",
+                                           "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                           "access_url":  "https://www.naspa.co.jp/access/",
+                                           "ticket_url":  "https://www.naspa.co.jp/ski/lift"
+                                       },
+                  "niseko-annupuri-kokusai":  {
+                                                  "status_url":  "https://annupuri.info/gelande/",
+                                                  "lodging_url":  "https://annupuri.info/stay/",
+                                                  "access_url":  "https://annupuri.info/#access",
+                                                  "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                              },
+                  "ikenotaira-onsen-alpen-blick":  {
+                                                       "lodging_url":  "https://alpenblick-resort.com/hotel",
+                                                       "access_url":  "https://alpenblick-resort.com/access",
+                                                       "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                                   },
+                  "meiho":  {
+                                "lodging_url":  "https://www.meihoski.co.jp/winter/access/#link_car",
+                                "access_url":  "https://www.meihoski.co.jp/winter/access/",
+                                "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                            },
+                  "chuo-do-ina-ski-resort":  {
+                                                 "lodging_url":  "https://inaski.com/stayinfo",
+                                                 "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                 "access_url":  "https://inaski.com/access",
+                                                 "ticket_url":  "https://inaski.com/price"
+                                             },
+                  "iizuna-resort":  {
+                                        "status_url":  "https://iizunaresort.com/live.php",
+                                        "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                        "livecam_url":  "https://iizunaresort.com/live.php"
+                                    },
+                  "onogawa-onsen":  {
+                                        "lodging_url":  "https://npo-onogawa.org/onsen/",
+                                        "access_url":  "https://npo-onogawa.org/access/",
+                                        "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                    },
+                  "shirakaba-2in1":  {
+                                         "access_url":  "https://whitebirch.co.jp/winter-season/access/",
+                                         "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                         "livecam_url":  "https://whitebirch.co.jp/winter-season/live-camera/"
+                                     },
+                  "katashina-kogen":  {
+                                          "lodging_url":  "https://katashinakogen.co.jp/inn/",
+                                          "access_url":  "https://katashinakogen.co.jp/access-way/",
+                                          "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                      },
+                  "hida-nagareha":  {
+                                        "lodging_url":  "https://hida-nagareha.com/stay/",
+                                        "access_url":  "https://hida-nagareha.com/access/",
+                                        "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                        "livecam_url":  "https://hida-nagareha.com/ski-area/#skiAeraNow"
+                                    },
+                  "aomori-spring-ski-resort":  {
+                                                   "livecam_url":  "https://aomorispring.com/ja/ski/live-camera",
+                                                   "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                   "access_url":  "https://aomorispring.com/ja/access",
+                                                   "status_url":  "https://aomorispring.com/ja/ski/live-camera",
+                                                   "lodging_url":  "https://aomorispring.com/ja/accommodation"
+                                               },
+                  "tateyama-sanroku":  {
+                                           "status_url":  "https://www.tateyama36.co.jp/live/",
+                                           "access_url":  "https://www.tateyama36.co.jp/access/",
+                                           "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                       },
+                  "adatara-kogen":  {
+                                        "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                        "access_url":  "http://www.adatara-resort.com/green/access/index.html"
+                                    },
+                  "okutadami-maruyama":  {
+                                             "lodging_url":  "http://okutadami.co.jp/ski/stay.html",
+                                             "access_url":  "http://okutadami.co.jp/ski/access3.html",
+                                             "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                         },
+                  "kiso-fukushima":  {
+                                         "lodging_url":  "https://kisofukushima-ski.com/2026/10/30/%e5%be%a1%e5%b6%bd%e5%b1%b1%e9%ba%93%e5%ae%bf%e6%b3%8a%e5%bf%9c%e6%8f%b4%e5%89%b2%e3%82%8a/",
+                                         "access_url":  "https://kisofukushima-ski.com/access/",
+                                         "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                     },
+                  "gozaisho":  {
+                                   "access_url":  "https://www.gozaisho.co.jp/access/",
+                                   "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                   "livecam_url":  "https://www.gozaisho.co.jp/livecamera/"
+                               },
+                  "asarigawa-onsen":  {
+                                          "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                          "access_url":  "https://asari-ski.com/#access"
+                                      },
+                  "zao-onsen":  {
+                                    "access_url":  "https://zaomountainresort.com/parking/",
+                                    "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                    "livecam_url":  "https://zaomountainresort.com/live-camera-ski/"
+                                },
+                  "ishiuchi-maruyama":  {
+                                            "lodging_url":  "https://ishiuchi.or.jp/winter/valuable/#stay",
+                                            "access_url":  "https://ishiuchi.or.jp/winter/access",
+                                            "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                            "livecam_url":  "https://ishiuchi.or.jp/winter/livecamera/"
+                                        },
+                  "ojiro":  {
+                                "lodging_url":  "https://www.ojiro.or.jp/access/",
+                                "access_url":  "https://www.ojiro.or.jp/access/",
+                                "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                            },
+                  "minakami-kogen-ski-resort":  {
+                                                    "lodging_url":  "https://www.minakami-ski.jp/accommodation/",
+                                                    "access_url":  "https://www.minakami-ski.jp/access/",
+                                                    "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                                },
+                  "maiko-snow-resort":  {
+                                            "lodging_url":  "https://www.maiko-resort.com/hotel/",
+                                            "access_url":  "https://www.maiko-resort.com/hotel/access.html",
+                                            "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                            "livecam_url":  "https://skiday.app/46R2YtTNP53wSN7IOLg5/869223046913016/embed"
+                                        },
+                  "sugadaira-kogen-snow-resort":  {
+                                                      "access_url":  "https://sugadaira-snowresort.com/access/",
+                                                      "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                      "livecam_url":  "https://www.youtube.com/watch?v=Pb4ITxXazSU"
+                                                  },
+                  "amihari-onsen":  {
+                                        "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                        "access_url":  "https://qkamura.or.jp/iwate/access/"
+                                    },
+                  "hakusan-ichirino-onsen":  {
+                                                 "lodging_url":  "https://www.sam-hakusan.com/ichirino/info/",
+                                                 "access_url":  "https://www.sam-hakusan.com/access/",
+                                                 "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                             },
+                  "able-hakuba-goryu":  {
+                                            "access_url":  "https://www.hakubagoryu.jp/en/getting-here-en/",
+                                            "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                            "livecam_url":  "https://www.hakubagoryu.jp/en/live-camera/"
+                                        },
+                  "ninox-snow-park":  {
+                                          "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                          "access_url":  "https://www.ninox.co.jp/access/"
+                                      },
+                  "gransnow-okuibuki":  {
+                                            "lodging_url":  "https://www.okuibuki.co.jp/sightseeing/",
+                                            "access_url":  "https://www.okuibuki.co.jp/access/",
+                                            "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                            "livecam_url":  "https://www.okuibuki.co.jp/live_camera/"
+                                        },
+                  "snow-park-oze-tokura":  {
+                                               "lodging_url":  "https://hotel.ozetokura.co.jp/",
+                                               "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                               "ticket_url":  "https://ozetokura.co.jp/"
+                                           },
+                  "white-world-oze-iwakura":  {
+                                                  "lodging_url":  "https://www.oze-iwakura.co.jp/hotel/hotspring/",
+                                                  "access_url":  "https://www.oze-iwakura.co.jp/ski/access/",
+                                                  "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                  "livecam_url":  "https://www.oze-iwakura.co.jp/ski/slopeguide/live/"
+                                              },
+                  "iox-arosa":  {
+                                    "lodging_url":  "https://iox-arosa.jp/facility.php#stay",
+                                    "access_url":  "https://iox-arosa.jp/access",
+                                    "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                    "livecam_url":  "http://live.city.nanto.toyama.jp/livecam/index04.jsp"
+                                },
+                  "iwappara":  {
+                                   "lodging_url":  "https://iwa-ppara.com/campaign/jk45th-aniv_byd/",
+                                   "access_url":  "https://iwa-ppara.com/access/",
+                                   "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                               },
+                  "shirakabako-royal-hill":  {
+                                                 "status_url":  "https://royalhill.co.jp/gelande/#todays",
+                                                 "lodging_url":  "https://royalhill.co.jp/stay/",
+                                                 "access_url":  "https://royalhill.co.jp/#access",
+                                                 "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                             },
+                  "mt-norikura-snow-resort":  {
+                                                  "access_url":  "https://www.brnorikura.jp/access/",
+                                                  "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                  "livecam_url":  "https://www.brnorikura.jp/course/"
+                                              },
+                  "okutone-snow-park":  {
+                                            "livecam_url":  "http://157.112.102.76/detail/detail103.html",
+                                            "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                            "access_url":  "https://okutone.jp/#access",
+                                            "lodging_url":  "https://okutone.jp/#stay",
+                                            "ticket_url":  "https://okutone.jp/#ticket"
+                                        },
+                  "white-valley":  {
+                                       "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                       "ticket_url":  "https://www.whitevalley.jp/feed.rss"
+                                   },
+                  "kyowa":  {
+                                "lodging_url":  "https://kyowasnow.net/ski/spa.html",
+                                "access_url":  "https://kyowasnow.net/ski/access.html",
+                                "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                            },
+                  "hyonosen-kokusai":  {
+                                           "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                           "access_url":  "https://www.hyounosen.jp/access/"
+                                       },
+                  "togari-onsen":  {
+                                       "access_url":  "https://togari.jp/winter/access/",
+                                       "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                       "livecam_url":  "https://togari.jp/winter/livecam/"
+                                   },
+                  "niseko-hanazono-resort":  {
+                                                 "lodging_url":  "https://hanazononiseko.com/en/accommodation-in-niseko",
+                                                 "access_url":  "https://hanazononiseko.com/en/winter/resort/access",
+                                                 "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                 "livecam_url":  "https://hanazononiseko.com/en/winter/resort/live-camera"
+                                             },
+                  "awasuno":  {
+                                  "status_url":  "https://awasuno.com/winter/gelande",
+                                  "access_url":  "https://awasuno.com/access/",
+                                  "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                              },
+                  "fujimi-panorama-resort":  {
+                                                 "livecam_url":  "https://www.fujimipanorama.com/snow/livecamera/",
+                                                 "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                 "access_url":  "https://www.fujimipanorama.com/snow/access/",
+                                                 "status_url":  "https://www.fujimipanorama.com/snow/livecamera/",
+                                                 "lodging_url":  "https://www.fujimipanorama.com/snow/stay/"
+                                             },
+                  "hakuba-iwatake-snow-field":  {
+                                                    "lodging_url":  "https://iwatake-mountain-resort.com/stay/",
+                                                    "access_url":  "https://iwatake-mountain-resort.com/access/",
+                                                    "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                    "livecam_url":  "https://iwatake.panomax.com/"
+                                                },
+                  "yakushisan":  {
+                                     "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                     "access_url":  "https://www.city.kitaakita.akita.jp/genre/shoukai/access"
+                                 },
+                  "grandeco-snow-resort":  {
+                                               "lodging_url":  "https://grandecoresort.co.jp/hotel/",
+                                               "access_url":  "https://grandecoresort.co.jp/hotel/access/",
+                                               "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                           },
+                  "fujiwara":  {
+                                   "status_url":  "https://fujiwaraski.com/taimatsu/",
+                                   "access_url":  "https://fujiwaraski.com/access/",
+                                   "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                               },
+                  "niseko-tokyu-grand-hirafu-ski-area":  {
+                                                             "access_url":  "https://en.grand-hirafu.jp/snow/access/",
+                                                             "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                             "livecam_url":  "https://en.grand-hirafu.jp/livecam/"
+                                                         },
+                  "yonezawa":  {
+                                   "access_url":  "https://www.yonezawa-ski.co.jp/access.html",
+                                   "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                   "livecam_url":  "http://180.148.146.13/live/index.html?Language=1"
+                               },
+                  "canmore-ski-village":  {
+                                              "lodging_url":  "https://www.canmore-ski.jp/stay_spa/",
+                                              "access_url":  "https://www.canmore-ski.jp/access/",
+                                              "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                          },
+                  "fujiten-snow-resort":  {
+                                              "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                              "access_url":  "https://www.fujiten.net/access/#link01"
+                                          },
+                  "kawaba":  {
+                                 "livecam_url":  "https://www.kawaba.co.jp/live-camera/",
+                                 "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                 "access_url":  "https://www.kawaba.co.jp/topics/475/",
+                                 "status_url":  "https://www.kawaba.co.jp/gelande/",
+                                 "lodging_url":  "https://www.kawaba.co.jp/topics/9778/"
+                             },
+                  "yuzawa-kogen":  {
+                                       "status_url":  "https://www.yuzawakogen.com/live_camera/",
+                                       "access_url":  "https://www.yuzawakogen.com/winter/area_guide/",
+                                       "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                   },
+                  "hida-takayama":  {
+                                        "lodging_url":  "https://www.hidatakayama.or.jp/stay/index.html",
+                                        "access_url":  "https://www.hidatakayama.or.jp/access/index.html",
+                                        "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                    },
+                  "yuzawa-nakazato-snow-resort":  {
+                                                      "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                                      "access_url":  "https://www.yuzawa-nakazato.com/winter/access/"
+                                                  },
+                  "sapporo-kokusai":  {
+                                          "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                          "access_url":  "https://www.sapporo-kokusai.jp/access/"
+                                      },
+                  "matsudai-family":  {
+                                          "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                          "access_url":  "https://ski.matsudai.jp/%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9/"
+                                      },
+                  "jibuzaka-kogen":  {
+                                         "access_url":  "https://www.jibuzaka.co.jp/",
+                                         "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                         "livecam_url":  "https://www.jibuzaka.co.jp/weather-camera"
+                                     },
+                  "tadami":  {
+                                 "lodging_url":  "http://okutadami.co.jp/ski/stay.html",
+                                 "status_url":  "http://okutadami.co.jp/ski/gelande.html",
+                                 "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                 "access_url":  "http://okutadami.co.jp/ski/access3.html",
+                                 "ticket_url":  "http://okutadami.co.jp/ski/price.html"
+                             },
+                  "madarao-mountain-resort":  {
+                                                  "lodging_url":  "https://www.madarao.jp/en/accommodation",
+                                                  "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                  "livecam_url":  "https://www.madarao.jp/ski/live-camera"
+                                              },
+                  "sapporo-bankei":  {
+                                         "lodging_url":  "https://www.bankei.co.jp/taxipack/products/hotel-taxi-pack/",
+                                         "access_url":  "https://www.bankei.co.jp/access",
+                                         "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                     },
+                  "appi":  {
+                               "lodging_url":  "https://www.appi.co.jp/snow-mountain-resort/hotels/",
+                               "access_url":  "https://www.appi.co.jp/snow-mountain-resort/access/",
+                               "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                               "livecam_url":  "https://www.appi.co.jp/live_camera/"
+                           },
+                  "hakuba-happo-one":  {
+                                           "lodging_url":  "https://www.happo-one.jp/en//association/accommodation/",
+                                           "access_url":  "https://www.happo-one.jp/en//access/shuttle-bus/",
+                                           "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                           "livecam_url":  "https://www.happo-one.jp/en//gelande/livecamera"
+                                       },
+                  "hachimantai-resort-shimokura":  {
+                                                       "lodging_url":  "https://www.hachimantai.co.jp/hotel/",
+                                                       "access_url":  "https://www.hachimantai.co.jp/access/",
+                                                       "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                                   },
+                  "hakodate-nanae-snow-park":  {
+                                                   "status_url":  "https://hakodate-nanae.jp/gelande/#todays",
+                                                   "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                   "access_url":  "https://hakodate-nanae.jp/#access",
+                                                   "ticket_url":  "https://hakodate-nanae.jp/#ticket"
+                                               },
+                  "gunma-minakami-hodaigi":  {
+                                                 "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                 "access_url":  "https://en.hodaigi.jp/access/"
+                                             },
+                  "inawashiro":  {
+                                     "lodging_url":  "https://www.inawashiro-ski.com/hotels/",
+                                     "access_url":  "https://www.inawashiro-ski.com/access/",
+                                     "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                     "livecam_url":  "https://www.inawashiro-ski.com/livecamera/"
+                                 },
+                  "manba":  {
+                                "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                "access_url":  "https://www.manba-ski.jp/access/"
+                            },
+                  "ani":  {
+                              "lodging_url":  "https://www.aniski.jp/ski/accomodation/",
+                              "access_url":  "https://www.aniski.jp/ski/access/",
+                              "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                          },
+                  "fus-snow-area":  {
+                                        "livecam_url":  "https://www.fujino-yagai-sports.jp/winter/live",
+                                        "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                        "access_url":  "https://www.fujino-yagai-sports.jp//winter/access",
+                                        "status_url":  "https://www.fujino-yagai-sports.jp/winter/live",
+                                        "ticket_url":  "https://www.fujino-yagai-sports.jp//winter/fee"
+                                    },
+                  "yamaboku-wild-snow-park":  {
+                                                  "lodging_url":  "https://yamaboku.co.jp/stay/",
+                                                  "access_url":  "https://yamaboku.co.jp/access/",
+                                                  "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                              },
+                  "shiga-kogen-sun-valley":  {
+                                                 "access_url":  "https://shigakogen.co.jp/access/",
+                                                 "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                 "livecam_url":  "https://shigakogen.co.jp/livecam/"
+                                             },
+                  "ishikari-heigen":  {
+                                          "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                          "access_url":  "https://www.ishikari-heigen-ski.net/map"
+                                      },
+                  "muica-snow-resort":  {
+                                            "lodging_url":  "https://www.muikamachi.com/info/%e3%83%9b%e3%83%86%e3%83%ab%e4%bc%91%e9%a4%a8%e6%9c%9f%e9%96%93%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85-2",
+                                            "access_url":  "https://www.muikamachi.com/access.php",
+                                            "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                        },
+                  "sapporo-moiwayama":  {
+                                            "access_url":  "https://sapporo-moiwa.jp/access",
+                                            "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                            "livecam_url":  "https://sapporo-moiwa.jp/live"
+                                        },
+                  "hachi-kita-kogen":  {
+                                           "lodging_url":  "https://www.hachi-hachikita.co.jp/hachi/staying.html",
+                                           "access_url":  "https://www.hachi-hachikita.co.jp/hachi/access.html",
+                                           "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                           "livecam_url":  "https://www.hachi-hachikita.co.jp/hachikita/livecamera.html"
+                                       },
+                  "hachi-kogen":  {
+                                      "lodging_url":  "https://www.hachi-hachikita.co.jp/hachikita/staying.html",
+                                      "access_url":  "https://www.hachi-hachikita.co.jp/hachikita/access.html",
+                                      "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                      "livecam_url":  "https://www.hachi-hachikita.co.jp/hachi/livecamera.html"
+                                  },
+                  "akoyama-skijo-snowpal":  {
+                                                "lodging_url":  "https://woodypal.jp/stay/",
+                                                "access_url":  "https://woodypal.jp/access/",
+                                                "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                            },
+                  "tateshina-tokyu":  {
+                                          "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                          "access_url":  "https://www.tateshina-tokyu.com/ski/access/"
+                                      },
+                  "snow-park-yeti":  {
+                                         "lodging_url":  "https://www.yeti-resort.com/areainfo/",
+                                         "access_url":  "https://www.yeti-resort.com/access/linerbus.html",
+                                         "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                         "livecam_url":  "http://fujilive.pref.shizuoka.jp/fuji/02_mizugazuka/cam_mizugazuka.jpg"
+                                     },
+                  "gala-yuzawa-mountain-field":  {
+                                                     "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                                     "access_url":  "https://gala.co.jp/winter/access/"
+                                                 },
+                  "blanche-takayama-ski-resort":  {
+                                                      "lodging_url":  "https://blanche-ski.com/winter/access/",
+                                                      "access_url":  "https://blanche-ski.com/winter/access/",
+                                                      "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                                  },
+                  "tambara-ski-park":  {
+                                           "lodging_url":  "https://www.tambara.co.jp/winter/stay/",
+                                           "access_url":  "https://www.tambara.co.jp/winter/access/",
+                                           "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                           "livecam_url":  "https://www.tambara.co.jp/winter/livecamera/"
+                                       },
+                  "sun-meadows-kiyosato":  {
+                                               "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                               "access_url":  "https://www.sunmeadows.co.jp/winter/access/"
+                                           },
+                  "snow-wave-park-shiratori-kogen":  {
+                                                         "lodging_url":  "https://siratori-k.jp/swp/stay",
+                                                         "access_url":  "https://siratori-k.jp/swp/access",
+                                                         "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                                     },
+                  "joetsu-kokusai":  {
+                                         "lodging_url":  "https://jkokusai.co.jp/",
+                                         "access_url":  "https://jkokusai.co.jp/ski/access/",
+                                         "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                     },
+                  "suhara":  {
+                                 "livecam_url":  "https://weathernews.jp/onebox/livecam/chubu/niigata/7CDDE907C5A8/",
+                                 "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                 "access_url":  "https://www.suhara-ski.com/access.html",
+                                 "status_url":  "https://www.suhara-ski.com/gelande.html",
+                                 "lodging_url":  "https://www.suhara-ski.com/stay.html"
+                             },
+                  "okunakayama-kogen":  {
+                                            "lodging_url":  "https://www.okunakayamakogen.jp/stay/",
+                                            "access_url":  "https://www.okunakayamakogen.jp/access/%e7%84%a1%e6%96%99%e5%b7%a1%e5%9b%9e%e3%83%90%e3%82%b9%ef%bc%88%e4%b8%80%e6%88%b8%e7%94%ba%e3%83%bb%e5%b2%a9%e6%89%8b%e7%94%ba%ef%bc%89/",
+                                            "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                            "livecam_url":  "https://www.okunakayamakogen.jp/live-camera"
+                                        },
+                  "niseko-moiwa-ski-resort":  {
+                                                  "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                                  "lodging_url":  "https://niseko-moiwa.jp/accommodation/"
+                                              },
+                  "hakuba-norikura-onsen":  {
+                                                "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                                "access_url":  "https://www.hakunori.com/access/"
+                                            },
+                  "taira":  {
+                                "lodging_url":  "https://gokayama-taira.com/lodge-restaurant",
+                                "access_url":  "https://gokayama-taira.com/access",
+                                "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                "livecam_url":  "http://live.city.nanto.toyama.jp/livecam/index.jsp"
+                            },
+                  "shirakaba-kogen-kokusai":  {
+                                                  "access_url":  "https://whitebirch.co.jp/winter-season/access/",
+                                                  "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                  "livecam_url":  "https://whitebirch.co.jp/winter-season/live-camera/"
+                                              },
+                  "kandatsu-snow-resort":  {
+                                               "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                               "access_url":  "https://www.kandatsu.com/access"
+                                           },
+                  "shiga-kogen-giant":  {
+                                            "access_url":  "https://shigakogen.co.jp/access/",
+                                            "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                            "livecam_url":  "https://shigakogen.co.jp/livecam/"
+                                        },
+                  "kazawa-snow-area":  {
+                                           "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                           "ticket_url":  "http://www.kazawa.com/13922619850915"
+                                       },
+                  "fujimi-kogen":  {
+                                       "lodging_url":  "https://fujimikogen-ski.jp/guide/stay.html",
+                                       "access_url":  "https://fujimikogen-ski.jp/access.html",
+                                       "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                   },
+                  "cupid-valley":  {
+                                       "lodging_url":  "https://www.yukidaruma-kogen.com/winter/facility.html#pension",
+                                       "access_url":  "https://www.yukidaruma-kogen.com/winter/access.html",
+                                       "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                       "livecam_url":  "https://www.yukidaruma-kogen.com/winter/camera.html"
+                                   },
+                  "togakushi":  {
+                                    "lodging_url":  "https://www.togakusi.com/ski/plan/syukuhaku/",
+                                    "access_url":  "https://www.togakusi.com/ski/access/",
+                                    "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                    "livecam_url":  "https://www.togakusi.com/ski/livecamera/"
+                                },
+                  "mutsushi-kamafuseyama":  {
+                                                "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                "access_url":  "https://kamafuse-ski.mutsu-taikyo.jp/#access"
+                                            },
+                  "itoigawa-seaside-valley":  {
+                                                  "lodging_url":  "https://seasidevalley.com/hotel/",
+                                                  "access_url":  "https://seasidevalley.com/access/",
+                                                  "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                              },
+                  "tsugaike-mountain-resort":  {
+                                                   "lodging_url":  "https://www.tsugaike.gr.jp/aroundinfo",
+                                                   "access_url":  "https://www.tsugaike.gr.jp/access",
+                                                   "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                                   "livecam_url":  "https://www.tsugaike.gr.jp/livecamera"
+                                               },
+                  "ontake":  {
+                                 "status_url":  "https://ontakeskijo.com/%e5%be%a1%e5%b6%bd%e3%82%b9%e3%82%ad%e3%83%bc%e5%a0%b4%e3%81%ae%e7%a9%8d%e9%9b%aa%e7%8a%b6%e6%b3%81%e3%81%a8%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+                                 "lodging_url":  "https://ontakeskijo.com/%e7%8e%8b%e6%bb%9d%e6%9d%91%e5%ae%bf%e6%b3%8a%e8%80%85%e5%89%b2%e5%bc%95%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3%e3%81%ab%e3%81%a4%e3%81%8d%e3%81%be%e3%81%97%e3%81%a6/",
+                                 "access_url":  "https://ontakeskijo.com/access/",
+                                 "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                             },
+                  "pippu":  {
+                                "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)",
+                                "access_url":  "https://www.town.pippu.hokkaido.jp/ski/access.html"
+                            },
+                  "nomugitoge":  {
+                                     "lodging_url":  "http://gakutoresort.jp/accommodation",
+                                     "access_url":  "http://gakutoresort.jp/access",
+                                     "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)"
+                                 },
+                  "kiroro-snow-world":  {
+                                            "lodging_url":  "https://www.kiroro.co.jp/stay/",
+                                            "access_url":  "https://www.kiroro.co.jp/access-winter/",
+                                            "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                            "livecam_url":  "https://www.kiroro.co.jp/livecamera"
+                                        },
+                  "snow-cruise-onze":  {
+                                           "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                           "access_url":  "https://onze.jp/access/"
+                                       },
+                  "kusatsu-onsen":  {
+                                        "access_url":  "https://www.932-onsen.com/common/access/",
+                                        "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                        "livecam_url":  "https://www.932-onsen.com/common/live/"
+                                    },
+                  "jigatake":  {
+                                   "lodging_url":  "https://jiigatake.com/stay/",
+                                   "access_url":  "https://jiigatake.com/access/",
+                                   "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                               },
+                  "ushidake-onsen":  {
+                                         "status_url":  "https://ushidake.com/ski/gelande/",
+                                         "lodging_url":  "https://ushidake.com/ski/naispa/",
+                                         "access_url":  "https://ushidake.com/ski/access/",
+                                         "retrieved_at_hkt":  "2026-12-07 (Hong Kong Time, UTC+8)"
+                                     },
+                  "yunomaru":  {
+                                   "livecam_url":  "https://yunomaru.co.jp/live-camera/",
+                                   "retrieved_at_hkt":  "2026-12-08 (Hong Kong Time, UTC+8)",
+                                   "access_url":  "https://yunomaru.co.jp/access/",
+                                   "status_url":  "https://yunomaru.co.jp/live-camera/",
+                                   "lodging_url":  "https://yunomaru.co.jp/hotel/"
+                               }
+              }
+}

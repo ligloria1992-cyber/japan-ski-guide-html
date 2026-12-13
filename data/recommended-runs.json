@@ -1,0 +1,772 @@
+{
+ "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+ "rule": "Only official course/trail-guide names and official suitability or official difficulty labels. If the official table has no per-run grade, say so and do not import third-party grades.",
+ "resorts_with_official_named_recs": [
+  {
+   "resort_name_ja": "猪苗代スキー場",
+   "resort_name_en": "Inawashiro Ski Area",
+   "official_ratios": "初級50%／中級35%／上級15%（18コース）",
+   "official_season_note": "公式営業案内：2026-12-18 ～ 2027-03-22",
+   "has_official_per_run_grades": false,
+   "beginner_suggested_runs": [
+    {
+     "name_ja": "中央ゲレンデ",
+     "name_en": "Chuo / Central Gelande",
+     "official_level": "公式FAQ推薦（公式コース表沒有逐條初級標記）",
+     "why_suitable": "公式FAQ「初心者におすすめのコースはどこですか。」回答：ベースエリアの中央ゲレンデは初心者の方も安心の幅広コース、傾斜も緩やか、お子様の練習等にも利用できる。公式コース表記載：平均/最大斜度 10°/14°、幅 140–200m。",
+     "source_name": "絶景・猪苗代スキー場 よくある質問（FAQ）",
+     "source_url": "https://www.inawashiro-ski.com/faq/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+     "also_listed_on": "https://www.inawashiro-ski.com/gelande/",
+     "official_table_stats": "平均/最大斜度 10°/14°、最小-最大幅 140m-200m"
+    }
+   ],
+   "beginner_area_guidance": {
+    "text": "公式ゲレンデ案内：スカイ、ベースエリアは広いバーンで初心者の方からファミリーまで幅広く楽しめる。キッズパークあり。",
+    "source_name": "絶景・猪苗代スキー場 ゲレンデのご案内",
+    "source_url": "https://www.inawashiro-ski.com/gelande/",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+   },
+   "intermediate_suggested_runs": [],
+   "intermediate_area_guidance": {
+    "text": "公式ゲレンデ案内：ミネロエリアは全国大会も行われるハードな名物コースがあり、「全体的に中級者向きのコースレイアウト」。ゲレンデ上部の「国体コース」は降雪後、非圧雪のパウダーを楽しめる（這是官方對粉雪的說明，不是中級標記）。官方課程表列出ミネロイースト／セントラル／ウエスト上下部等名稱，但沒有逐條初級/中級標記，故不把個別礦羅路線填成中級建議。",
+    "source_name": "絶景・猪苗代スキー場 ゲレンデのご案内",
+    "source_url": "https://www.inawashiro-ski.com/gelande/",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+   },
+   "all_official_named_courses": [
+    "国体コース",
+    "ミネロイーストコース",
+    "ミネロセントラルコース",
+    "ミネロウエストコース上部",
+    "ミネロウエストコース下部",
+    "中央ライン",
+    "天の庭コース",
+    "お馬返しゲレンデ",
+    "林間コース",
+    "聖火リレーゲレンデ",
+    "ささ平コース",
+    "葉山コース",
+    "ふりこ坂コース",
+    "東坂コース",
+    "大沢回転バーン",
+    "東ゲレンデ",
+    "中央ゲレンデ",
+    "西ゲレンデ",
+    "葉山ゲレンデ"
+   ],
+   "all_official_named_courses_source": {
+    "source_name": "絶景・猪苗代スキー場 ゲレンデのご案内",
+    "source_url": "https://www.inawashiro-ski.com/gelande/",
+    "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+    "note": "Official table lists names, average/max gradient and width, but not a 初級/中級/上級 column."
+   },
+   "notes": "Do not copy unofficial per-run grades from Travel Road, SURF&SNOW or blogs.",
+   "sources": [
+    {
+     "source_name": "絶景・猪苗代スキー場 ゲレンデのご案内",
+     "source_url": "https://www.inawashiro-ski.com/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "絶景・猪苗代スキー場 よくある質問（FAQ）",
+     "source_url": "https://www.inawashiro-ski.com/faq/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "絶景・猪苗代スキー場 営業案内",
+     "source_url": "https://www.inawashiro-ski.com/business/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)",
+     "note": "Season 2026-12-18 to 2027-03-22; 18 courses; official ratios 初級50%／中級35%／上級15%."
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "野沢温泉スキー場",
+   "resort_name_en": "Nozawa Onsen Snow Resort",
+   "has_official_per_run_grades": true,
+   "beginner_suggested_runs": [
+    {
+     "name_ja": "上ノ平",
+     "name_en": "Uenotaira",
+     "official_level": "Beginner / families (official trail guide wording)",
+     "why_suitable": "Official English trail guide describes Uenotaira as wide and gentle for beginners and families.",
+     "source_name": "Nozawa Onsen official English trail guide",
+     "source_url": "https://en.nozawaski.com/the-mountain/moutain-info/trail-guide/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "パラダイス",
+     "name_en": "Paradise",
+     "official_level": "Beginner (official trail guide wording)",
+     "why_suitable": "Official English trail guide describes Paradise as excellent for beginners.",
+     "source_name": "Nozawa Onsen official English trail guide",
+     "source_url": "https://en.nozawaski.com/the-mountain/moutain-info/trail-guide/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "林間（フォレストトレイル）",
+     "name_en": "Forest trail (Rinkan)",
+     "official_level": "Beginner (official), with cautions",
+     "why_suitable": "Official English trail guide: beginner forest / rinkan trail, about 5 km, narrow 7–10 m; caution about shortcuts and getting separated.",
+     "source_name": "Nozawa Onsen official English trail guide",
+     "source_url": "https://en.nozawaski.com/the-mountain/moutain-info/trail-guide/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "intermediate_suggested_runs": [
+    {
+     "name_ja": "やまびこ",
+     "name_en": "Yamabiko",
+     "official_level": "Intermediate–Advanced (official)",
+     "why_suitable": "Official English trail guide labels Yamabiko Intermediate–Advanced (A–E). Suitable as an intermediate step-up, not a first-day beginner run.",
+     "source_name": "Nozawa Onsen official English trail guide",
+     "source_url": "https://en.nozawaski.com/the-mountain/moutain-info/trail-guide/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "スカイライン",
+     "name_en": "Skyline",
+     "official_level": "Intermediate–Advanced (official), with caution",
+     "why_suitable": "Official English trail guide labels Skyline Intermediate–Advanced; first 300 m is narrow.",
+     "source_name": "Nozawa Onsen official English trail guide",
+     "source_url": "https://en.nozawaski.com/the-mountain/moutain-info/trail-guide/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "avoid_for_beginner_intermediate": [
+    {
+     "name_en": "Schneider / Challenge",
+     "why": "Official trail guide cites 39° and advanced terrain. Do not recommend to beginners or typical intermediates.",
+     "source_url": "https://en.nozawaski.com/the-mountain/moutain-info/trail-guide/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "notes": "Official English path typo “moutain” is part of the official URL. Official 2025-26 EN trail-map PDF may be linked, not stored.",
+   "sources": [
+    {
+     "source_name": "Nozawa Onsen official English trail guide",
+     "source_url": "https://en.nozawaski.com/the-mountain/moutain-info/trail-guide/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "グランヒラフ（ニセコ東急グラン・ヒラフ）",
+   "resort_name_en": "Niseko Tokyu Grand HIRAFU",
+   "has_official_per_run_grades": true,
+   "official_counts_note": "Official maps page states 22 trails: 9 beginner, 6 intermediate, 7 advanced (as retrieved 2026-11-29). Official status page lists named runs with official Level labels. Some trails were Closed on the retrieval date; status changes with snow and operations.",
+   "beginner_suggested_runs": [
+    {
+     "name_ja": "ファミリーコース",
+     "name_en": "Family Course",
+     "official_level": "Beginner",
+     "why_suitable": "Official Level on the Grand Hirafu snow status page: Beginner.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "千之木コース",
+     "name_en": "Sennoki Course",
+     "official_level": "Beginner",
+     "why_suitable": "Official Level: Beginner.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "グリーンコース",
+     "name_en": "Green Course",
+     "official_level": "Beginner",
+     "why_suitable": "Official Level: Beginner.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "高原コース",
+     "name_en": "Kogen Course",
+     "official_level": "Beginner",
+     "why_suitable": "Official Level: Beginner.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "望洋コース",
+     "name_en": "Boyo Course",
+     "official_level": "Beginner",
+     "why_suitable": "Official Level: Beginner.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "ホリデーコース",
+     "name_en": "Holiday Course",
+     "official_level": "Beginner",
+     "why_suitable": "Official Level: Beginner.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "粉雪コース",
+     "name_en": "Konayuki Course",
+     "official_level": "Beginner",
+     "why_suitable": "Official Level: Beginner.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "白樺コース",
+     "name_en": "Shirakaba Course",
+     "official_level": "Beginner",
+     "why_suitable": "Official Level: Beginner. (The status table also contained other status wording in adjacent cells; the Level column is Beginner.)",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "Beginners Access / King/Ace Access",
+     "name_en": "Beginners Access; King/Ace Access Pass",
+     "official_level": "Beginner",
+     "why_suitable": "Official Level: Beginner. These are official access routes, useful for moving between areas at beginner grade.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "intermediate_suggested_runs": [
+    {
+     "name_ja": "アルペンコース",
+     "name_en": "Alpen Course",
+     "official_level": "Intermediate",
+     "why_suitable": "Official Level: Intermediate.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "ふりこコース",
+     "name_en": "Furiko Course",
+     "official_level": "Intermediate",
+     "why_suitable": "Official Level: Intermediate.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "センターコース",
+     "name_en": "Center Course",
+     "official_level": "Intermediate",
+     "why_suitable": "Official Level: Intermediate.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "国体コース",
+     "name_en": "Kokutai Course",
+     "official_level": "Intermediate",
+     "why_suitable": "Official Level: Intermediate.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "林間コース",
+     "name_en": "Rinkan Course",
+     "official_level": "Intermediate",
+     "why_suitable": "Official Level: Intermediate.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "ジャンボコース",
+     "name_en": "Jumbo Course",
+     "official_level": "Intermediate",
+     "why_suitable": "Official Level: Intermediate.",
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "notes": "Also see official maps https://en.grand-hirafu.jp/snow/maps/ and Niseko United https://www.niseko.ne.jp/en/map/grand-hirafu/. Official advanced runs (Onsenzawa, Super, Large, Dai 2 no Kabe, Miharashi, Dynamic, etc.) should not be recommended as beginner/intermediate.",
+   "sources": [
+    {
+     "source_name": "Niseko Tokyu Grand HIRAFU official snow status",
+     "source_url": "https://en.grand-hirafu.jp/snow/status/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "Niseko Tokyu Grand HIRAFU official maps",
+     "source_url": "https://en.grand-hirafu.jp/snow/maps/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "Niseko United official Grand Hirafu map",
+     "source_url": "https://www.niseko.ne.jp/en/map/grand-hirafu/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "白馬八方尾根スキー場",
+   "resort_name_en": "Hakuba Happo-One Snow Resort",
+   "has_official_per_run_grades": true,
+   "beginner_suggested_runs": [
+    {
+     "name_ja": "白樺斜面／白樺ゲレンデ",
+     "name_en": "Shirakaba slope",
+     "official_level": "Beginner",
+     "why_suitable": "Official trail guide: mid/base area with courses that can be selected by level; large slope next to the Adam gondola; official degree of difficulty Beginner; max 20° / average 11°; course length 500 m in the extracted official text.",
+     "source_name": "Hakuba Happo-One official English trail guide",
+     "source_url": "https://www.happo-one.jp/en/gelande/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "左下（サッカ）斜面",
+     "name_en": "Sakka slope (Sakka South / Sakka North)",
+     "official_level": "Beginner",
+     "why_suitable": "Official trail guide: family playfield next to Sakka Snow Plaza; official degree of difficulty Beginner; max 18° / average 10°; course length 600 m. Official sub-courses: Sakka South (Sakka #2 Lift Course), Sakka North (Sakka #3 Lift Course).",
+     "source_name": "Hakuba Happo-One official English trail guide",
+     "source_url": "https://www.happo-one.jp/en/gelande/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "ナキヤマ斜面（下部／學校附近）",
+     "name_en": "Nakiyama slope (base / school area)",
+     "official_level": "Intermediate – Upper beginner (official)",
+     "why_suitable": "Official trail guide: beginner gradients merge with intermediate and advanced terrain. School at the base (Nakiyama Snowland). Official difficulty: Intermediate – Upper beginner for the listed Nakiyama south segment. Good as an upper-beginner step, not a first gentle learner slope.",
+     "source_name": "Hakuba Happo-One official English trail guide",
+     "source_url": "https://www.happo-one.jp/en/gelande/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "intermediate_suggested_runs": [
+    {
+     "name_ja": "パノラマコース",
+     "name_en": "Panorama course",
+     "official_level": "Intermediate",
+     "why_suitable": "Official trail guide: very popular intermediate course; warm-up after exiting the gondola; official difficulty Intermediate; max 25° / average 16°; about 700 m. Official text: a detour traverse can reduce the gradient to 10–15°, and “even beginners can challenge it” if they can ski, stop and turn.",
+     "source_name": "Hakuba Happo-One official English trail guide",
+     "source_url": "https://www.happo-one.jp/en/gelande/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "リーゼンスラロームコース",
+     "name_en": "Riesen Slalom course",
+     "official_level": "Intermediate – Upper intermediate / Intermediate (official wording)",
+     "why_suitable": "Official trail guide describes the Riesen Slalom course in the Nakiyama area with Intermediate (and Intermediate–Upper) official wording. Treat as a solid intermediate run, not a beginner run.",
+     "source_name": "Hakuba Happo-One official English trail guide",
+     "source_url": "https://www.happo-one.jp/en/gelande/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "スカイライン",
+     "name_en": "Skyline",
+     "official_level": "Intermediate",
+     "why_suitable": "Official trail guide: Intermediate; long course (official text cites 8,000 m). Official text notes beginners can use a traverse / exit early. Confirm current advice on the official page before presenting it as an easy beginner option.",
+     "source_name": "Hakuba Happo-One official English trail guide",
+     "source_url": "https://www.happo-one.jp/en/gelande/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "sources": [
+    {
+     "source_name": "Hakuba Happo-One official English trail guide",
+     "source_url": "https://www.happo-one.jp/en/gelande/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "ガーラ湯沢スキー場",
+   "resort_name_en": "GALA Yuzawa",
+   "has_official_per_run_grades": true,
+   "beginner_suggested_runs": [
+    {
+     "name_ja": "メロディ",
+     "name_en": "Melody",
+     "official_level": "Beginner / 初級",
+     "why_suitable": "Official gelande table (JA 初級 / EN Beginner), Central area.",
+     "source_name": "ガーラ湯沢公式ゲレンデ",
+     "source_url": "https://gala.co.jp/winter/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "エーデルワイス",
+     "name_en": "Edelweiss",
+     "official_level": "Beginner / 初級",
+     "why_suitable": "Official table: Beginner, Central area.",
+     "source_name": "ガーラ湯沢公式ゲレンデ",
+     "source_url": "https://gala.co.jp/winter/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "スワン",
+     "name_en": "Swan",
+     "official_level": "Beginner / 初級",
+     "why_suitable": "Official table: Beginner, North area. (Super Swan is official Advanced / un-groomed — do not confuse.)",
+     "source_name": "ガーラ湯沢公式ゲレンデ",
+     "source_url": "https://gala.co.jp/winter/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "ローマンホリデーA／B",
+     "name_en": "Roman Holiday A / B",
+     "official_level": "Beginner / 初級",
+     "why_suitable": "Official table: Beginner, North area.",
+     "source_name": "ガーラ湯沢公式ゲレンデ",
+     "source_url": "https://gala.co.jp/winter/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "バットマン",
+     "name_en": "Batman",
+     "official_level": "Beginner / 初級",
+     "why_suitable": "Official table: Beginner, South area.",
+     "source_name": "ガーラ湯沢公式ゲレンデ",
+     "source_url": "https://gala.co.jp/winter/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "intermediate_suggested_runs": [
+    {
+     "name_ja": "エンターテイメント",
+     "name_en": "Entertainment",
+     "official_level": "Beginner to intermediate / 初中級",
+     "why_suitable": "Official English table: “Beginner to intermediate level”; Japanese table: 初中級. Central area. A stepping-stone rather than a hard intermediate.",
+     "source_name": "GALA official gelande (EN)",
+     "source_url": "https://gala.co.jp/winter/gelande/?wovn=en",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "ジジ",
+     "name_en": "Gigi",
+     "official_level": "Intermediate to advanced / 中級",
+     "why_suitable": "Official JA table: 中級. Official EN table: Intermediate to advanced level. Central area. Present as intermediate-and-up, not as a first intermediate.",
+     "source_name": "ガーラ湯沢公式ゲレンデ",
+     "source_url": "https://gala.co.jp/winter/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "ブロードウェイ",
+     "name_en": "Broadway",
+     "official_level": "Intermediate to advanced / 中級",
+     "why_suitable": "Official JA: 中級; official EN: Intermediate to advanced. North area. Super Broadway is also official intermediate-to-advanced.",
+     "source_name": "ガーラ湯沢公式ゲレンデ",
+     "source_url": "https://gala.co.jp/winter/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "グルノーブル",
+     "name_en": "Grenoble",
+     "official_level": "Intermediate to advanced / 中級",
+     "why_suitable": "Official JA: 中級; official EN: Intermediate to advanced. Central area.",
+     "source_name": "ガーラ湯沢公式ゲレンデ",
+     "source_url": "https://gala.co.jp/winter/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "ファルコン（下山コース）",
+     "name_en": "Falcon (Down Hill Trail)",
+     "official_level": "Intermediate to advanced / 中級",
+     "why_suitable": "Official JA: 中級; official EN: Intermediate to advanced. Officially listed as a down-hill / 下山 course.",
+     "source_name": "ガーラ湯沢公式ゲレンデ",
+     "source_url": "https://gala.co.jp/winter/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "notes": "Official EN wording uses “Intermediate to advanced level” for several courses that the JA table marks 中級. Quote both labels; do not flatten them to “easy intermediate”. Do not recommend Super Swan, $2,600,000, or Bronco A/B (official Advanced / un-groomed).",
+   "sources": [
+    {
+     "source_name": "ガーラ湯沢スキー場公式 ゲレンデ",
+     "source_url": "https://gala.co.jp/winter/gelande/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "source_name": "GALA Yuzawa official gelande (EN)",
+     "source_url": "https://gala.co.jp/winter/gelande/?wovn=en",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "つがいけマウンテンリゾート（栂池）",
+   "resort_name_en": "Tsugaike Mountain Resort",
+   "has_official_per_run_grades": false,
+   "official_ratios": "初級 50% 中級 30% 上級 20%（公式ゲレンデ基本データ）",
+   "beginner_suggested_runs": [
+    {
+     "name_ja": "鐘の鳴る丘ゲレンデ",
+     "name_en": "Kane-no-naru-oka / Bell Hill gelande",
+     "official_level": "公式以初心者・ファミリー向として說明（公式頁未逐條標初級欄）",
+     "why_suitable": "公式ゲレンデ案内：鐘の鳴る丘ゲレンデは 1,200m を超えるコース幅となだらかな斜面。初心者からお子様連れまで、どなたでもゆったりとスキーやスノーボードを楽しめる。",
+     "source_name": "公式 白馬つがいけ ゲレンデ",
+     "source_url": "https://www.tsugaike.gr.jp/gelande",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "intermediate_suggested_runs": [],
+   "notes": "Official page gives area-level ratios and a named beginner/family gelande. Named official intermediate runs were not extracted as a graded list on this gelande page; leave intermediate named recs empty rather than inventing.",
+   "sources": [
+    {
+     "source_name": "公式 白馬つがいけマウンテンリゾート ゲレンデ",
+     "source_url": "https://www.tsugaike.gr.jp/gelande",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "安比高原スキー場",
+   "resort_name_en": "APPI / Appi Kogen",
+   "has_official_per_run_grades": true,
+   "official_ratios": "初級30％　中級40％　上級30％（公式コースガイド DATA、21コース）",
+   "beginner_suggested_runs": [
+    {
+     "name_ja": "白樺",
+     "name_en": "Shirakaba",
+     "official_level": "初級",
+     "why_suitable": "公式備考：「最後に圧雪をする初心者向けコース。」滑走距離 1,000m、最大幅 300m、最小幅 70m、最大斜度 16°、平均斜度 9°。",
+     "source_name": "APPI 公式コースガイド",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "カルガモ",
+     "name_en": "Karugamo",
+     "official_level": "初級",
+     "why_suitable": "公式備考：「初級者の練習におすすめ。」1,200m、幅 30–15m、最大 15°、平均 10°。",
+     "source_name": "APPI 公式コースガイド",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "第2ザイラーC",
+     "name_en": "Sailer No.2 C / Dai-2 Sailer C",
+     "official_level": "初級",
+     "why_suitable": "公式備考：「安比で一番の緩斜面。ザイラーエリアへ簡単に！」2,000m、幅 50–25m、最大 25°、平均 10°。最大斜度 25° 已寫明，初學者需留意，但仍是官方初級。",
+     "source_name": "APPI 公式コースガイド",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "ヤマバト",
+     "name_en": "Yamabato",
+     "official_level": "初級",
+     "why_suitable": "公式備考：「初級者でも楽しめるロングコース。」5,500m（公式最長滑走距離說明亦提到山頂～ヤマバトコース～白樺ゲレンデ）、幅 30–15m、最大 20°、平均 15°。屬官方初級但較窄、較長，較適合已能控制速度的初級者，不宜當成最寛鬆的第一條練習道。",
+     "source_name": "APPI 公式コースガイド",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "intermediate_suggested_runs": [
+    {
+     "name_ja": "セカンド第2",
+     "name_en": "Second No.2",
+     "official_level": "中級",
+     "why_suitable": "公式備考：「広いコース幅が自慢のコースです。」1,000m、幅 100–50m、最大 21°、平均 12°。",
+     "source_name": "APPI 公式コースガイド",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "セカンド第1",
+     "name_en": "Second No.1",
+     "official_level": "中級",
+     "why_suitable": "公式：中級、2,500m、幅 100–30m、最大 28°、平均 13°。備考：岩手山に向かって滑り出す絶景スポット。最大斜度 28°，屬較認真的中級。",
+     "source_name": "APPI 公式コースガイド",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "第1ザイラーA",
+     "name_en": "Sailer No.1 A",
+     "official_level": "中級",
+     "why_suitable": "公式：中級、2,500m、最大 22°、平均 10°。備考：斜度変化が多く、スリリング。",
+     "source_name": "APPI 公式コースガイド",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "第1ザイラーB",
+     "name_en": "Sailer No.1 B",
+     "official_level": "中級",
+     "why_suitable": "公式：中級、1,800m、最大 18°、平均 11°。",
+     "source_name": "APPI 公式コースガイド",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "セキレイ",
+     "name_en": "Sekirei",
+     "official_level": "中級",
+     "why_suitable": "公式：中級。備考：ザイラーからセントラルへの連絡コース。1,600m、最大 26°、平均 10°。",
+     "source_name": "APPI 公式コースガイド",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "notes": "Official mixed labels such as 初級〜上級 or 初級・上級 (e.g. 第1ザイラーC, ザイラーロング, オオタカ, ハヤブサ, カケス 初級〜中級) are not listed here as pure beginner or intermediate recommendations. Official 2026-27 guide. West-mori イヌワシ／ヤマガラ are official 上級.",
+   "sources": [
+    {
+     "source_name": "APPI 公式コースガイド（2026-27シーズンの情報）",
+     "source_url": "https://www.appi.co.jp/snow-mountain-resort/course/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "ルスツリゾート",
+   "resort_name_en": "Rusutsu Resort",
+   "has_official_per_run_grades": true,
+   "beginner_suggested_runs": [
+    {
+     "name_ja": "ファミリーコース",
+     "name_en": "Family Course",
+     "official_level": "Beginner",
+     "why_suitable": "Official trail map: “Family Course is ideal for beginners.” Wide trail with a constant gradient, in front of Rusutsu Resort Hotel, near Kids Park; 650 m, average 10° / max 12°.",
+     "source_name": "Rusutsu Resort official English trail map",
+     "source_url": "https://rusutsu.com/en/trail-map/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "ホワイトラバー",
+     "name_en": "White Lover",
+     "official_level": "Beginner",
+     "why_suitable": "Official: “a perfect Slope for beginners getting in some practice” (also notes experts may use it for carving). West Mt., wide straight trail; 650 m, average 10° / max 11°.",
+     "source_name": "Rusutsu Resort official English trail map",
+     "source_url": "https://rusutsu.com/en/trail-map/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "レインボー",
+     "name_en": "Rainbow",
+     "official_level": "Beginner",
+     "why_suitable": "Official: “A gentle Slope with great visibility and popular with beginners.” 2,000 m, average 8° / max 13°.",
+     "source_name": "Rusutsu Resort official English trail map",
+     "source_url": "https://rusutsu.com/en/trail-map/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "intermediate_suggested_runs": [
+    {
+     "name_ja": "バンビ",
+     "name_en": "Bambi",
+     "official_level": "Intermediate",
+     "why_suitable": "Official Level: Intermediate. Official text: designed for beginners and intermediate skiers; gradually changing steepness. 650 m, average 18° / max 21°. Treat as intermediate (not a first beginner run) because of the official level and gradients.",
+     "source_name": "Rusutsu Resort official English trail map",
+     "source_url": "https://rusutsu.com/en/trail-map/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    },
+    {
+     "name_ja": "エヴァ",
+     "name_en": "Eva",
+     "official_level": "Intermediate",
+     "why_suitable": "Official Level: Intermediate. Official text: excellent conditions for intermediate skiers and snowboarders preparing to tackle steeper trails. West Mt. signature trail; 650 m, average 14° / max 21°.",
+     "source_name": "Rusutsu Resort official English trail map",
+     "source_url": "https://rusutsu.com/en/trail-map/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ],
+   "notes": "The official trail map contains additional official Beginner trails (e.g. Fuboru, Isola Summit Bypass, Isola Grand Bypass, Furikozawa and others). Only a clearly extracted subset is listed here; more names should be copied only from the official page, not from memory. Official Advanced/Expert trails (Dynamic, Elite, Natural, Tiger, Sky, etc.) are not beginner/intermediate recs. Official English text sometimes types “Night Sking Area”.",
+   "sources": [
+    {
+     "source_name": "Rusutsu Resort official English trail map",
+     "source_url": "https://rusutsu.com/en/trail-map/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  },
+  {
+   "resort_name_ja": "蔵王温泉スキー場",
+   "resort_name_en": "Zao Onsen Ski Area",
+   "has_official_per_run_grades": false,
+   "beginner_suggested_runs": [],
+   "intermediate_suggested_runs": [],
+   "official_named_courses_on_status_page": [
+    "ザンゲ坂・樹氷原コース",
+    "パラダイスゲレンデ",
+    "パラダイス迂回コース",
+    "連絡コース",
+    "菖蒲沼ゲレンデ",
+    "大平コース",
+    "中央ゲレンデ",
+    "ダイヤモンドバレー",
+    "ユートピアゲレンデ",
+    "百万人ゲレンデ",
+    "黒姫ゲレンデ",
+    "黒姫スーパージャイアントコース",
+    "黒姫コネクションコース",
+    "高鳥コース",
+    "上の台ゲレンデ",
+    "ハーネンカムＣコース",
+    "ハーネンカムＡ・Ｂコース",
+    "竜山ゲレンデ",
+    "サンライズゲレンデ",
+    "中森ゲレンデ",
+    "横倉ゲレンデ",
+    "大森ゲレンデ",
+    "大森ジャイアントコース"
+   ],
+   "notes": "Official course-status page lists official names and open/closed (and snow quality) but the extracted table had no official 初級/中級 column. Do not invent grades. Official map/status: https://zaomountainresort.com/course-gelande-infomation/ (official spelling).",
+   "sources": [
+    {
+     "source_name": "蔵王温泉公式 コース・ゲレンデ最新状況",
+     "source_url": "https://zaomountainresort.com/course-gelande-infomation/",
+     "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+    }
+   ]
+  }
+ ],
+ "recommended_or_priority_resorts_without_named_run_recs": [
+  {
+   "resort_name_ja": "赤倉温泉スキー場",
+   "resort_name_en": "Akakura Onsen Ski Area (Myoko)",
+   "reason": "Official domain currently shows an early-bird season-pass microsite; no official course-guide page with named runs was found. Leave run recs empty.",
+   "source_url": "https://akakura-ski.com/",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "軽井沢プリンスホテルスキー場",
+   "resort_name_en": "Karuizawa Prince Hotel Ski Resort",
+   "reason": "Official site and mountain_map.pdf were verified as links, but official HTML did not yield a usable named-run + official-grade list in this pass. Do not invent names from an unread map file. Link the official map instead.",
+   "source_url": "https://www.princehotels.com/en/ski/karuizawa/",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "富良野スキー場",
+   "resort_name_en": "Furano Ski Area",
+   "reason": "Official Prince Furano site and mountain_map.pdf were verified as links, but official HTML did not yield a usable named-run + official-grade list in this pass.",
+   "source_url": "https://www.princehotels.com/en/ski/furano/",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "爺ヶ岳スノーリゾート／ジガタケ",
+   "resort_name_en": "Jigatake Snow Resort",
+   "reason": "Hakuba Valley official info gives beginner-heavy ratios, but this pass did not extract an official named-run list. Leave empty.",
+   "source_url": "https://www.hakubavalley.com/en/ski_resort_info_en/",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "白馬岩岳スノーフィールド",
+   "resort_name_en": "Hakuba Iwatake Snow Field",
+   "reason": "Official English homepage did not respond (HTTP 000) in this pass; no official named-run list recorded.",
+   "source_url": "https://www.iwatake-mountain-resort.com/en/",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  },
+  {
+   "resort_name_ja": "エイブル白馬五竜",
+   "resort_name_en": "ABLE Hakuba GORYU",
+   "reason": "Official English homepage did not respond (HTTP 000) in this pass; no official named-run list recorded.",
+   "source_url": "https://www.hakuba-goryu.com/en/",
+   "retrieved_at_hkt": "2026-11-29 (Hong Kong Time, UTC+8)"
+  }
+ ],
+ "update_note": "本輪（2026-11-29 Hong Kong Time, UTC+8）新增的官方具名滑道與適合建議，已寫入 beginner-index.json 與 intermediate-index.json。整合網站時兩個索引與本檔都要用；不要只讀本檔而漏掉富良野、輕井澤、爺岳、明寶、高鷲、丸沼、上越國際、石打丸山、菅平、TOMAMU、五龍、岩岳等本輪核實條目。"
+}
