@@ -341,4 +341,34 @@
   topBtn.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
   document.body.appendChild(topBtn);
   window.addEventListener("scroll", function () { topBtn.classList.toggle("is-visible", window.scrollY > 360); }, { passive: true });
+
+  // 7. GA4 Custom Event Tracking (safe no-op if gtag is not loaded)
+  function trackEvent(name, params) {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", name, params || {});
+    }
+  }
+  document.addEventListener("click", function (ev) {
+    var link = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!link) return;
+    var href = link.getAttribute("href") || "";
+    var txt = (link.textContent || "").trim().slice(0, 60);
+    if (txt.indexOf("Live Cam") !== -1) {
+      trackEvent("click_live_cam", { page_path: window.location.pathname, link_url: href, link_text: txt });
+    } else if (link.target === "_blank" && /^https?:\/\//i.test(href)) {
+      trackEvent("click_official_link", { page_path: window.location.pathname, link_url: href, link_text: txt });
+    }
+  });
+  var levelFilterEl = document.getElementById("filter-level") || document.getElementById("snow-level");
+  if (levelFilterEl) {
+    levelFilterEl.addEventListener("change", function () {
+      trackEvent("filter_resorts", { page_path: window.location.pathname, filter_type: "level", filter_value: levelFilterEl.value });
+    });
+  }
+  var regionFilterEl = document.getElementById("filter-region") || document.getElementById("snow-region");
+  if (regionFilterEl) {
+    regionFilterEl.addEventListener("change", function () {
+      trackEvent("filter_resorts", { page_path: window.location.pathname, filter_type: "region", filter_value: regionFilterEl.value });
+    });
+  }
 })();

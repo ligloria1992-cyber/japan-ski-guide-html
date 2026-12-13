@@ -692,6 +692,14 @@ function Render-Layout($title, $desc, $lang, $canonPath, $activeNav, $bodyHtml) 
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="EvgDUlulxyGEvFQEnFJWmRX-XztRpxKreMt7hfT5-U4" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSRLNBKLKN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DSRLNBKLKN');
+  </script>
   <title>$(Esc $title)｜$(Esc $brandName)</title>
   <meta name="description" content="$(Esc $desc)" />
   <link rel="canonical" href="$(Esc $canonAbs)" />
