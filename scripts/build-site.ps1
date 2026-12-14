@@ -782,7 +782,7 @@ function Render-Layout($title, $desc, $lang, $canonPath, $activeNav, $bodyHtml, 
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="EvgDUlulxyGEvFQEnFJWmRX-XztRpxKreMt7hfT5-U4" />
-  <meta name="msvalidate.01" content="B08AA78233B3C772997CA3DF5E7D315D" />
+  <meta name="msvalidate.01" content="B08AA7B233B3C772997CA3DF5E7D315D" />
   <title>$(Esc $fullTitle)</title>
   <meta name="description" content="$(Esc $desc)" />
   <link rel="canonical" href="$(Esc $canonAbs)" />
