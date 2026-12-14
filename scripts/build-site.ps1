@@ -4,7 +4,7 @@ $Root = "C:\Users\TI\.gemini\antigravity\scratch\japan-ski-guide-html"
 $DataDir = Join-Path $Root "data"
 $Utf8NoBom = [System.Text.UTF8Encoding]::new($false)
 $SiteBaseUrl = if ($env:SITE_BASE_URL -and $env:SITE_BASE_URL.Trim() -ne "") { $env:SITE_BASE_URL.Trim().TrimEnd("/") } else { "https://japan-ski-guide-html.vercel.app" }
-$LastModDate = "2026-12-13"
+$LastModDate = "2026-12-14"
 
 $SiteFaqsZh = @(
   @{ q="雪程日本收錄幾多個日本滑雪場？點樣揀適合初級或中級嘅雪場？"; a="雪程日本精選 177 個附帶實景相片的日本滑雪場，當中 51 場提供官方具名初級雪道、50 場提供官方具名中級雪道。你可以直接在「日本雪場」或「初級／中級」頁面按地區與程度即時篩選，每張卡片及詳情頁最頂端均列出官方雪道名稱。" },
@@ -54,31 +54,48 @@ function Build-SiteJsonLd($lang) {
       "publisher" = [ordered]@{ "@id" = "$SiteBaseUrl/#organization" }
     },
     [ordered]@{
-      "@type" = "Product"
-      "@id" = "$SiteBaseUrl/passes/#yuzawa-snow-link"
-      "name" = $(if ($isEn) { "YUZAWA SNOW LINK Three-Mountain Pass (2026-27)" } else { "YUZAWA SNOW LINK 三山共通券（2026–27）" })
-      "description" = $(if ($isEn) { "Official multi-resort lift pass covering Yuzawa Kogen, GALA Yuzawa, and Ishiuchi Maruyama (valid 2026-12-24 to 2027-03-22)." } else { "官方三山共通纜車券，涵蓋湯澤高原、GALA 湯澤及石打丸山（2026-12-24 至 2027-03-22）。" })
+      "@type" = "ItemList"
+      "@id" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/#area-passes"
+      "name" = $(if ($isEn) { "Japan Official Multi-Resort Ski Area Passes (2026-27)" } else { "日本官方區域通票總覽（2026–27）" })
       "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/"
-      "offers" = @(
-        [ordered]@{ "@type" = "Offer"; "name" = $(if ($isEn) {"1-Day Adult Window Pass"} else {"1 日成人窗口券"}); "price" = "10300"; "priceCurrency" = "JPY"; "availability" = "https://schema.org/InStock"; "validFrom" = "2026-12-24"; "validThrough" = "2027-03-22"; "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/" },
-        [ordered]@{ "@type" = "Offer"; "name" = $(if ($isEn) {"1-Day Child Window Pass"} else {"1 日兒童窗口券"}); "price" = "6500"; "priceCurrency" = "JPY"; "availability" = "https://schema.org/InStock"; "validFrom" = "2026-12-24"; "validThrough" = "2027-03-22"; "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/" }
+      "itemListElement" = @(
+        [ordered]@{
+          "@type" = "ListItem"; "position" = 1
+          "item" = [ordered]@{
+            "@type" = "WebPage"
+            "name" = $(if ($isEn) { "YUZAWA SNOW LINK Three-Mountain Pass (2026-27)" } else { "YUZAWA SNOW LINK 三山共通券（2026–27）" })
+            "description" = $(if ($isEn) { "Official multi-resort lift pass covering Yuzawa Kogen, GALA Yuzawa, and Ishiuchi Maruyama (2026-12-24 to 2027-03-22; window 1-day Adult ¥10,300 / Child ¥6,500)." } else { "官方三山共通纜車券，涵蓋湯澤高原、GALA 湯澤及石打丸山（2026-12-24 至 2027-03-22；窗口 1 日成人 ¥10,300／兒童 ¥6,500）。" })
+            "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/"
+          }
+        },
+        [ordered]@{
+          "@type" = "ListItem"; "position" = 2
+          "item" = [ordered]@{
+            "@type" = "WebPage"
+            "name" = $(if ($isEn) { "Hakuba Valley All-Mountain Day Pass (2026-27)" } else { "Hakuba Valley 全山共通券（2026–27）" })
+            "description" = $(if ($isEn) { "Official 1 to 10 day multi-resort ski pass covering 10 official Hakuba Valley member resorts." } else { "覆蓋白馬山谷官方 10 個成員雪場的 1 至 10 日共通纜車券。" })
+            "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/"
+          }
+        },
+        [ordered]@{
+          "@type" = "ListItem"; "position" = 3
+          "item" = [ordered]@{
+            "@type" = "WebPage"
+            "name" = $(if ($isEn) { "Niseko United All Mountain Pass (2026-27)" } else { "Niseko United 全山共通券（2026–27）" })
+            "description" = $(if ($isEn) { "Official lift pass covering Grand Hirafu, HANAZONO, Niseko Village, and Annupuri (excludes Niseko Moiwa)." } else { "覆蓋比羅夫、HANAZONO、Niseko Village、Annupuri 四場的官方全山共通券（不包括 Niseko Moiwa）。" })
+            "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/"
+          }
+        },
+        [ordered]@{
+          "@type" = "ListItem"; "position" = 4
+          "item" = [ordered]@{
+            "@type" = "WebPage"
+            "name" = $(if ($isEn) { "Yuzawa & Minami-Uonuma Common Lift Tickets (ELEVEN+)" } else { "湯澤・南魚沼共通纜車券（ELEVEN+ 等）" })
+            "description" = $(if ($isEn) { "Exchange-for-one-resort-day-ticket pass covering 17 official resorts." } else { "涵蓋官方 17 場（可兌換其中一場一日券或時數券）。" })
+            "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/"
+          }
+        }
       )
-    },
-    [ordered]@{
-      "@type" = "Product"
-      "@id" = "$SiteBaseUrl/passes/#hakuba-valley"
-      "name" = $(if ($isEn) { "Hakuba Valley All-Mountain Day Pass (2026-27)" } else { "Hakuba Valley 全山共通券（2026–27）" })
-      "description" = $(if ($isEn) { "Official 1 to 10 day multi-resort ski pass covering 10 official Hakuba Valley member resorts." } else { "覆蓋白馬山谷官方 10 個成員雪場的 1 至 10 日共通纜車券。" })
-      "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/"
-      "offers" = [ordered]@{ "@type" = "Offer"; "priceCurrency" = "JPY"; "availability" = "https://schema.org/InStock"; "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/" }
-    },
-    [ordered]@{
-      "@type" = "Product"
-      "@id" = "$SiteBaseUrl/passes/#niseko-united"
-      "name" = $(if ($isEn) { "Niseko United All Mountain Pass (2026-27)" } else { "Niseko United 全山共通券（2026–27）" })
-      "description" = $(if ($isEn) { "Official lift pass covering Grand Hirafu, HANAZONO, Niseko Village, and Annupuri (excludes Niseko Moiwa)." } else { "覆蓋比羅夫、HANAZONO、Niseko Village、Annupuri 四場的官方全山共通券（不包括 Niseko Moiwa）。" })
-      "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/"
-      "offers" = [ordered]@{ "@type" = "Offer"; "priceCurrency" = "JPY"; "availability" = "https://schema.org/InStock"; "url" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/passes/" }
     },
     [ordered]@{
       "@type" = "FAQPage"

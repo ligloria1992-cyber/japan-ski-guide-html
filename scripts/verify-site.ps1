@@ -163,7 +163,24 @@ Assert ($js -match 'SnowReportStore' -and $js -match 'filter-apply|filter-form' 
 # 5. Zero banned words
 foreach ($b in @("已核實","待確認","478 雪場","478 Resorts")) {
   $cnt = ($allHtml | Select-String -Pattern ([regex]::Escape($b)) -CaseSensitive:$false).Count
-  Assert ($cnt -eq 0) "Zero occurrences of '$b' across all 996 pages ($cnt)"
+  Assert ($cnt -eq 0) "Zero occurrences of '$b' across all 392 pages ($cnt)"
+}
+
+# 6. JSON-LD Structure Check (Informational ItemList + Organization + WebSite + FAQPage; ZERO Product/Offer)
+foreach ($jp in @("index.html","en\index.html","passes\index.html","en\passes\index.html")) {
+  $hc = Get-Content -Raw -Encoding UTF8 "$Root\$jp"
+  $m = [regex]::Match($hc, '<script type="application/ld\+json">(.*?)</script>', 'Singleline')
+  $okJson = $false; $hasNoProduct = $false; $hasOrgAndFaq = $false
+  if ($m.Success) {
+    try {
+      $obj = $m.Groups[1].Value | ConvertFrom-Json
+      $types = @($obj.'@graph' | ForEach-Object { $_.'@type' })
+      $okJson = $true
+      $hasNoProduct = ($types -notcontains 'Product')
+      $hasOrgAndFaq = ($types -contains 'Organization' -and $types -contains 'WebSite' -and $types -contains 'ItemList' -and $types -contains 'FAQPage')
+    } catch {}
+  }
+  Assert ($okJson -and $hasNoProduct -and $hasOrgAndFaq) "Valid informational JSON-LD (no Product/Offer) on $jp"
 }
 
 if ($fails.Count -gt 0) { Write-Output "UX_I18N_AUDIT_FAILED: $($fails.Count)"; exit 1 }
