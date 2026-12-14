@@ -18,7 +18,7 @@ Source URL: https://japan-ski-guide-html.vercel.app/
 攝影：MIKI Yoshihito · Wikimedia Commons 原檔 · CC BY 2.0
 精選日本雪場
 瀏覽全部 177 個實景雪場 →
-北海道 Niseko Tokyu Grand Hirafu Ski Area
+北海道 二世谷東急比羅夫滑雪場
 初級 Family Course、Green Course、Kogen, Boyo, Holiday, Sennoki, Konayuki, Shirakaba
 中級 Alpen Course、Center, Furiko, Kokutai, Rinkan, Jumbo
 📹 Live Cam
@@ -77,14 +77,14 @@ YUZAWA SNOW LINK 三山共通券只涵蓋湯澤高原、GALA 湯澤與石打丸�
 ## 日本雪場總覽 / Japan Ski Resorts (zh-Hant)
 Source URL: https://japan-ski-guide-html.vercel.app/resorts/
 
-日本滑雪場總覽 日本雪場
+日本滑雪場總覽 日本滑雪場總覽（177 個實景雪場）
 揀選程度、地區或輸入關鍵字即自動顯示結果。每張卡片直接列出適合初級與中級的雪道名，點擊「詳情」即可查看雪況、地圖、門票、交通與住宿。
 全部雪場 初級推薦 中級推薦 高級急坡 📹 有 Live Cam 北海道 長野／新潟 東北
 顯示 177 / 177 個精選實景日本雪場
 暫時找不到符合目前篩選條件的雪場。
 建議清空關鍵字或按下方按鈕重設程度與地區條件。
 重設全部篩選條件
-北海道 Niseko Tokyu Grand Hirafu Ski Area
+北海道 二世谷東急比羅夫滑雪場
 初級 Family Course、Green Course、Kogen, Boyo, Holiday, Sennoki, Konayuki, Shirakaba
 中級 Alpen Course、Center, Furiko, Kokutai, Rinkan, Jumbo
 📹 Live Cam
@@ -546,8 +546,8 @@ Source URL: https://japan-ski-guide-html.vercel.app/resorts/
 中級 官方未有列出雪道名
 詳情 →
 信越 · 長野縣 富士見全景度假村
-初級 滑走不可、G 初級 家庭雪道區
-中級 滑走不可
+初級 G 初級 家庭雪道區
+中級 官方未有列出雪道名
 📹 Live Cam
 詳情 →
 信越 · 長野縣 白馬 Cortina 滑雪場
@@ -826,8 +826,8 @@ Source URL: https://japan-ski-guide-html.vercel.app/resorts/
 中級 官方未有列出雪道名
 詳情 →
 近畿・西日本 · 廣島縣 女鹿平溫泉滑雪場
-初級 初級 1000林間、滑走不可、初級 800林間
-中級 滑走不可
+初級 初級 1000林間、初級 800林間、初級 700林間
+中級 官方未有列出雪道名
 詳情 →
 近畿・西日本 · 廣島縣 恐羅漢滑雪公園
 初級 官方未有列出雪道名
@@ -855,7 +855,7 @@ Source URL: https://japan-ski-guide-html.vercel.app/snow/
 排序方式 熱門雪場優先 按積雪深度（最深優先） 按未來 7 日降雪（最多優先）
 顯示 141 / 141 個即時雪況雪場
 北海道 詳情 →
-Niseko Tokyu Grand Hirafu Ski Area
+二世谷東急比羅夫滑雪場
 初級推薦 中級推薦 官方雪況 📹 Live Cam
 氣溫 載入中
 積雪 載入中
@@ -1649,7 +1649,7 @@ Chuo-do Ina Ski Resort
 官方雪況頁 ↗
 信越 · 長野縣 詳情 →
 富士見全景度假村
-初級推薦 中級推薦 官方雪況 📹 Live Cam
+初級推薦 官方雪況 📹 Live Cam
 氣溫 載入中
 積雪 載入中
 今日降雪 載入中
@@ -2078,6 +2078,7 @@ Source URL: https://japan-ski-guide-html.vercel.app/passes/
 官方區域通票 Hakuba Valley 全山共通券（2026–27）
 覆蓋白馬山谷官方 10 個成員雪場。
 2026–27 官方 1–10 日通票。
+適用雪場直達入口 白馬五龍滑雪場 白馬 Cortina 滑雪場 白馬八方尾根滑雪場 白馬岩岳滑雪場 Hakuba Norikura Onsen Ski Area 白馬47（Hakuba47）滑雪場 Jigatake Ski Area 鹿島槍滑雪場 栂池高原滑雪場 白馬佐野坂滑雪場
 票種 年齡區 示例價 季節
 1 day pass Adult ¥11,100 JPY 2026–27 All-Mountain Day Pass（公式英表）
 1 day pass Child ¥6,400 JPY 2026–27 All-Mountain Day Pass（公式英表）
@@ -2096,6 +2097,7 @@ Source URL: https://japan-ski-guide-html.vercel.app/passes/
 官方區域通票 Niseko United 全山共通券（2026–27）
 覆蓋比羅夫、HANAZONO、Niseko Village、Annupuri 四場； 不包括 Niseko Moiwa 。
 以官方價目表為準；另設全山季票。
+適用雪場直達入口 二世谷東急比羅夫滑雪場 二世谷花園度假村（HANAZONO） 二世谷村滑雪度假村 二世谷安努普利國際滑雪場
 票種 年齡區 示例價 季節
 12點數券 成人 ¥7,500 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
 12點數券 4才～12才 ¥5,700 JPY 旺季 2026年12月24日（木）～2027年2月28日（日）
@@ -2114,6 +2116,7 @@ Source URL: https://japan-ski-guide-html.vercel.app/passes/
 官方區域通票 YUZAWA SNOW LINK 三山共通券（2026–27）
 只包括 湯澤高原、GALA湯澤、石打丸山； 不包括岩原、神立 。
 窗口 1 日成人 ¥10,300／兒童 ¥6,500；販售／使用 2026-12-24～2027-03-22。
+適用雪場直達入口 湯澤高原滑雪場 GALA湯澤 石打丸山滑雪場
 票種 年齡區 示例價 季節
 三山共通1日券 成人（当日窓口販売） ¥10,300 JPY
 三山共通1日券 （当日窓口販売） ¥6,500 JPY
@@ -2132,6 +2135,7 @@ Source URL: https://japan-ski-guide-html.vercel.app/passes/
 官方區域通票 湯澤・南魚沼共通纜車券（ELEVEN+ 等）
 ELEVEN+ 涵蓋官方 17 場（含 NASPA 滑雪花園）。
 重要說明： 屬於「 兌換其中一場一日券（或時數券） 」，並非當日無限走遍所有山。
+適用雪場直達入口 苗場滑雪場 神樂滑雪場 Nakazato Snow Wood Ski Area 湯澤中里滑雪度假村 Yuzawa Park Ski Area 岩原滑雪場 神立滑雪度假村 NASPA 滑雪花園 一本杉滑雪公園 湯澤高原滑雪場 GALA湯澤 石打丸山滑雪場 舞子滑雪度假村 上越國際滑雪場 Chateau Shiozawa Ski Area Muica 滑雪度假村 Muikamachi Hakkaisan Ski Area
 票種 年齡區 示例價 季節
 ELEVEN＋（）預售1日券 （單一價格） ¥7,500 JPY
 越後湯沢SnowPass12 預售1日券 （單一價格） ¥6,000 JPY
@@ -2144,12 +2148,12 @@ ELEVEN＋（）預售1日券 （單一價格） ¥7,500 JPY
 ## 初級日本雪場與官方雪道推薦 / Beginner Guide (zh-Hant)
 Source URL: https://japan-ski-guide-html.vercel.app/levels/beginner/
 
-程度與坡度指南 初級日本雪場與官方雪道推薦（共 51 場）
+程度與坡度指南 初級日本滑雪場與官方雪道推薦（共 51 場）
 坡度與程度參考 如何按坡度選擇初級、中級、高級雪場
 日本初級滑道多落於 平均 7°–10° ，中級道坡度較陡且路線較長，高級急坡最大斜度可達 33°–38° 。點擊下方任何雪場卡片即可查看即時雪況、地圖、門票、交通與住宿。
 北海道 · 初級
 北海道
-北海道 Niseko Tokyu Grand Hirafu Ski Area
+北海道 二世谷東急比羅夫滑雪場
 初級可以先滑 Family Course、Green Course、Kogen, Boyo, Holiday, Sennoki, Konayuki, Shirakaba。（雪道分佈：初級 9 條 ／ 中級 6 條 ／ 高級 7 條）
 Family Course
 Green Course
@@ -2354,8 +2358,7 @@ Okudavos beginner courses
 Shirogane beginner
 查看該場雪況、地圖、門票、交通、住宿 →
 信越 · 長野縣 富士見全景度假村
-初級可以先滑 滑走不可、G 初級 家庭雪道區。
-滑走不可
+初級可以先滑 G 初級 家庭雪道區。
 G 初級 家庭雪道區
 查看該場雪況、地圖、門票、交通、住宿 →
 信越 · 長野縣 白馬 Cortina 滑雪場
@@ -2475,9 +2478,8 @@ Bamboo Course 最大斜度 10° · 長度 3,100m
 近畿・西日本 · 初級
 廣島縣
 近畿・西日本 · 廣島縣 女鹿平溫泉滑雪場
-初級可以先滑 初級 1000林間、滑走不可、初級 800林間、初級 700林間。
+初級可以先滑 初級 1000林間、初級 800林間、初級 700林間、初級 家庭雪道區。
 初級 1000林間
-滑走不可
 初級 800林間
 初級 700林間
 初級 家庭雪道區
@@ -2486,12 +2488,12 @@ Bamboo Course 最大斜度 10° · 長度 3,100m
 ## 中級日本雪場與官方雪道推薦 / Intermediate Guide (zh-Hant)
 Source URL: https://japan-ski-guide-html.vercel.app/levels/intermediate/
 
-程度與坡度指南 中級日本雪場與官方雪道推薦（共 50 場）
+程度與坡度指南 中級日本滑雪場與官方雪道推薦（共 48 場）
 坡度與程度參考 如何按坡度選擇初級、中級、高級雪場
 日本初級滑道多落於 平均 7°–10° ，中級道坡度較陡且路線較長，高級急坡最大斜度可達 33°–38° 。點擊下方任何雪場卡片即可查看即時雪況、地圖、門票、交通與住宿。
 北海道 · 中級
 北海道
-北海道 Niseko Tokyu Grand Hirafu Ski Area
+北海道 二世谷東急比羅夫滑雪場
 中級推薦滑行 Alpen Course、Center, Furiko, Kokutai, Rinkan, Jumbo。
 Alpen Course
 Center, Furiko, Kokutai, Rinkan, Jumbo
@@ -2693,10 +2695,6 @@ Powder Line
 Tengu rinkan
 Omatsuyama GO-no-hara / Fujimi
 查看該場雪況、地圖、門票、交通、住宿 →
-信越 · 長野縣 富士見全景度假村
-中級推薦滑行 滑走不可。
-滑走不可
-查看該場雪況、地圖、門票、交通、住宿 →
 信越 · 長野縣 白馬 Cortina 滑雪場
 中級推薦滑行 Itadaira Course、Itadaira Forest Course、Mt. Hieda Forest Course、Kamoshika Course。
 Itadaira Course
@@ -2815,20 +2813,2082 @@ Beta 300
 Diamond Course 最大斜度 17° · 長度 2,500m
 Gold Course 最大斜度 18° · 長度 520m
 查看該場雪況、地圖、門票、交通、住宿 →
-近畿・西日本 · 中級
-廣島縣
-近畿・西日本 · 廣島縣 女鹿平溫泉滑雪場
-中級推薦滑行 滑走不可。
-滑走不可
-查看該場雪況、地圖、門票、交通、住宿 →
 
-## English Home & Official Area Passes
+## English Home (en)
+Source URL: https://japan-ski-guide-html.vercel.app/en/
+
+Japan Ski Resorts. Slopes, Live Cams & Snow Reports.
+Pick your region and skill level right here — real mountain photos, Live Cams, snow depth, trail maps, lift tickets, access, and lodging under every resort.
+Beginner (7°–10°)
+Intermediate Slopes
+Advanced (up to 38°)
+📹 Live Cam Resorts
+Live Snow & Reports
+Official Area Passes
+Photo: MIKI Yoshihito · Wikimedia Commons · CC BY 2.0
+Featured Japan Ski Resorts
+Browse all 177 photo resorts →
+Hokkaido Niseko Tokyu Grand Hirafu Ski Area
+Beginner Family Course, Green Course, Kogen, Boyo, Holiday, Sennoki, Konayuki, Shirakaba
+Intermediate Alpen Course, Center, Furiko, Kokutai, Rinkan, Jumbo
+📹 Live Cam
+Details →
+Shinetsu · Nagano Hakuba Happo-one Ski Area
+Beginner Shirakaba slope, Sakka slope
+Intermediate Panorama course, Riesen Slalom / Skyline
+📹 Live Cam
+Details →
+Hokkaido Furano Ski Area
+Beginner Kitanomine F1, Furano Zone D1, D2, B1, B2, C1
+Intermediate A2, H1, K1 and other official Intermediate trails
+📹 Live Cam
+Details →
+Shinetsu · Nagano Tsugaike Mountain Resort
+Beginner Kane-no-Naru-Oka Slope, Karinoki Slope, Oya-no-Hara Slope
+Intermediate Hannoki Slope, Shirakaba Slope, Tsuganomori Slope
+📹 Live Cam
+Details →
+Shinetsu · Nagano Nozawa Onsen Ski Area
+Beginner Uenotaira Slope, Paradise Slope, Hikage Slope
+Intermediate Yamabiko Course A, Yamabiko Course B, Yamabiko Course C
+📹 Live Cam
+Details →
+Tohoku · Yamagata Zao Onsen Ski Area
+Beginner Uwanodai Slope, Nakamori Slope, Utopia Slope
+Intermediate Juhyogen Course, Chuo Slope, Utopia Course
+Max 38° 📹 Live Cam
+Details →
+Shinetsu · Niigata GALA YUZAWA MOUNTAIN FIELD
+Beginner Edelweiss, Melody, Swan
+Intermediate Roman Holiday, Broadway, Super Broadway
+Details →
+Hokkaido Rusutsu Resort
+Beginner Family Course, White Lover, Easy Trail
+Intermediate Bambi, Eva, East Vivaldi
+📹 Live Cam
+Details →
+Tohoku · Iwate APPI
+Beginner Shirakaba Run, Sailer Beginner, Central Beginner
+Intermediate Yamabato Run, Hayabusa Run, Otaka Run
+Max 34° 📹 Live Cam
+Details →
+Explore by Region
+27 resorts Hokkaido 27 resorts Tohoku 14 resorts Kanto 79 resorts Shinetsu 8 resorts Hokuriku 12 resorts Tokai 2 resorts Koshin 8 resorts Kinki & West Japan
+Frequently Asked Questions
+How many Japan ski resorts does Yukimichi Japan cover, and how do I find beginner or intermediate runs?
+Yukimichi Japan features 177 curated Japan ski resorts with real mountain photography, including 51 resorts with official named beginner runs and 50 resorts with official named intermediate runs. You can filter instantly by region, skill level, or Live Cam on the Japan Ski Resorts page or browse the dedicated Beginner and Intermediate guides.
+How is the live snow data updated, and does it replace official lift status?
+The Snow & Live Cams page loads live temperature, snow depth, today's snowfall, and 7-day snowfall across 141 Japan ski resorts via the Open-Meteo public weather API. Always check each resort's linked official snow status page or official Live Cam for real-time lift operations.
+What is the difference between Japan's major official ski area passes?
+The YUZAWA SNOW LINK Three-Mountain Pass covers ONLY Yuzawa Kogen, GALA Yuzawa, and Ishiuchi Maruyama (2026-12-24 to 2027-03-22, 1-day window rate Adult ¥10,300 / Child ¥6,500); the Hakuba Valley All-Mountain Day Pass covers 10 official Hakuba Valley member resorts; and the Niseko United All Mountain Pass covers Grand Hirafu, HANAZONO, Niseko Village, and Annupuri (excluding Niseko Moiwa).
+Why do some ski resorts display 'Official trail names not listed'?
+We only publish official trail names verified on each resort's official website or trail map and never guess. When an official site does not list named courses in text, the page states 'Official trail names not listed' alongside a direct link to the official trail map.
+
+## Japan Ski Resorts Directory (en)
+Source URL: https://japan-ski-guide-html.vercel.app/en/resorts/
+
+Japan Ski Atlas Japan Ski Resorts (177 Photo Resorts)
+Results update automatically as you pick a skill level, region, or keyword. Cards highlight recommended beginner and intermediate runs — click Details for snow, maps, tickets, access, and lodging.
+All Beginner Intermediate Advanced Steep 📹 Live Cam Hokkaido Nagano & Niigata Tohoku
+Showing 177 / 177 Japan ski resorts with photos
+No ski resorts match your current filter.
+Try clearing the keyword or resetting your skill level / region selection.
+Reset All Filters
+Hokkaido Niseko Tokyu Grand Hirafu Ski Area
+Beginner Family Course, Green Course, Kogen, Boyo, Holiday, Sennoki, Konayuki, Shirakaba
+Intermediate Alpen Course, Center, Furiko, Kokutai, Rinkan, Jumbo
+📹 Live Cam
+Details →
+Shinetsu · Nagano Hakuba Happo-one Ski Area
+Beginner Shirakaba slope, Sakka slope
+Intermediate Panorama course, Riesen Slalom / Skyline
+📹 Live Cam
+Details →
+Hokkaido Furano Ski Area
+Beginner Kitanomine F1, Furano Zone D1, D2, B1, B2, C1
+Intermediate A2, H1, K1 and other official Intermediate trails
+📹 Live Cam
+Details →
+Shinetsu · Nagano Tsugaike Mountain Resort
+Beginner Kane-no-Naru-Oka Slope, Karinoki Slope, Oya-no-Hara Slope
+Intermediate Hannoki Slope, Shirakaba Slope, Tsuganomori Slope
+📹 Live Cam
+Details →
+Shinetsu · Nagano Nozawa Onsen Ski Area
+Beginner Uenotaira Slope, Paradise Slope, Hikage Slope
+Intermediate Yamabiko Course A, Yamabiko Course B, Yamabiko Course C
+📹 Live Cam
+Details →
+Tohoku · Yamagata Zao Onsen Ski Area
+Beginner Uwanodai Slope, Nakamori Slope, Utopia Slope
+Intermediate Juhyogen Course, Chuo Slope, Utopia Course
+Max 38° 📹 Live Cam
+Details →
+Shinetsu · Niigata GALA YUZAWA MOUNTAIN FIELD
+Beginner Edelweiss, Melody, Swan
+Intermediate Roman Holiday, Broadway, Super Broadway
+Details →
+Hokkaido Rusutsu Resort
+Beginner Family Course, White Lover, Easy Trail
+Intermediate Bambi, Eva, East Vivaldi
+📹 Live Cam
+Details →
+Tohoku · Iwate APPI
+Beginner Shirakaba Run, Sailer Beginner, Central Beginner
+Intermediate Yamabato Run, Hayabusa Run, Otaka Run
+Max 34° 📹 Live Cam
+Details →
+Shinetsu · Nagano Karuizawa Prince Hotel Ski Area
+Beginner Mimatsu Area, Family Course, West Beginner Slope
+Intermediate Panorama Course, Usagiyama Slope, A1 Parallel, B1 Panorama, D4 Forest
+Details →
+Shinetsu · Niigata Akakura Onsen Ski Area
+Beginner Family Gelande, Elegant Course, Downhill Chuo Course
+Intermediate Alpen Course, Panorama Course, Slalom Course
+📹 Live Cam
+Details →
+Tohoku · Fukushima Inawashiro Ski Area
+Beginner Chuo / Central Gelande
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Hokkaido Hoshino Resorts TOMAMU
+Beginner Beginners Choice, Silver Bell, Beginners Choice / Silver Bell
+Intermediate Highway Coaster, Exhibition, Dragon Ridge
+Details →
+Hokkaido Kiroro Snow World
+Beginner Family Course, Gateway Course, Nagamine Course 1
+Intermediate Asari Dynamic, Asari Panorama, Center A
+📹 Live Cam
+Details →
+Shinetsu · Niigata Naeba Ski Area
+Beginner Takenokodaira Trail, Hiuchi Trail, Trail No. 4
+Intermediate Takenokoyama Skyline Trail, Women's Riesen Slalom Trail, High-Speed Lift No. 4 Trail
+Details →
+Shinetsu · Niigata Kagura Ski Area
+Beginner Tashiro Lake Course, Mitsumata Family Course
+Intermediate Kagura Main Trail (F1), Panorama Trail (H1), Challenge Trail (Y3)
+Details →
+Shinetsu · Niigata Ishiuchi Maruyama Ski Area
+Beginner Angel Course, Ginza Slope, Omaruyama Slope
+Intermediate Dynamic B Course, Sailer Course, Sunrise Line
+📹 Live Cam
+Details →
+Shinetsu · Nagano ABLE Hakuba Goryu Ski Area
+Beginner Toomi Slope, Family Land Iimori, Soft Cream Course
+Intermediate Grand Prix Course, Panorama Course, Sunnyway Course
+📹 Live Cam
+Details →
+Shinetsu · Nagano Hakuba47 Mountain Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Hakuba Iwatake Snow Field
+Beginner South Slope, Sunny Valley Course
+Intermediate Sunny Valley Course, View C, View D
+📹 Live Cam
+Details →
+Shinetsu · Nagano Madarao Mountain Resort
+Beginner Champion Course, Shirakaba Course, Family Line
+Intermediate Giant Course, Crystal Course, Powder Wave
+📹 Live Cam
+Details →
+Shinetsu · Nagano Sugadaira Kogen Snow Resort
+Beginner 大松山新富士見, 大松山 連絡路, 天狗林間
+Intermediate 大松山富士見, Tengu rinkan, Omatsuyama GO-no-hara / Fujimi
+📹 Live Cam
+Details →
+Hokkaido Asarigawa Onsen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Canmore Ski Village
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Fu's Snow Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Hokkaido Haginoyama Shimin Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Hakodate Nanae Snow Park
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Kamoidake Kokusai Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Kamui Ski Links
+Beginner First Timer, Center Course, Family Course
+Intermediate Gold 3, Gold 2, Roller Coaster
+Details →
+Hokkaido Nayoro Piyashiri Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Niseko Annupuri Kokusai Ski Area
+Beginner Family Course, Paradise Course, Junior Course
+Intermediate Utopia Course, Panorama Course, S-Ji Course
+Details →
+Hokkaido Niseko HANAZONO Resort
+Beginner Juicy Fruit, Silver Dream, Mango Salad
+Intermediate Crystal Garden, Stairway to Heaven, Colly's Folly
+📹 Live Cam
+Details →
+Hokkaido Niseko Moiwa Ski Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Niseko Village Ski Resort
+Beginner Country Road, Banzai Chair Slope, Community Chair Slope
+Intermediate Superstition, Joyshin, Dabesa
+Details →
+Hokkaido Nukabira Gensenkyo Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Otaru Tenguyama Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Pippu Ski Area
+Beginner Beginner course
+Intermediate Intermediate course
+Details →
+Hokkaido Sahoro Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Santa Present Park
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Sapporo Bankei Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokkaido Sapporo Kokusai Ski Area
+Beginner Forest Trail, Marchen Trail
+Intermediate Woody Trail, Swing Trail, Family Trail
+Details →
+Hokkaido Sapporo Moiwayama Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Hokkaido Sapporo Teine Ski Area
+Beginner Shirakaba Sun Shine, Shirakaba Sun Rise, Seikadai Ocean Stream
+Intermediate Rainbow Course, City View Cruise, City View Panorama
+Details →
+Hokkaido Snow Cruise Onze
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Miyagi Izumigatake Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Yamagata Gassan Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Yamagata Yamagata Akakura Onsen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Yamagata Yonezawa Ski Area
+Beginner （1）初級, （3）初級, （8）初級
+Intermediate （4）中級, （5）中級, （6）中級
+📹 Live Cam
+Details →
+Tohoku · Iwate Amihari Onsen Ski Area
+Beginner Futago Forest Course, Shirakaba Slope, Karamatsu Slope
+Intermediate Futago Course, Todomatsu Slope, Mizunara Slope
+Max 37°
+Details →
+Tohoku · Iwate Iwate Kogen Snow Park
+Beginner W2 Course, W4 Course
+Intermediate W1 Course, W3 Course, E2 Course
+Max 34°
+Details →
+Tohoku · Iwate Okunakayama Kogen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Tohoku · Iwate Shizukuishi Ski Area
+Beginner Family Slopes, Paradise Trail, Crystal Trail
+Intermediate Downhill Trail, Prince Panorama Trail, Romance Trail
+Max 33° 📹 Live Cam
+Details →
+Tohoku · Fukushima Adatara Kogen Ski Area
+Beginner Official trail names not listed
+Intermediate 初-中級
+Details →
+Tohoku · Fukushima Grandeco Snow Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Fukushima Hoshino Resorts NEKOMA Mountain
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Fukushima Tadami Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Akita Ani Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Akita Chokai Kogen Yashima Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Akita Fujisato Choei Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Akita Hanawa Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Akita Jeunesse Kurikoma Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Akita Kyowa Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Akita Ohdai Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Akita Suishozan Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Akita Taiheizan Opas Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Tohoku · Akita Tazawako Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tohoku · Aomori Aomori Spring Ski Resort
+Beginner 全景滑道
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Tohoku · Aomori Mutsushi Kamafuseyama Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kanto · Tochigi Hunter Mountain Shiobara Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kanto · Gunma Gunma Minakami Hodaigi Ski Area
+Beginner No. 2 Link, No. 1 Link, No. 2 East
+Intermediate Shirakaba, No. 9, Nandaira
+Details →
+Kanto · Gunma Katashina Kogen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kanto · Gunma Kawaba Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Kanto · Gunma Kazawa Snow Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kanto · Gunma Kusatsu Onsen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Kanto · Gunma Manza Onsen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kanto · Gunma Marunuma Kogen Ski Area
+Beginner Red, Orange, Blue / Yellow A-C
+Intermediate Shirane A/B, Rose, Green, Violet A/B
+📹 Live Cam
+Details →
+Kanto · Gunma Minakami Kogen Ski Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kanto · Gunma Mt.T by Hoshino Resorts
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kanto · Gunma Norn Minakami Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kanto · Gunma Palcall Tsumagoi Resort Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kanto · Gunma Tambara Ski Park
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Kanto · Gunma White World Oze Iwakura
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Niigata Charmant Hiuchi Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Cupid Valley Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Niigata Ikenotaira Onsen Alpen Blick Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Ipponsugi Snow Park
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Itoigawa Seaside Valley Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Iwappara Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Joetsu Kokusai Ski Area
+Beginner Riesen Family Forest, Hotel-front gelande, Mina Family Forest
+Intermediate Panorama No.3 Main / Ridge, Mina No.2, Nagamine 1–3
+Details →
+Shinetsu · Niigata Kandatsu Snow Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Koshi Kogen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Maiko Snow Resort
+Beginner Maiko Long Run, Manjo Shinden Course
+Intermediate GinGin Course, GuiGui Course, Nagamine Slope
+📹 Live Cam
+Details →
+Shinetsu · Niigata Matsudai Family Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Matsunoyama Onsen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Muica Snow Resort
+Beginner 初級滑道名
+Intermediate 中級滑道名
+Details →
+Shinetsu · Niigata Myoko Suginohara Ski Area
+Beginner Family R Trail, Shirakaba Trail, Mitahara Connection Trail
+Intermediate Panorama Trail, Bunanoki Trail, Giant Trail
+Details →
+Shinetsu · Niigata NASPA Ski Garden
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Ninox Snow Park
+Beginner 滑道
+Intermediate 滑道
+Details →
+Shinetsu · Niigata Okutadami Maruyama Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Tainai Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Tochio Family Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Yakushi Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Yuzawa Kogen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Niigata Yuzawa Nakazato Snow Resort
+Beginner 初級者滑道
+Intermediate 中級者滑道
+Details →
+Shinetsu · Nagano Blanche Takayama Ski Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Chuo-do Ina Ski Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Fujimi Kogen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Fujimi Panorama Resort
+Beginner G 初級 家庭雪道區
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Nagano Hakuba Cortina Ski Area
+Beginner Ikenota Slope, Ipponmatsu Course
+Intermediate Itadaira Course, Itadaira Forest Course, Mt. Hieda Forest Course
+Details →
+Shinetsu · Nagano Iizuna Resort Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Nagano Kaida Kogen Mia Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Kashimayari Skijo Family Park
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Kiso Fukushima Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Komagane Ski Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Kurohime Kogen Snow Park
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Kurumayama Kogen SKYPARK Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Mt Norikura Snow Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Nagano Nomugitoge Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Ontake Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Pilatus Tateshina Snow Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Ryuoo Ski Park
+Beginner 1.Base 雪道區, 3.Valley第3雪道區, 6.A滑道
+Intermediate 3.Mid 雪道區, 4.Green 雪道區, 5.Blue 雪道區
+Details →
+Shinetsu · Nagano Sakae Club Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Giant Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Nagano Shiga Kogen Hasuike Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Higashidateyama Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Kumanoyu Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Maruike Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Nishidateyama Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Okushiga Kogen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Shibutoge Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Sun Valley Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Nagano Shiga Kogen Takamagahara Mammoth Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Nagano Shiga Kogen Tannenomori Okojo Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Terakoya Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Yakebitaiyama Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shiga Kogen Yokoteyama Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shirakaba 2in1 Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Nagano Shirakaba Kogen Kokusai Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Nagano Shirakaba Resort Ikenotaira Snow Park
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Shirakabako Royal Hill Ski Area
+Beginner 家庭滑道, Park 1
+Intermediate 雷鳥滑道
+Details →
+Shinetsu · Nagano Tangram Ski Circus
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Togakushi Ski Area
+Beginner 林間滑道（初級者） 最大斜度10°/ 平均斜度8°/ 距離800m
+Intermediate 高妻滑道（中級者） 最大斜度27°/ 平均斜度18°/ 距離600m, 全景滑道（中級者） 最大斜度18°/ 平均斜度15°/ 距離340m
+📹 Live Cam
+Details →
+Shinetsu · Nagano Togari Onsen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Shinetsu · Nagano White Resort Hakuba Sanosaka
+Beginner First Ride Zone, Paradise Slope, Carmen Course
+Intermediate Lake Down Course, Paradise Downhill, No. 2 Quad Slope
+Details →
+Shinetsu · Nagano Yabuhara Kogen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano YAMABOKU Wild Snow Park
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Shinetsu · Nagano Yunomaru Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Koshin · Yamanashi Fujiten Snow Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Koshin · Yamanashi Sun Meadows Kiyosato Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokuriku · Toyama Awasuno Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokuriku · Toyama IOX-AROSA Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Hokuriku · Toyama Takanbo Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokuriku · Toyama Tateyama Sanroku Ski Area
+Beginner 500ｍ
+Intermediate 1,400m
+Details →
+Hokuriku · Toyama Ushidake Onsen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokuriku · Ishikawa Hakusan Ichirino Onsen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokuriku · Fukui Imajo 365 Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Hokuriku · Fukui JAM Fukui Katsuyama Mountain Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tokai · Mie Gozaisho Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Tokai · Gifu Dynaland Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tokai · Gifu Hida Nagareha Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Tokai · Gifu Hounokidaira Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tokai · Gifu Meiho Ski Area
+Beginner Alpha 5000, Alpha 1400, 1100, 350
+Intermediate Beta 1000, 900, 500, Beta 300
+Details →
+Tokai · Gifu Snow Wave Park Shiratori Kogen
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tokai · Gifu Takasu Snow Park
+Beginner Beginners Course, Bamboo Course
+Intermediate Diamond Course, Gold Course
+📹 Live Cam
+Details →
+Tokai · Gifu Washigatake Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tokai · Gifu White Pia Takasu Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tokai · Gifu Winghills Shirotori Resort
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tokai · Aichi Chausuyama Kogen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Tokai · Shizuoka Snow Park Yeti
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Kinki & West Japan · Hyogo Ojiro Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kinki & West Japan · Oita Kujyu Shinrin Koen Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kinki & West Japan · Miyazaki Gokase Highland Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kinki & West Japan · Shimane Mizuho Highland Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kinki & West Japan · Hiroshima Megahira Onsen Megahira Ski Area
+Beginner 初級 1000林間, 初級 800林間, 初級 700林間
+Intermediate Official trail names not listed
+Details →
+Kinki & West Japan · Hiroshima Osorakan Snow Park
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+Kinki & West Japan · Shiga GRANSNOW Okuibuki Ski Area
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+📹 Live Cam
+Details →
+Kinki & West Japan · Tottori Daisen Masumizu Kogen SNOW PARK
+Beginner Official trail names not listed
+Intermediate Official trail names not listed
+Details →
+
+## Japan Snow Conditions & Live Cams (en)
+Source URL: https://japan-ski-guide-html.vercel.app/en/snow/
+
+Japan Ski Snow Conditions & Live Cams
+Live snow depth and 7-day snowfall across 141 Japan ski resorts — filter by Beginner, Intermediate, Live Cam, or region.
+Photo: Raita Futo · Wikimedia Commons · CC BY 2.0
+Search Resort
+Skill Level / Live Cam All Resorts Beginner Friendly Intermediate Friendly With Live Cam
+Region All Regions Hokkaido Tohoku Kanto Shinetsu Hokuriku Tokai Koshin Kinki & West Japan
+Sort By Popular First Deepest Snow First Most 7-Day Snowfall First
+Showing 141 / 141 resorts with live snow data
+Hokkaido Details →
+Niseko Tokyu Grand Hirafu Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Hakuba Happo-one Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Hokkaido Details →
+Furano Ski Area
+Beginner Friendly Intermediate Friendly 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Nozawa Onsen Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Hokkaido Details →
+Rusutsu Resort
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Tohoku · Iwate Details →
+APPI
+Beginner Friendly Intermediate Friendly Max 34° Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Karuizawa Prince Hotel Ski Area
+Beginner Friendly Intermediate Friendly
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Akakura Onsen Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Hokkaido Details →
+Hoshino Resorts TOMAMU
+Beginner Friendly Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Kiroro Snow World
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Niigata Details →
+Naeba Ski Area
+Beginner Friendly Intermediate Friendly
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Kagura Ski Area
+Beginner Friendly Intermediate Friendly
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Ishiuchi Maruyama Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Hakuba Iwatake Snow Field
+Beginner Friendly Intermediate Friendly 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Madarao Mountain Resort
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Sugadaira Kogen Snow Resort
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Hokkaido Details →
+Asarigawa Onsen Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Canmore Ski Village
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Fu's Snow Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Hokkaido Details →
+Hakodate Nanae Snow Park
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Kamoidake Kokusai Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Kamui Ski Links
+Beginner Friendly Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Nayoro Piyashiri Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Niseko Annupuri Kokusai Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Niseko HANAZONO Resort
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Hokkaido Details →
+Niseko Moiwa Ski Resort
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Niseko Village Ski Resort
+Beginner Friendly Intermediate Friendly
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Nukabira Gensenkyo Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Otaru Tenguyama Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Pippu Ski Area
+Beginner Friendly Intermediate Friendly
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Sahoro Resort
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Santa Present Park
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Sapporo Bankei Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Sapporo Kokusai Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Sapporo Moiwayama Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Hokkaido Details →
+Sapporo Teine Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokkaido Details →
+Snow Cruise Onze
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Miyagi Details →
+Izumigatake Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Yamagata Details →
+Gassan Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Yamagata Details →
+Yamagata Akakura Onsen Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Yamagata Details →
+Yonezawa Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Tohoku · Iwate Details →
+Iwate Kogen Snow Park
+Beginner Friendly Intermediate Friendly Max 34° Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Iwate Details →
+Okunakayama Kogen Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Tohoku · Iwate Details →
+Shizukuishi Ski Area
+Beginner Friendly Intermediate Friendly Max 33° Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Tohoku · Fukushima Details →
+Adatara Kogen Ski Area
+Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Fukushima Details →
+Grandeco Snow Resort
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Akita Details →
+Ani Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Akita Details →
+Chokai Kogen Yashima Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Akita Details →
+Fujisato Choei Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Akita Details →
+Hanawa Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Akita Details →
+Jeunesse Kurikoma Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Akita Details →
+Kyowa Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Akita Details →
+Ohdai Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Akita Details →
+Suishozan Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Akita Details →
+Taiheizan Opas Ski Area
+📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Tohoku · Akita Details →
+Tazawako Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tohoku · Aomori Details →
+Aomori Spring Ski Resort
+Beginner Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Kanto · Tochigi Details →
+Hunter Mountain Shiobara Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kanto · Gunma Details →
+Katashina Kogen Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kanto · Gunma Details →
+Kawaba Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Kanto · Gunma Details →
+Kazawa Snow Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kanto · Gunma Details →
+Kusatsu Onsen Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Kanto · Gunma Details →
+Manza Onsen Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kanto · Gunma Details →
+Marunuma Kogen Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Kanto · Gunma Details →
+Minakami Kogen Ski Resort
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kanto · Gunma Details →
+Norn Minakami Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kanto · Gunma Details →
+Tambara Ski Park
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Kanto · Gunma Details →
+White World Oze Iwakura
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Niigata Details →
+Charmant Hiuchi Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Cupid Valley Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Niigata Details →
+Ikenotaira Onsen Alpen Blick Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Ipponsugi Snow Park
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Itoigawa Seaside Valley Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Iwappara Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Joetsu Kokusai Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Kandatsu Snow Resort
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Koshi Kogen Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Maiko Snow Resort
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Niigata Details →
+Matsudai Family Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Matsunoyama Onsen Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Muica Snow Resort
+Beginner Friendly Intermediate Friendly
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Myoko Suginohara Ski Area
+Beginner Friendly Intermediate Friendly
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+NASPA Ski Garden
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Ninox Snow Park
+Beginner Friendly Intermediate Friendly
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Okutadami Maruyama Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Tochio Family Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Yakushi Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Yuzawa Kogen Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Niigata Details →
+Yuzawa Nakazato Snow Resort
+Beginner Friendly Intermediate Friendly
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Blanche Takayama Ski Resort
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Chuo-do Ina Ski Resort
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Fujimi Kogen Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Fujimi Panorama Resort
+Beginner Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Hakuba Cortina Ski Area
+Beginner Friendly Intermediate Friendly
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Iizuna Resort Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Kaida Kogen Mia Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Kiso Fukushima Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Komagane Ski Resort
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Kurohime Kogen Snow Park
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Kurumayama Kogen SKYPARK Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Mt Norikura Snow Resort
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Nomugitoge Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Ontake Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Pilatus Tateshina Snow Resort
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Ryuoo Ski Park
+Beginner Friendly Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Sakae Club Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Shirakaba 2in1 Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Shirakaba Kogen Kokusai Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Shirakabako Royal Hill Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Tangram Ski Circus
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Togakushi Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Togari Onsen Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Shinetsu · Nagano Details →
+Yabuhara Kogen Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+YAMABOKU Wild Snow Park
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Shinetsu · Nagano Details →
+Yunomaru Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Koshin · Yamanashi Details →
+Fujiten Snow Resort
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Koshin · Yamanashi Details →
+Sun Meadows Kiyosato Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokuriku · Toyama Details →
+Awasuno Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokuriku · Toyama Details →
+IOX-AROSA Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Hokuriku · Toyama Details →
+Takanbo Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokuriku · Toyama Details →
+Tateyama Sanroku Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokuriku · Toyama Details →
+Ushidake Onsen Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokuriku · Ishikawa Details →
+Hakusan Ichirino Onsen Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Hokuriku · Fukui Details →
+Imajo 365 Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tokai · Mie Details →
+Gozaisho Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Tokai · Gifu Details →
+Dynaland Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tokai · Gifu Details →
+Hida Nagareha Ski Area
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Tokai · Gifu Details →
+Meiho Ski Area
+Beginner Friendly Intermediate Friendly Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tokai · Gifu Details →
+Snow Wave Park Shiratori Kogen
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tokai · Gifu Details →
+Takasu Snow Park
+Beginner Friendly Intermediate Friendly Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Tokai · Gifu Details →
+Washigatake Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tokai · Gifu Details →
+White Pia Takasu Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tokai · Gifu Details →
+Winghills Shirotori Resort
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tokai · Aichi Details →
+Chausuyama Kogen Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Tokai · Shizuoka Details →
+Snow Park Yeti
+Live Snow Link 📹 Live Cam
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗ 📹 Live Cam ↗
+Kinki & West Japan · Hyogo Details →
+Ojiro Ski Area
+Live Snow Link
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kinki & West Japan · Oita Details →
+Kujyu Shinrin Koen Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kinki & West Japan · Miyazaki Details →
+Gokase Highland Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kinki & West Japan · Shimane Details →
+Mizuho Highland Ski Area
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kinki & West Japan · Hiroshima Details →
+Osorakan Snow Park
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+Kinki & West Japan · Tottori Details →
+Daisen Masumizu Kogen SNOW PARK
+Temp Loading...
+Depth Loading...
+Today Loading...
+7-Day Loading...
+Map Access Lodging
+Official Snow Page ↗
+
+## Official Area Passes (en)
 Source URL: https://japan-ski-guide-html.vercel.app/en/passes/
 
 Area Passes Official Multi-Resort Ski Passes
 Official Area Pass Hakuba Valley All-Mountain Day Pass (2026–27)
 Covers 10 official Hakuba Valley member resorts.
 Official 1–10 day pass table.
+Covered Ski Resorts ABLE Hakuba Goryu Ski Area Hakuba Cortina Ski Area Hakuba Happo-one Ski Area Hakuba Iwatake Snow Field Hakuba Norikura Onsen Ski Area Hakuba47 Mountain Resort Jigatake Ski Area Kashimayari Skijo Family Park Tsugaike Mountain Resort White Resort Hakuba Sanosaka
 Ticket Age Price Season
 1 day pass Adult ¥11,100 JPY Official Pass Rate (see resort page)
 1 day pass Child ¥6,400 JPY Official Pass Rate (see resort page)
@@ -2847,6 +4907,7 @@ Official Area Pass Page ↗
 Official Area Pass Niseko United All Mountain Pass (2026–27)
 Covers Grand Hirafu, HANAZONO, Niseko Village, Annupuri. Excludes Niseko Moiwa.
 Official lift ticket & season pass rates.
+Covered Ski Resorts Niseko Tokyu Grand Hirafu Ski Area Niseko HANAZONO Resort Niseko Village Ski Resort Niseko Annupuri Kokusai Ski Area
 Ticket Age Price Season
 12Point Ticket Adult ¥7,500 JPY Official Pass Rate (see resort page)
 12Point Ticket Official Pass Rate (see resort page) ¥5,700 JPY Official Pass Rate (see resort page)
@@ -2865,6 +4926,7 @@ Official Area Pass Page ↗
 Official Area Pass YUZAWA SNOW LINK Three-Mountain Pass (2026–27)
 ONLY Yuzawa Kogen, GALA Yuzawa, Ishiuchi Maruyama. Excludes Iwappara & Kandatsu.
 1-day Adult ¥10,300 / Child ¥6,500 (2026-12-24 to 2027-03-22).
+Covered Ski Resorts Yuzawa Kogen Ski Area GALA YUZAWA MOUNTAIN FIELD Ishiuchi Maruyama Ski Area
 Ticket Age Price Season
 Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥10,300 JPY
 Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥6,500 JPY
@@ -2883,6 +4945,7 @@ Official Area Pass Page ↗
 Official Area Pass Yuzawa &amp; Minami-Uonuma Common Lift Tickets (ELEVEN+)
 ELEVEN+ covers 17 official resorts (incl. NASPA Ski Garden).
 Important: Exchange-for-one-resort-1-day-ticket (or hour-pass), NOT unlimited same-day roaming.
+Covered Ski Resorts Naeba Ski Area Kagura Ski Area Nakazato Snow Wood Ski Area Yuzawa Nakazato Snow Resort Yuzawa Park Ski Area Iwappara Ski Area Kandatsu Snow Resort NASPA Ski Garden Ipponsugi Snow Park Yuzawa Kogen Ski Area GALA YUZAWA MOUNTAIN FIELD Ishiuchi Maruyama Ski Area Maiko Snow Resort Joetsu Kokusai Ski Area Chateau Shiozawa Ski Area Muica Snow Resort Muikamachi Hakkaisan Ski Area
 Ticket Age Price Season
 Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥7,500 JPY
 Official Pass Rate (see resort page) Official Pass Rate (see resort page) ¥6,000 JPY

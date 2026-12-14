@@ -166,8 +166,8 @@ foreach ($b in @("已核實","待確認","478 雪場","478 Resorts")) {
   Assert ($cnt -eq 0) "Zero occurrences of '$b' across all 392 pages ($cnt)"
 }
 
-# 6. JSON-LD Structure Check (Informational ItemList + Organization + WebSite + FAQPage; ZERO Product/Offer)
-foreach ($jp in @("index.html","en\index.html","passes\index.html","en\passes\index.html")) {
+# 6. JSON-LD Structure Check (Informational ItemList + Organization + WebSite; FAQPage ONLY on / and /en/; ZERO Product/Offer)
+foreach ($jp in @("index.html","en\index.html")) {
   $hc = Get-Content -Raw -Encoding UTF8 "$Root\$jp"
   $m = [regex]::Match($hc, '<script type="application/ld\+json">(.*?)</script>', 'Singleline')
   $okJson = $false; $hasNoProduct = $false; $hasOrgAndFaq = $false
@@ -180,8 +180,53 @@ foreach ($jp in @("index.html","en\index.html","passes\index.html","en\passes\in
       $hasOrgAndFaq = ($types -contains 'Organization' -and $types -contains 'WebSite' -and $types -contains 'ItemList' -and $types -contains 'FAQPage')
     } catch {}
   }
-  Assert ($okJson -and $hasNoProduct -and $hasOrgAndFaq) "Valid informational JSON-LD (no Product/Offer) on $jp"
+  Assert ($okJson -and $hasNoProduct -and $hasOrgAndFaq) "Valid informational JSON-LD (incl. FAQPage, no Product/Offer) on $jp"
 }
+foreach ($jp in @("passes\index.html","en\passes\index.html")) {
+  $hc = Get-Content -Raw -Encoding UTF8 "$Root\$jp"
+  $m = [regex]::Match($hc, '<script type="application/ld\+json">(.*?)</script>', 'Singleline')
+  $okJson = $false; $hasNoProduct = $false; $hasOrgNoFaq = $false
+  if ($m.Success) {
+    try {
+      $obj = $m.Groups[1].Value | ConvertFrom-Json
+      $types = @($obj.'@graph' | ForEach-Object { $_.'@type' })
+      $okJson = $true
+      $hasNoProduct = ($types -notcontains 'Product')
+      $hasOrgNoFaq = ($types -contains 'Organization' -and $types -contains 'WebSite' -and $types -contains 'ItemList' -and ($types -notcontains 'FAQPage'))
+    } catch {}
+  }
+  Assert ($okJson -and $hasNoProduct -and $hasOrgNoFaq) "Valid informational JSON-LD (no FAQPage/Product/Offer) on $jp"
+}
+
+# 7. SEO & GEO Audit Checks (354 detail pages, meta desc, SkiResort + BreadcrumbList, og:image, hreflang x-default, CSS, sitemap, llms.txt)
+$detailFiles = @(Get-ChildItem -Path "$Root\resorts" -Directory | ForEach-Object { Join-Path $_.FullName "index.html" }) + @(Get-ChildItem -Path "$Root\en\resorts" -Directory | ForEach-Object { Join-Path $_.FullName "index.html" })
+$seoOkCount = 0
+foreach ($df in $detailFiles) {
+  if (-not (Test-Path $df)) { continue }
+  $hc = Get-Content -Raw -Encoding UTF8 $df
+  $dm = [regex]::Match($hc, '<meta name="description" content="([^"]*)"')
+  $descLen = if ($dm.Success) { $dm.Groups[1].Value.Length } else { 0 }
+  $hasSchema = ($hc -match '"@type":"SkiResort"') -and ($hc -match '"@type":"BreadcrumbList"')
+  $hasOg = ($hc -match '<meta property="og:image" content="https://')
+  $hasXDef = ($hc -match '<link rel="alternate" hreflang="x-default"')
+  if ($descLen -ge 40 -and $hasSchema -and $hasOg -and $hasXDef) { $seoOkCount++ }
+}
+Assert ($detailFiles.Count -eq 354 -and $seoOkCount -eq 354) "All 354 resort detail pages have meta description >= 40 chars, SkiResort + BreadcrumbList JSON-LD, og:image, and hreflang x-default ($seoOkCount / $($detailFiles.Count))"
+
+$begAll = Get-Content -Raw -Encoding UTF8 "$Root\levels\beginner\index.html"
+$intAll = Get-Content -Raw -Encoding UTF8 "$Root\levels\intermediate\index.html"
+Assert (($begAll -notmatch '滑走不可') -and ($intAll -notmatch '滑走不可')) "Zero '滑走不可' noise in levels/beginner and levels/intermediate"
+
+$cssContent = Get-Content -Raw -Encoding UTF8 "$Root\assets\styles.css"
+Assert (($cssContent -notmatch '@import') -and ($cssContent -notmatch 'background-attachment:\s*fixed')) "styles.css has NO render-blocking @import and NO background-attachment: fixed"
+
+$sitemapContent = Get-Content -Raw -Encoding UTF8 "$Root\sitemap.xml"
+$sitemapLocs = ([regex]::Matches($sitemapContent, '<loc>')).Count
+Assert ($sitemapLocs -eq 392 -and ($sitemapContent -notmatch 'llms\.txt') -and ($sitemapContent -notmatch 'llms-full\.txt')) "sitemap.xml contains exactly 392 HTML URLs and zero llms.txt entries ($sitemapLocs)"
+
+$llmsContent = Get-Content -Raw -Encoding UTF8 "$Root\llms.txt"
+$actualSnowCount = ([regex]::Matches($snowZh, 'data-snow-lat=')).Count
+Assert ($llmsContent -match ([regex]::Escape("$actualSnowCount"))) "llms.txt uses dynamic snow resort count ($actualSnowCount)"
 
 if ($fails.Count -gt 0) { Write-Output "UX_I18N_AUDIT_FAILED: $($fails.Count)"; exit 1 }
 Write-Output "UX_I18N_AUDIT_ALL_PASSED!"

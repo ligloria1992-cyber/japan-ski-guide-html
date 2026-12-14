@@ -6,22 +6,26 @@ $Utf8NoBom = [System.Text.UTF8Encoding]::new($false)
 $SiteBaseUrl = if ($env:SITE_BASE_URL -and $env:SITE_BASE_URL.Trim() -ne "") { $env:SITE_BASE_URL.Trim().TrimEnd("/") } else { "https://japan-ski-guide-html.vercel.app" }
 $LastModDate = "2026-12-14"
 
-$SiteFaqsZh = @(
-  @{ q="雪程日本收錄幾多個日本滑雪場？點樣揀適合初級或中級嘅雪場？"; a="雪程日本精選 177 個附帶實景相片的日本滑雪場，當中 51 場提供官方具名初級雪道、50 場提供官方具名中級雪道。你可以直接在「日本雪場」或「初級／中級」頁面按地區與程度即時篩選，每張卡片及詳情頁最頂端均列出官方雪道名稱。" },
-  @{ q="雪況數據係點樣更新？係咪官方纜車開放狀態？"; a="睇雪況頁面透過 Open-Meteo 公開氣象介面即時載入 141 個日本雪場的目前氣溫、積雪深度、今日降雪與未來 7 日總降雪量；實際纜車與雪道開放情況，請點擊每張卡片上的官方雪況頁或官方 Live Cam 連結確認。" },
-  @{ q="日本主要區域通票（例如湯澤三山、白馬、二世谷）有咩分別？"; a="YUZAWA SNOW LINK 三山共通券只涵蓋湯澤高原、GALA 湯澤與石打丸山（2026-12-24 至 2027-03-22 窗口 1 日成人 ¥10,300、兒童 ¥6,500）；Hakuba Valley 全山共通券涵蓋白馬山谷 10 個官方成員雪場；Niseko United 全山共通券涵蓋比羅夫、HANAZONO、Niseko Village 及 Annupuri 四場（不包括 Niseko Moiwa）。" },
-  @{ q="點解部分雪場會寫「官方未有列出雪道名」？"; a="本站嚴格只採用雪場官方網站或官方雪道圖實際公佈的雪道名稱，絕不猜測或編造。若該雪場官網未提供文字版具名雪道表，頁面會如實標註「官方未有列出雪道名」並附上官方雪道地圖連結供直接查閱。" }
-)
-$SiteFaqsEn = @(
-  @{ q="How many Japan ski resorts does Yukimichi Japan cover, and how do I find beginner or intermediate runs?"; a="Yukimichi Japan features 177 curated Japan ski resorts with real mountain photography, including 51 resorts with official named beginner runs and 50 resorts with official named intermediate runs. You can filter instantly by region, skill level, or Live Cam on the Japan Ski Resorts page or browse the dedicated Beginner and Intermediate guides." },
-  @{ q="How is the live snow data updated, and does it replace official lift status?"; a="The Snow & Live Cams page loads live temperature, snow depth, today's snowfall, and 7-day snowfall across 141 Japan ski resorts via the Open-Meteo public weather API. Always check each resort's linked official snow status page or official Live Cam for real-time lift operations." },
-  @{ q="What is the difference between Japan's major official ski area passes?"; a="The YUZAWA SNOW LINK Three-Mountain Pass covers ONLY Yuzawa Kogen, GALA Yuzawa, and Ishiuchi Maruyama (2026-12-24 to 2027-03-22, 1-day window rate Adult ¥10,300 / Child ¥6,500); the Hakuba Valley All-Mountain Day Pass covers 10 official Hakuba Valley member resorts; and the Niseko United All Mountain Pass covers Grand Hirafu, HANAZONO, Niseko Village, and Annupuri (excluding Niseko Moiwa)." },
-  @{ q="Why do some ski resorts display 'Official trail names not listed'?"; a="We only publish official trail names verified on each resort's official website or trail map and never guess. When an official site does not list named courses in text, the page states 'Official trail names not listed' alongside a direct link to the official trail map." }
-)
+function Get-SiteFaqs($lang, $snowCount = 161) {
+  if ($lang -eq "en") {
+    return @(
+      @{ q="How many Japan ski resorts does Yukimichi Japan cover, and how do I find beginner or intermediate runs?"; a="Yukimichi Japan features 177 curated Japan ski resorts with real mountain photography, including 51 resorts with official named beginner runs and 50 resorts with official named intermediate runs. You can filter instantly by region, skill level, or Live Cam on the Japan Ski Resorts page or browse the dedicated Beginner and Intermediate guides." },
+      @{ q="How is the live snow data updated, and does it replace official lift status?"; a="The Snow & Live Cams page loads live temperature, snow depth, today's snowfall, and 7-day snowfall across $snowCount Japan ski resorts via the Open-Meteo public weather API. Always check each resort's linked official snow status page or official Live Cam for real-time lift operations." },
+      @{ q="What is the difference between Japan's major official ski area passes?"; a="The YUZAWA SNOW LINK Three-Mountain Pass covers ONLY Yuzawa Kogen, GALA Yuzawa, and Ishiuchi Maruyama (2026-12-24 to 2027-03-22, 1-day window rate Adult ¥10,300 / Child ¥6,500); the Hakuba Valley All-Mountain Day Pass covers 10 official Hakuba Valley member resorts; and the Niseko United All Mountain Pass covers Grand Hirafu, HANAZONO, Niseko Village, and Annupuri (excluding Niseko Moiwa)." },
+      @{ q="Why do some ski resorts display 'Official trail names not listed'?"; a="We only publish official trail names verified on each resort's official website or trail map and never guess. When an official site does not list named courses in text, the page states 'Official trail names not listed' alongside a direct link to the official trail map." }
+    )
+  }
+  return @(
+    @{ q="雪程日本收錄幾多個日本滑雪場？點樣揀適合初級或中級嘅雪場？"; a="雪程日本精選 177 個附帶實景相片的日本滑雪場，當中 51 場提供官方具名初級雪道、50 場提供官方具名中級雪道。你可以直接在「日本雪場」或「初級／中級」頁面按地區與程度即時篩選，每張卡片及詳情頁最頂端均列出官方雪道名稱。" },
+    @{ q="雪況數據係點樣更新？係咪官方纜車開放狀態？"; a="睇雪況頁面透過 Open-Meteo 公開氣象介面即時載入 $snowCount 個日本雪場的目前氣溫、積雪深度、今日降雪與未來 7 日總降雪量；實際纜車與雪道開放情況，請點擊每張卡片上的官方雪況頁或官方 Live Cam 連結確認。" },
+    @{ q="日本主要區域通票（例如湯澤三山、白馬、二世谷）有咩分別？"; a="YUZAWA SNOW LINK 三山共通券只涵蓋湯澤高原、GALA 湯澤與石打丸山（2026-12-24 至 2027-03-22 窗口 1 日成人 ¥10,300、兒童 ¥6,500）；Hakuba Valley 全山共通券涵蓋白馬山谷 10 個官方成員雪場；Niseko United 全山共通券涵蓋比羅夫、HANAZONO、Niseko Village 及 Annupuri 四場（不包括 Niseko Moiwa）。" },
+    @{ q="點解部分雪場會寫「官方未有列出雪道名」？"; a="本站嚴格只採用雪場官方網站或官方雪道圖實際公佈的雪道名稱，絕不猜測或編造。若該雪場官網未提供文字版具名雪道表，頁面會如實標註「官方未有列出雪道名」並附上官方雪道地圖連結供直接查閱。" }
+  )
+}
 
-function Build-SiteJsonLd($lang) {
+function Build-SiteJsonLd($lang, $canonPath = "/", $snowCount = 161) {
   $isEn = ($lang -eq "en")
-  $faqs = if ($isEn) { $SiteFaqsEn } else { $SiteFaqsZh }
+  $faqs = Get-SiteFaqs $lang $snowCount
   $faqEntities = @($faqs | ForEach-Object {
     [ordered]@{
       "@type" = "Question"
@@ -41,7 +45,7 @@ function Build-SiteJsonLd($lang) {
       "url" = "$SiteBaseUrl/"
       "logo" = "$SiteBaseUrl/images/hero/niseko-hirafu-mt-yotei.jpg"
       "description" = $(if ($isEn) { "Bilingual (Traditional Chinese & English) Japan ski resort guide covering 177 photo-featured ski resorts, official beginner & intermediate trail names, live Open-Meteo snow depth, official Live Cams, trail maps, lift tickets, access, and lodging." } else { "繁體中文與英文雙語日本滑雪場指南，精選 177 個實景日本雪場，提供官方具名初／中級雪道、即時雪況與 7 日降雪、官方 Live Cam、地圖、門票、交通與住宿官方入口。" })
-      "areaServed" = @("JP", "HK")
+      "areaServed" = @("JP", "HK", "TW")
       "knowsLanguage" = @("zh-Hant", "en")
       "sameAs" = @("https://github.com/ligloria1992-cyber/japan-ski-guide-html")
     },
@@ -96,19 +100,69 @@ function Build-SiteJsonLd($lang) {
           }
         }
       )
-    },
-    [ordered]@{
+    }
+  )
+  if ($canonPath -eq "/") {
+    $graph += [ordered]@{
       "@type" = "FAQPage"
       "@id" = "$SiteBaseUrl$(if ($isEn) {'/en'} else {''})/#faq"
       "inLanguage" = $(if ($isEn) {"en"} else {"zh-Hant"})
       "mainEntity" = $faqEntities
     }
-  )
+  }
   $obj = [ordered]@{
     "@context" = "https://schema.org"
     "@graph" = $graph
   }
   return ($obj | ConvertTo-Json -Depth 10 -Compress)
+}
+
+function Build-ResortJsonLd($e, $name, $regPrefLbl, $regLbl, $regSlug, $lang, $canonAbs, $desc, $imgAbs) {
+  $isEn = ($lang -eq "en")
+  $prefix = if ($isEn) {"/en"} else {""}
+  $skiResort = [ordered]@{
+    "@type" = "SkiResort"
+    "@id" = "$canonAbs#skiresort"
+    "name" = $name
+    "description" = $desc
+    "url" = $canonAbs
+    "image" = $imgAbs
+    "address" = [ordered]@{
+      "@type" = "PostalAddress"
+      "addressRegion" = $regPrefLbl
+      "addressCountry" = "JP"
+    }
+  }
+  if (Has-ValidCoords $e) {
+    $skiResort["geo"] = [ordered]@{
+      "@type" = "GeoCoordinates"
+      "latitude" = [double]$e.lat
+      "longitude" = [double]$e.lon
+    }
+  }
+  if ($e.official_website -and $e.official_website.Trim() -ne "") {
+    $skiResort["sameAs"] = $e.official_website.Trim()
+  }
+  $breadcrumbs = [ordered]@{
+    "@type" = "BreadcrumbList"
+    "itemListElement" = @(
+      [ordered]@{ "@type" = "ListItem"; "position" = 1; "name" = $(if ($isEn) {"Home"} else {"首頁"}); "item" = "$SiteBaseUrl$prefix/" },
+      [ordered]@{ "@type" = "ListItem"; "position" = 2; "name" = $(if ($isEn) {"Japan Ski Resorts"} else {"日本滑雪場"}); "item" = "$SiteBaseUrl$prefix/resorts/" },
+      [ordered]@{ "@type" = "ListItem"; "position" = 3; "name" = $regLbl; "item" = "$SiteBaseUrl$prefix/regions/$regSlug/" },
+      [ordered]@{ "@type" = "ListItem"; "position" = 4; "name" = $name; "item" = $canonAbs }
+    )
+  }
+  $obj = [ordered]@{
+    "@context" = "https://schema.org"
+    "@graph" = @($skiResort, $breadcrumbs)
+  }
+  return ($obj | ConvertTo-Json -Depth 10 -Compress)
+}
+
+function Normalize-ExternalUrl($u) {
+  if (-not $u) { return "" }
+  $s = ([string]$u).Trim()
+  return [regex]::Replace($s, '(?<!:)/{2,}', '/')
 }
 
 foreach ($oldDir in @("guide","gear","rental","en\guide","en\gear","en\rental")) {
@@ -154,7 +208,8 @@ function Translate-TicketText($s, $lang = "zh") {
       @("ポイント券","Point Ticket"), @("大人","Adult"), @("小学生","Elementary Child"), @("小児","Child"), @("子供","Child"),
       @("小人","Child"), @("中高生","Junior/High School"), @("中学生","Junior High"), @("高校生","High School"),
       @("シニア","Senior"), @("幼児","Preschool"), @("未就学児","Preschool"), @("歳以上"," & up"), @("歳"," yrs"),
-      @("スキー場","Ski Area"), @("販売期間","Sale period"), @("利用期間","Valid period"), @("予定","Scheduled")
+      @("スキー場","Ski Area"), @("販売期間","Sale period"), @("利用期間","Valid period"), @("予定","Scheduled"),
+      @("備 考","Notes"), @("備考","Notes")
     )
     foreach ($p in $pairs) { $t = $t.Replace($p[0], $p[1]) }
     if (Has-CJK-Or-Kana $t) { return "Official Pass Rate (see resort page)" }
@@ -168,7 +223,7 @@ function Translate-TicketText($s, $lang = "zh") {
       @("中高生","中學生"), @("中学生","初中生"), @("高校生","高中生"), @("幼児","幼兒"), @("未就学児","學齡前兒童"),
       @("大人","成人"), @("歳以上","歲以上"), @("歳","歲"), @("スキー場","滑雪場"), @("予定","預計"),
       @("販売期間","發售期間"), @("利用期間","使用期間"), @("公式ページに年齢区分の別価格なし","單一價格"),
-      @("ゲレンデ","雪道"), @("コース","滑道")
+      @("ゲレンデ","雪道"), @("コース","滑道"), @("備 考","備註"), @("備考","備註")
     )
     foreach ($p in $pairs) { $t = $t.Replace($p[0], $p[1]) }
     # Remove any remaining stray kana gracefully
@@ -394,7 +449,7 @@ function Build-MergedCourseNames($k, $level, $rec, $coursesByKey) {
     if ($rawArr) {
       foreach ($rn in @($rawArr)) {
         $s = ([string]$rn).Trim()
-        if ($s -and ($list -notcontains $s)) { $list += $s }
+        if ($s -and $s.Length -ge 2 -and $s -notmatch '滑走不可|コース未定|閉鎖中' -and $s -ne '-' -and $s -ne '—' -and ($list -notcontains $s)) { $list += $s }
       }
     }
   }
@@ -406,7 +461,7 @@ function Build-MergedCourseNames($k, $level, $rec, $coursesByKey) {
         $cand = ([regex]::Replace($cand, '[\u3040-\u309F\u30A0-\u30FF・]+', ' ')).Trim()
         $cand = ([regex]::Replace($cand, '\s{2,}', ' ')).Trim()
       }
-      if ($cand -and $cand.Length -ge 2 -and ($list -notcontains $cand)) { $list += $cand }
+      if ($cand -and $cand.Length -ge 2 -and $cand -notmatch '滑走不可|コース未定|閉鎖中' -and $cand -ne '-' -and $cand -ne '—' -and ($list -notcontains $cand)) { $list += $cand }
     }
   }
   return @($list)
@@ -682,14 +737,21 @@ function Render-SlopeGuide($lang) {
   return "<section class=`"slope-guide`"><span class=`"eyebrow`">坡度與程度參考</span><h2 class=`"text-xl font-semibold mt-1`" style=`"margin:4px 0 8px`">如何按坡度選擇初級、中級、高級雪場</h2><p class=`"text-sm muted`">日本初級滑道多落於<strong>平均 7°–10°</strong>，中級道坡度較陡且路線較長，高級急坡最大斜度可達 <strong>33°–38°</strong>。點擊下方任何雪場卡片即可查看即時雪況、地圖、門票、交通與住宿。</p></section>"
 }
 
-function Render-Layout($title, $desc, $lang, $canonPath, $activeNav, $bodyHtml) {
+function Render-Layout($title, $desc, $lang, $canonPath, $activeNav, $bodyHtml, $ogImage = "", $jsonLdOverride = "") {
   $isEn = ($lang -eq "en"); $htmlLang = if ($isEn) {"en"} else {"zh-Hant"}; $prefix = if ($isEn) {"/en"} else {""}
   $zhUrl = "$SiteBaseUrl$canonPath"; $enUrl = if ($canonPath -eq "/") {"$SiteBaseUrl/en/"} else {"$SiteBaseUrl/en$canonPath"}
   $canonAbs = if ($isEn) {$enUrl} else {$zhUrl}
-  $jsonLdScript = if ($canonPath -eq "/" -or $canonPath -eq "/passes/" -or $canonPath -eq "/resorts/" -or $canonPath -eq "/snow/") {
-    "`n  <script type=`"application/ld+json`">$(Build-SiteJsonLd $lang)</script>"
+  $ogImgRaw = if ($ogImage -and $ogImage.Trim() -ne "") { $ogImage.Trim() } else { "$SiteBaseUrl/images/hero/niseko-hirafu-mt-yotei.jpg" }
+  $ogImgAbs = if ($ogImgRaw.StartsWith("http")) { $ogImgRaw } else { "$SiteBaseUrl$ogImgRaw" }
+  $ogLocale = if ($isEn) {"en_US"} else {"zh_HK"}
+  $snowCnt = if ($snowResortsSorted) { $snowResortsSorted.Count } else { 161 }
+  $jsonLdScript = if ($jsonLdOverride -and $jsonLdOverride.Trim() -ne "") {
+    "`n  <script type=`"application/ld+json`">$jsonLdOverride</script>"
+  } elseif ($canonPath -eq "/" -or $canonPath -eq "/passes/" -or $canonPath -eq "/resorts/" -or $canonPath -eq "/snow/") {
+    "`n  <script type=`"application/ld+json`">$(Build-SiteJsonLd $lang $canonPath $snowCnt)</script>"
   } else { "" }
   $brandName = if ($isEn) {"Yukimichi Japan"} else {"雪程日本"}
+  $fullTitle = "$title｜$brandName"
   $navItems = if ($isEn) {
     @(@("Japan Ski Resorts","/en/resorts/"), @("Beginner","/en/levels/beginner/"), @("Intermediate","/en/levels/intermediate/"), @("Snow & Live Cams","/en/snow/"), @("Area Passes","/en/passes/"), @("Regions","/en/regions/"))
   } else {
@@ -714,14 +776,25 @@ function Render-Layout($title, $desc, $lang, $canonPath, $activeNav, $bodyHtml) 
     gtag('js', new Date());
     gtag('config', 'G-DSRLNBKLKN');
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" />
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="EvgDUlulxyGEvFQEnFJWmRX-XztRpxKreMt7hfT5-U4" />
-  <title>$(Esc $title)｜$(Esc $brandName)</title>
+  <title>$(Esc $fullTitle)</title>
   <meta name="description" content="$(Esc $desc)" />
   <link rel="canonical" href="$(Esc $canonAbs)" />
   <link rel="alternate" hreflang="zh-Hant" href="$(Esc $zhUrl)" />
   <link rel="alternate" hreflang="en" href="$(Esc $enUrl)" />
+  <link rel="alternate" hreflang="x-default" href="$(Esc $zhUrl)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="$(Esc $fullTitle)" />
+  <meta property="og:description" content="$(Esc $desc)" />
+  <meta property="og:url" content="$(Esc $canonAbs)" />
+  <meta property="og:image" content="$(Esc $ogImgAbs)" />
+  <meta property="og:locale" content="$ogLocale" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="/assets/styles.css" />$jsonLdScript
 </head>
 <body>
@@ -759,7 +832,7 @@ function Render-PhotoCredit($p, $lang = "zh") {
 function Render-PhotoFigure($p, $lang = "zh", $priority = $false) {
   $load = if ($priority) {'loading="eager" fetchpriority="high"'} else {'loading="lazy"'}
   $cap = if ($lang -eq "en") {$p.captionEn} else {$p.caption}; $note = if ($lang -eq "en") {$p.noteEn} else {$p.note}
-  return "<figure class=`"photo-figure`"><img src=`"$(Esc $p.src)`" alt=`"$(Esc $cap)`" $load decoding=`"async`" /><figcaption><span>$(Esc $cap)</span>$(if ($note) {'<span class="photo-note">' + (Esc $note) + '</span>'})$(Render-PhotoCredit $p $lang)</figcaption></figure>"
+  return "<figure class=`"photo-figure`"><img src=`"$(Esc $p.src)`" alt=`"$(Esc $cap)`" width=`"1200`" height=`"750`" $load decoding=`"async`" /><figcaption><span>$(Esc $cap)</span>$(if ($note) {'<span class="photo-note">' + (Esc $note) + '</span>'})$(Render-PhotoCredit $p $lang)</figcaption></figure>"
 }
 
 $PriceDisclaimerZh = "票價會因季節、日期、年齡區分與優惠活動而變動，購票前請以官方票務頁最新公告為準。"
@@ -795,13 +868,36 @@ function Render-AreaPassCard($pass, $lang = "zh", $compact = $false) {
       $tt = Translate-TicketText $_.ticket_type $lang
       $ab = Translate-TicketText $_.age_band $lang
       $sn = Translate-TicketText "$($_.season) $($_.season_dates)".Trim() $lang
+      if (-not $_.amount -and ($tt -match '備註|Notes' -or (-not $tt -and -not $ab))) { return "" }
       $amt = if ($_.amount) {"¥$([string]::Format('{0:N0}', [int]$_.amount)) $(Esc $_.currency)"} else {"—"}
       "<tr><td>$(Esc $tt)</td><td>$(Esc $ab)</td><td class=`"price-amount`">$amt</td><td class=`"text-xs muted`">$(Esc $sn)</td></tr>"
     }) -join ""
     $th = if ($isEn) {"<th>Ticket</th><th>Age</th><th>Price</th><th>Season</th>"} else {"<th>票種</th><th>年齡區</th><th>示例價</th><th>季節</th>"}
     $priceRows = "<div class=`"price-table-wrap`"><table class=`"price-table`"><thead><tr>$th</tr></thead><tbody>$rows</tbody></table></div>"
   }
-  return "<article class=`"card stack`"><div><span class=`"eyebrow`">$(if ($isEn) {'Official Area Pass'} else {'官方區域通票'})</span><h3 class=`"mt-1 text-xl font-semibold`">$(Esc $pm.title)</h3></div><p class=`"text-sm`">$($pm.cov)</p><p class=`"text-sm muted`">$($pm.notes)</p>$priceRows<p class=`"text-xs muted`">$(Esc $(if ($isEn) {$PriceDisclaimerEn} else {$PriceDisclaimerZh}))</p><div><a class=`"btn-outline`" href=`"$(Esc $pass.url)`" target=`"_blank`" rel=`"noreferrer`">$(if ($isEn) {'Official Area Pass Page ↗'} else {'查看官方區域通票 ↗'})</a></div></article>"
+  $covLinksHtml = ""
+  if (-not $compact) {
+    $covArr = @(); if ($pass.coverage) {$covArr += $pass.coverage}; if ($pass.coverage_eleven_plus) {$covArr += $pass.coverage_eleven_plus}
+    if ($covArr.Count -gt 0) {
+      $covPrefix = if ($isEn) {"/en"} else {""}
+      $covLinks = ($covArr | ForEach-Object {
+        $ck = $_.snowjapan_key
+        $ce = if ($ck -and $entryByKey.ContainsKey($ck)) { $entryByKey[$ck] } else { $null }
+        if ($ce -and $activeSlugSet.ContainsKey($ce.slug)) {
+          $cName = Get-DisplayName $ce $lang
+          "<a class=`"hero-pill`" href=`"$covPrefix/resorts/$(Esc $ce.slug)/`">$(Esc $cName)</a>"
+        } else {
+          $cFallback = if ($isEn) { $_.name_en } elseif ($_.name_zh_hant) { $_.name_zh_hant } else { $_.name_en }
+          if ($cFallback) { "<span class=`"hero-pill`">$(Esc $cFallback)</span>" } else { "" }
+        }
+      }) -join ""
+      if ($covLinks) {
+        $covLbl = if ($isEn) {"Covered Ski Resorts"} else {"適用雪場直達入口"}
+        $covLinksHtml = "<div class=`"mt-2`"><span class=`"eyebrow`">$covLbl</span><div class=`"flex-wrap mt-2`">$covLinks</div></div>"
+      }
+    }
+  }
+  return "<article class=`"card stack`"><div><span class=`"eyebrow`">$(if ($isEn) {'Official Area Pass'} else {'官方區域通票'})</span><h3 class=`"mt-1 text-xl font-semibold`">$(Esc $pm.title)</h3></div><p class=`"text-sm`">$($pm.cov)</p><p class=`"text-sm muted`">$($pm.notes)</p>$covLinksHtml$priceRows<p class=`"text-xs muted`">$(Esc $(if ($isEn) {$PriceDisclaimerEn} else {$PriceDisclaimerZh}))</p><div><a class=`"btn-outline`" href=`"$(Esc $pass.url)`" target=`"_blank`" rel=`"noreferrer`">$(if ($isEn) {'Official Area Pass Page ↗'} else {'查看官方區域通票 ↗'})</a></div></article>"
 }
 
 # Partition photo-rich resorts (177 curated photo resorts; 301 photoless local hills pruned from output while directory.json remains archived)
@@ -828,6 +924,50 @@ $regionOrder = @("北海道","東北","關東","信越","北陸","東海","甲�
 $presentRegions = @($regionOrder | Where-Object { $r=$_; $photoEntriesSorted | Where-Object { $_.region -eq $r } | Select-Object -First 1 })
 $regionSlugMap = @{ "北海道"="hokkaido"; "東北"="tohoku"; "關東"="kanto"; "信越"="shinetsu"; "北陸"="hokuriku"; "東海"="tokai"; "甲信"="koshin"; "近畿・西日本"="kinki-west" }
 $picks = @("niseko-grand-hirafu","happo-one","furano","tsugaike","nozawa-onsen","zao-onsen","gala-yuzawa","rusutsu","appi-kogen")
+$snowResortsSorted = @($photoEntriesSorted | Where-Object { Has-ValidCoords $_ })
+
+$RegionIntros = @{
+  "hokkaido" = @{
+    zh = "北海道雪季通常由 11 月下旬延續至翌年 5 月初，以乾爽輕盈的粉雪聞名，二世谷、富良野、留壽都及喜樂樂皆是熱門選擇。從新千歲機場出發可乘 JR 或直達雪場巴士前往各大雪區，無論想找寬闊新手緩坡或樹林粉雪都相當方便。"
+    en = "Hokkaido's ski season typically runs from late November through early May and is famous for dry, featherlight powder across Niseko, Furano, Rusutsu, and Kiroro. Direct airport buses and JR trains from New Chitose Airport make both beginner-friendly resorts and powder bowls easy to reach."
+  }
+  "tohoku" = @{
+    zh = "東北地區雪季約為 12 月上旬至 4 月上旬，藏王溫泉樹冰、安比高原寬闊壓雪道及夏油高原豪雪區各具特色。旅客可經東北新幹線抵達盛岡、仙台或山形後轉乘接駁巴士，人潮相對少而雪質穩定。"
+    en = "Tohoku's ski season runs from early December to early April, featuring Zao Onsen's snow monsters, Appi Kogen's wide groomed cruisers, and Geto Kogen's deep snowfall. Reach the region via the Tohoku Shinkansen to Sendai, Morioka, or Yamagata with fewer lift queues."
+  }
+  "kanto" = @{
+    zh = "關東地區（群馬、栃木為主）雪季多為 12 月中旬至 3 月下旬，主打東京圈當天或週末輕鬆往返，草津、萬座與丸沼高原海拔較高、雪質穩。從東京乘新幹線或高速公路巴士 2 至 3 小時即可抵達多個親子與初學者友善雪場。"
+    en = "Kanto (Gunma and Tochigi) offers a December-to-March season ideal for quick weekend or day trips from Tokyo, with high-elevation snow at Kusatsu, Manza, and Marunuma Kogen. Shinkansen and highway buses from Tokyo reach many beginner and family resorts in 2–3 hours."
+  }
+  "shinetsu" = @{
+    zh = "信越地區涵蓋長野與新潟兩大滑雪重鎮，雪季由 12 月上旬至 5 月黃金週，從越後湯澤新幹線直達的 GALA 湯澤、苗場，到白馬山谷及野澤溫泉一應俱全。新手與進階滑雪者亦可善用區域通票暢滑多座連峰雪場。"
+    en = "Shinetsu spans Nagano and Niigata from early December through Golden Week in May, covering Shinkansen-connected Yuzawa resorts (GALA Yuzawa, Naeba) as well as Hakuba Valley and Nozawa Onsen. Multi-resort passes make it easy to link neighboring mountains."
+  }
+  "hokuriku" = @{
+    zh = "北陸（富山、石川、福井）受日本海濕氣影響降雪量豐沛，雪季多為 12 月中旬至 3 月下旬，代表雪場包括立山山麓與福井和泉等。從金澤、富山或福井乘北陸新幹線與路線巴士即可前往，適合想體驗地道雪國氣氛的旅客。"
+    en = "Hokuriku (Toyama, Ishikawa, and Fukui) receives abundant Sea of Japan snowfall from mid-December to late March. Accessible via the Hokuriku Shinkansen from Kanazawa, Toyama, or Fukui, its resorts offer uncrowded local slopes and authentic snow-country towns."
+  }
+  "tokai" = @{
+    zh = "東海地區（岐阜、靜岡為主）雪季約為 12 月中旬至 3 月下旬，奧美濃高鷲 Snow Park、Dynaland 與富士山周邊雪場最受關東及名古屋旅客歡迎。從名古屋或東京駕車及搭乘巴士皆非常便利，初學者與公園玩家選擇眾多。"
+    en = "Tokai (Gifu and Shizuoka) runs from mid-December through late March, led by Okumino's Takasu Snow Park & Dynaland and slopes near Mt. Fuji. Easy highway and bus access from Nagoya and Tokyo makes it a favorite for beginners and park riders."
+  }
+  "koshin" = @{
+    zh = "甲信地區主要集中在山梨富士山與八岳周邊，雪季由 12 月至 3 月底，晴天率極高且擁有人造雪穩定供雪，適合新手首次體驗滑雪。從新宿乘中央線特急或高速巴士約 1.5 至 2 小時即達。"
+    en = "Koshin (Yamanashi around Mt. Fuji and Yatsugatake) enjoys high sunshine rates and reliable snowmaking from December to late March. Just 1.5–2 hours from Shinjuku by train or highway bus, it is an easy choice for first-time skiers."
+  }
+  "kinki-west" = @{
+    zh = "近畿・西日本（滋賀琵琶湖、兵庫神鍋、廣島與九州等）雪季一般為 12 月下旬至 3 月中旬，方便由大阪、京都、神戶或福岡當天來回。許多雪場設有寬闊初級緩坡與親子雪盆區，適合安排關西順道滑雪行程。"
+    en = "Kinki & West Japan (Lake Biwa, Hyogo, Hiroshima, and Kyushu) operates from late December to mid-March with convenient day-trip access from Osaka, Kyoto, Kobe, and Fukuoka. Gentle beginner zones make these resorts ideal add-ons to a western Japan itinerary."
+  }
+  "niigata-joetsu" = @{
+    zh = "新潟縣（越後湯澤、妙高、上越）雪季從 12 月上旬延續至 5 月，上越新幹線從東京僅約 70 分鐘即可直達越後湯澤站或 GALA 湯澤站，交通全日本最方便。區內初級緩坡、長距離林間道與粉雪名山齊備。"
+    en = "Niigata (Echigo-Yuzawa, Myoko, and Joetsu) runs from early December to May and offers Japan's fastest Shinkansen access—about 70 minutes from Tokyo directly to Echigo-Yuzawa or GALA Yuzawa. The prefecture pairs gentle beginner slopes with deep Myoko powder."
+  }
+  "nagano" = @{
+    zh = "長野縣匯聚白馬山谷 10 大雪場、志賀高原、野澤溫泉及輕井澤，雪季由 11 月下旬持續至 5 月初，曾舉辦冬奧而設施完善。經北陸新幹線至長野或輕井澤站即可轉乘雪場接駁車，初級至高級雪道選擇極為豐富。"
+    en = "Nagano brings together Hakuba Valley's 10 member resorts, Shiga Kogen, Nozawa Onsen, and Karuizawa from late November to early May. Served by the Hokuriku Shinkansen to Nagano and Karuizawa stations, it delivers world-class terrain for every skill level."
+  }
+}
 
 foreach ($lang in @("zh", "en")) {
   $isEn = ($lang -eq "en"); $outPrefix = if ($isEn) {"en\"} else {""}; $urlPrefix = if ($isEn) {"/en"} else {""}
@@ -841,7 +981,7 @@ foreach ($lang in @("zh", "en")) {
     $featBadges = Render-CardFeatureBadges $e $lang; $pr = $p.primary
     $cap = if ($isEn) {$pr.captionEn} else {$pr.caption}
     $ctaLbl = if ($isEn) {'Details →'} else {'詳情 →'}
-    "<article class=`"resort-card`"><a class=`"resort-card__image-link`" href=`"$urlPrefix/resorts/$(Esc $e.slug)/`"><img src=`"$(Esc $pr.src)`" alt=`"$(Esc $cap)`" loading=`"lazy`" decoding=`"async`" /></a><div class=`"resort-card__body`"><span class=`"eyebrow`">$(Esc $regLbl)</span><h3><a href=`"$urlPrefix/resorts/$(Esc $e.slug)/`">$(Esc $name)</a></h3>$slopeLines$featBadges<div class=`"resort-card__cta`"><a class=`"btn-outline`" href=`"$urlPrefix/resorts/$(Esc $e.slug)/`">$ctaLbl</a></div></div></article>"
+    "<article class=`"resort-card`"><a class=`"resort-card__image-link`" href=`"$urlPrefix/resorts/$(Esc $e.slug)/`"><img src=`"$(Esc $pr.src)`" alt=`"$(Esc $cap)`" width=`"640`" height=`"400`" loading=`"lazy`" decoding=`"async`" /></a><div class=`"resort-card__body`"><span class=`"eyebrow`">$(Esc $regLbl)</span><h3><a href=`"$urlPrefix/resorts/$(Esc $e.slug)/`">$(Esc $name)</a></h3>$slopeLines$featBadges<div class=`"resort-card__cta`"><a class=`"btn-outline`" href=`"$urlPrefix/resorts/$(Esc $e.slug)/`">$ctaLbl</a></div></div></article>"
   }) -join "`n"
 
   $allRegLbl = if ($isEn) {"All Regions"} else {"全部地域"}; $allPrefLbl = if ($isEn) {"All Prefectures"} else {"全部都道府縣"}
@@ -853,7 +993,7 @@ foreach ($lang in @("zh", "en")) {
   }
   $resortDatalistOpts = ($photoEntriesSorted | ForEach-Object { "<option value=`"$(Esc (Get-DisplayName $_ $lang))`"></option>" }) -join ""
 
-  $homeFaqList = if ($isEn) {$SiteFaqsEn} else {$SiteFaqsZh}
+  $homeFaqList = Get-SiteFaqs $lang $snowResortsSorted.Count
   $homeFaqHtml = ($homeFaqList | ForEach-Object { "<article class=`"card`"><h3 class=`"text-lg font-semibold`" style=`"margin:0 0 6px`">$(Esc $_.q)</h3><p class=`"text-sm muted`" style=`"margin:0`">$(Esc $_.a)</p></article>" }) -join ""
   $homeBody = @"
 <section class="alpine-hero alpine-hero--home">
@@ -922,7 +1062,7 @@ foreach ($lang in @("zh", "en")) {
     $hasStatus = ($e.statuses.Count -gt 0) -or ($e.official_status_url -and $e.official_status_url.Trim() -ne "")
     $hasCam = ($e.webcams.Count -gt 0) -or ($e.enriched_livecam_url -and $e.enriched_livecam_url.Trim() -ne "")
     $searchKey = ("$($e.name_en) $(Get-ZhName $e) $regLbl $prefLbl $($e.slug)").ToLowerInvariant()
-    $imgBlock = "<a class=`"resort-card__image-link`" href=`"$urlPrefix/resorts/$(Esc $e.slug)/`"><img src=`"$(Esc $p.primary.src)`" alt=`"$(Esc $(if ($isEn) {$p.primary.captionEn} else {$p.primary.alt}))`" loading=`"lazy`" decoding=`"async`" /></a>"
+    $imgBlock = "<a class=`"resort-card__image-link`" href=`"$urlPrefix/resorts/$(Esc $e.slug)/`"><img src=`"$(Esc $p.primary.src)`" alt=`"$(Esc $(if ($isEn) {$p.primary.captionEn} else {$p.primary.alt}))`" width=`"640`" height=`"400`" loading=`"lazy`" decoding=`"async`" /></a>"
     $slopeLines = Render-CardSlopeLines $e $lang
     $featBadges = Render-CardFeatureBadges $e $lang
     $ctaLbl = if ($isEn) {'Details →'} else {'詳情 →'}
@@ -931,7 +1071,7 @@ foreach ($lang in @("zh", "en")) {
 
   $countTpl = if ($isEn) {"Showing {shown} / {total} Japan ski resorts with photos"} else {"顯示 {shown} / {total} 個精選實景日本雪場"}
   $resortsBody = @"
-<section class="page-intro"><div class="container"><span class="eyebrow">$(if ($isEn) {'Japan Ski Atlas'} else {'日本滑雪場總覽'})</span><h1>$(if ($isEn) {'Japan Ski Resorts'} else {'日本雪場'})</h1><p>$(if ($isEn) {'Results update automatically as you pick a skill level, region, or keyword. Cards highlight recommended beginner and intermediate runs — click Details for snow, maps, tickets, access, and lodging.'} else {'揀選程度、地區或輸入關鍵字即自動顯示結果。每張卡片直接列出適合初級與中級的雪道名，點擊「詳情」即可查看雪況、地圖、門票、交通與住宿。'})</p></div></section>
+<section class="page-intro"><div class="container"><span class="eyebrow">$(if ($isEn) {'Japan Ski Atlas'} else {'日本滑雪場總覽'})</span><h1>$(if ($isEn) {"Japan Ski Resorts ($($photoEntriesSorted.Count) Photo Resorts)"} else {"日本滑雪場總覽（$($photoEntriesSorted.Count) 個實景雪場）"})</h1><p>$(if ($isEn) {'Results update automatically as you pick a skill level, region, or keyword. Cards highlight recommended beginner and intermediate runs — click Details for snow, maps, tickets, access, and lodging.'} else {'揀選程度、地區或輸入關鍵字即自動顯示結果。每張卡片直接列出適合初級與中級的雪道名，點擊「詳情」即可查看雪況、地圖、門票、交通與住宿。'})</p></div></section>
 <div class="container py-6" data-directory-browser data-all-region="$(Esc $allRegLbl)" data-all-pref="$(Esc $allPrefLbl)" data-count-tpl="$(Esc $countTpl)">
   <form id="filter-form" class="filters">
     <label for="filter-search">$(if ($isEn) {'Search Resort'} else {'搜尋日本雪場'})<input id="filter-search" type="search" placeholder="$(if ($isEn) {'e.g. Niseko, Hakuba, Zao...'} else {'例：白馬、二世谷、藏王、富良野...'})" /></label>
@@ -952,7 +1092,9 @@ foreach ($lang in @("zh", "en")) {
   <div class="resort-grid">$($sbCards.ToString())</div>
 </div>
 "@
-  Write-Html "${outPrefix}resorts\index.html" (Render-Layout $(if ($isEn) {"Japan Ski Resorts"} else {"日本雪場"}) $(if ($isEn) {"Browse Japan ski resorts by skill level, snow status, and region."} else {"按程度、雪況與地區篩選日本雪場。"}) $lang "/resorts/" "$urlPrefix/resorts/" $resortsBody)
+  $resTitle = if ($isEn) {"Japan Ski Resorts ($($photoEntriesSorted.Count) Resorts)｜Slopes, Snow & Live Cams"} else {"日本滑雪場總覽（$($photoEntriesSorted.Count) 場）｜初級／中級雪道、即時雪況與 Live Cam"}
+  $resDesc = if ($isEn) {"Filter $($photoEntriesSorted.Count) curated Japan ski resorts by region, beginner/intermediate runs, steep slopes, and Live Cams with official trail maps, lift tickets, access, and lodging."} else {"瀏覽日本 $($photoEntriesSorted.Count) 個精選實景日本滑雪場，按北海道、長野、新潟、東北等地區及初級／中級程度與 Live Cam 即時篩選，查看官方雪道名稱、雪況、門票與交通。"}
+  Write-Html "${outPrefix}resorts\index.html" (Render-Layout $resTitle $resDesc $lang "/resorts/" "$urlPrefix/resorts/" $resortsBody)
 
   # --- 3. ALL 177 CURATED PHOTO RESORT DETAIL PAGES ---
   foreach ($e in $photoEntriesSorted) {
@@ -972,9 +1114,17 @@ foreach ($lang in @("zh", "en")) {
     $statusItems = @($e.statuses | Where-Object { $_.url -and ([string]$_.http_status -notmatch "^404") })
     $primaryStatusUrl = if ($statusItems.Count -gt 0) {$statusItems[0].url} elseif ($e.official_status_url) {$e.official_status_url} else {""}
     $statusHtml = if ($primaryStatusUrl) { "<div class=`"card`"><a class=`"btn-primary`" href=`"$(Esc $primaryStatusUrl)`" target=`"_blank`" rel=`"noreferrer`">$(if ($isEn) {'Official Snow &amp; Lift Status ↗'} else {'查看官方雪況與纜車運作 ↗'})</a></div>" } else { "<div class=`"card`"><a class=`"btn-primary`" href=`"$(Esc $fallbackUrl)`" target=`"_blank`" rel=`"noreferrer`">$(if ($isEn) {if ($siteUrl) {'Check Snow Status on Official Website ↗'} else {$fallbackLabelEn}} else {if ($siteUrl) {'前往官方網站查即時雪況 ↗'} else {$fallbackLabelZh}})</a></div>" }
-    $camUrls = @()
-    foreach ($wc in $e.webcams) { $u = if ($wc.livestream_url) {$wc.livestream_url} else {$wc.url}; if ($u -and ($camUrls -notcontains $u)) { $camUrls += $u } }
-    if ($e.enriched_livecam_url -and ($camUrls -notcontains $e.enriched_livecam_url)) { $camUrls += $e.enriched_livecam_url }
+    $camUrls = @(); $camSeen = @{}
+    foreach ($wc in $e.webcams) {
+      $u = Normalize-ExternalUrl $(if ($wc.livestream_url) {$wc.livestream_url} else {$wc.url})
+      $uk = $u.TrimEnd('/')
+      if ($u -and -not $camSeen.ContainsKey($uk)) { $camSeen[$uk] = $true; $camUrls += $u }
+    }
+    if ($e.enriched_livecam_url) {
+      $eu = Normalize-ExternalUrl $e.enriched_livecam_url
+      $euk = $eu.TrimEnd('/')
+      if ($eu -and -not $camSeen.ContainsKey($euk)) { $camSeen[$euk] = $true; $camUrls += $eu }
+    }
     $camHtml = if ($camUrls.Count -gt 0) { "<div class=`"flex-wrap mt-3`">" + (($camUrls | ForEach-Object { "<a class=`"btn-outline`" href=`"$(Esc $_)`" target=`"_blank`" rel=`"noreferrer`">$(if ($isEn) {'📹 Official Live Cam ↗'} else {'📹 開啟官方 Live Cam 即時影像 ↗'})</a>" }) -join "") + "</div>" } else { "" }
     $liveSnowHtml = Render-LiveSnowWidget $e $lang $false
     $resortReportHtml = Render-ReportBoard $lang $e.slug $name ""
@@ -992,6 +1142,7 @@ foreach ($lang in @("zh", "en")) {
       $priceBlock = if ($examplePrices.Count -gt 0) {
         $rows = (@($examplePrices | Select-Object -First 12) | ForEach-Object {
           $tt = Translate-TicketText $_.ticket_type $lang; $ab = Translate-TicketText $_.age_band $lang; $sn = Translate-TicketText "$($_.season) $($_.season_dates)".Trim() $lang
+          if (-not $_.amount -and ($tt -match '備註|Notes' -or (-not $tt -and -not $ab))) { return "" }
           $amt = if ($_.amount) {"¥$([string]::Format('{0:N0}',[int]$_.amount)) $(Esc $_.currency)"} else {"—"}
           "<tr><td>$(Esc $tt)</td><td>$(Esc $ab)</td><td class=`"price-amount`">$amt</td><td class=`"text-xs muted`">$(Esc $sn)</td></tr>"
         }) -join ""
@@ -1041,7 +1192,25 @@ foreach ($lang in @("zh", "en")) {
     $resortReportSummary = if ($isEn) { "Skier Snow Report Board · $name (Click to expand — saved locally in your browser only)" } else { "雪友現場雪況回報區 · $name（按此展開，僅儲存於本機瀏覽器）" }
     $resortReportBox = "<section class=`"section-block`" id=`"reports`"><details class=`"details-box`"><summary>$(Esc $resortReportSummary)</summary><div class=`"details-box__body`">$resortReportHtml</div></details></section>"
 
-    $crumb = "<nav class=`"breadcrumb`" aria-label=`"Breadcrumb`"><a href=`"$urlPrefix/`">$(if ($isEn) {'Home'} else {'首頁'})</a><span class=`"sep`">/</span><a href=`"$urlPrefix/resorts/`">$(if ($isEn) {'Japan Ski Resorts'} else {'日本雪場'})</a><span class=`"sep`">/</span><span>$(Esc $name)</span></nav>"
+    $regSlug = $regionSlugMap[$e.region]
+    $crumb = "<nav class=`"breadcrumb`" aria-label=`"Breadcrumb`"><a href=`"$urlPrefix/`">$(if ($isEn) {'Home'} else {'首頁'})</a><span class=`"sep`">/</span><a href=`"$urlPrefix/resorts/`">$(if ($isEn) {'Japan Ski Resorts'} else {'日本滑雪場'})</a><span class=`"sep`">/</span><a href=`"$urlPrefix/regions/$regSlug/`">$(Esc $regLbl)</a><span class=`"sep`">/</span><span>$(Esc $name)</span></nav>"
+    $sameRegResorts = @($photoEntriesSorted | Where-Object { $_.region -eq $e.region -and $_.slug -ne $e.slug } | Select-Object -First 4)
+    $sameRegCards = ($sameRegResorts | ForEach-Object {
+      $re = $_; $rp = Get-ResortPhoto $re.slug $(if ($re.legacy) {$re.legacy.slug} else {""}) $re.key
+      $rName = Get-DisplayName $re $lang; $rRegPref = Format-RegionPref $re.region $re.prefecture $lang
+      $rCap = if ($isEn) {$rp.primary.captionEn} else {$rp.primary.alt}
+      "<article class=`"resort-card`"><a class=`"resort-card__image-link`" href=`"$urlPrefix/resorts/$(Esc $re.slug)/`"><img src=`"$(Esc $rp.primary.src)`" alt=`"$(Esc $rCap)`" width=`"640`" height=`"400`" loading=`"lazy`" decoding=`"async`" /></a><div class=`"resort-card__body`"><span class=`"eyebrow`">$(Esc $rRegPref)</span><h3><a href=`"$urlPrefix/resorts/$(Esc $re.slug)/`">$(Esc $rName)</a></h3>$(Render-CardSlopeLines $re $lang)<div class=`"resort-card__cta`"><a class=`"btn-outline`" href=`"$urlPrefix/resorts/$(Esc $re.slug)/`">$(if ($isEn) {'Details →'} else {'詳情 →'})</a></div></div></article>"
+    }) -join ""
+    $sameRegHtml = if ($sameRegCards) {
+      "<section class=`"section-block`" id=`"related-resorts`"><h2>$(if ($isEn) {"More Ski Resorts in $regLbl"} else {"同地區其他精選日本滑雪場"})</h2><div class=`"grid-2`">$sameRegCards</div></section>"
+    } else { "" }
+    $ctxLinks = @()
+    if ($e.officialBegRuns.Count -gt 0) { $ctxLinks += "<a class=`"underline`" href=`"$urlPrefix/levels/beginner/`">$(if ($isEn) {'Beginner Japan Ski Resorts'} else {'初級日本滑雪場推薦'})</a>" }
+    if ($e.officialIntRuns.Count -gt 0) { $ctxLinks += "<a class=`"underline`" href=`"$urlPrefix/levels/intermediate/`">$(if ($isEn) {'Intermediate Japan Ski Resorts'} else {'中級日本滑雪場推薦'})</a>" }
+    $ctxLinks += "<a class=`"underline`" href=`"$urlPrefix/regions/$regSlug/`">$(if ($isEn) {"All $regLbl Ski Resorts"} else {"${regLbl}雪場總覽"})</a>"
+    $ctxLinks += "<a class=`"underline`" href=`"$urlPrefix/snow/`">$(if ($isEn) {'Snow Status Hub'} else {'睇雪況 &amp; Live Cam'})</a>"
+    if ($e.areaPasses.Count -gt 0) { $ctxLinks += "<a class=`"underline`" href=`"$urlPrefix/passes/`">$(if ($isEn) {'Official Area Passes'} else {'適用官方區域通票'})</a>" }
+    $ctxLinksHtml = "<p class=`"mt-4 text-sm flex-wrap`">$($ctxLinks -join ' · ')</p>"
     $detailBody = @"
 <section class="page-intro">
   <div class="container--narrow">
@@ -1069,15 +1238,39 @@ foreach ($lang in @("zh", "en")) {
     <section class="section-block" id="access"><h2>$(if ($isEn) {'Access &amp; Transport'} else {'交通'})</h2>$accessHtml</section>
     <section class="section-block" id="lodging"><h2>$(if ($isEn) {'Lodging'} else {'住宿'})</h2>$lodgingHtml</section>
     $resortReportBox
-    <p class="mt-8 text-sm"><a class="underline" href="$urlPrefix/resorts/">$(if ($isEn) {'← Back to Japan Ski Resorts'} else {'← 返回日本雪場'})</a> · <a class="underline" href="$urlPrefix/snow/">$(if ($isEn) {'Snow Status Hub'} else {'睇雪況'})</a></p>
+    $sameRegHtml
+    $ctxLinksHtml
+    <p class="mt-4 text-sm"><a class="underline" href="$urlPrefix/resorts/">$(if ($isEn) {'← Back to Japan Ski Resorts'} else {'← 返回日本滑雪場'})</a></p>
   </div>
 </div>
 "@
-    Write-Html "${outPrefix}resorts\$($e.slug)\index.html" (Render-Layout $name $regPrefLbl $lang "/resorts/$($e.slug)/" "$urlPrefix/resorts/" $detailBody)
+    $begSample = @($e.officialBegRuns | Select-Object -First 2)
+    $intSample = @($e.officialIntRuns | Select-Object -First 2)
+    $trailSnippetZh = if ($begSample.Count -gt 0 -or $intSample.Count -gt 0) {
+      $parts = @()
+      if ($begSample.Count -gt 0) { $parts += "初級道 $($begSample -join '、')" }
+      if ($intSample.Count -gt 0) { $parts += "中級道 $($intSample -join '、')" }
+      $parts -join "、"
+    } else { "附官方雪道地圖" }
+    $trailSnippetEn = if ($begSample.Count -gt 0 -or $intSample.Count -gt 0) {
+      $parts = @()
+      if ($begSample.Count -gt 0) { $parts += "beginner runs ($($begSample -join ', '))" }
+      if ($intSample.Count -gt 0) { $parts += "intermediate runs ($($intSample -join ', '))" }
+      $parts -join " & "
+    } else { "with official trail map" }
+    $detTitle = if ($isEn) {"$name — $regPrefLbl Slopes, Snow, Tickets & Access"} else {"$name｜${regPrefLbl}初級／中級雪道、即時雪況、門票與交通"}
+    $detDesc = if ($isEn) {
+      "$name in $regPrefLbl, Japan: explore official $trailSnippetEn, live Open-Meteo snow depth & 7-day forecast, $(if ($camUrls.Count -gt 0) {'official Live Cam, '} else {''})lift tickets, access, and lodging."
+    } else {
+      "$name 位於日本 $regPrefLbl。查看官方雪道（$trailSnippetZh）、Open-Meteo 即時雪況與 7 日降雪、$(if ($camUrls.Count -gt 0) {'官方 Live Cam、'} else {''})纜車門票、交通接駁及住宿官方入口。"
+    }
+    $detCanonAbs = if ($isEn) {"$SiteBaseUrl/en/resorts/$($e.slug)/"} else {"$SiteBaseUrl/resorts/$($e.slug)/"}
+    $detImgAbs = if ($p -and $p.primary.src) {"$SiteBaseUrl$($p.primary.src)"} else {"$SiteBaseUrl/images/hero/niseko-hirafu-mt-yotei.jpg"}
+    $detJsonLd = Build-ResortJsonLd $e $name $regPrefLbl $regLbl $regSlug $lang $detCanonAbs $detDesc $detImgAbs
+    Write-Html "${outPrefix}resorts\$($e.slug)\index.html" (Render-Layout $detTitle $detDesc $lang "/resorts/$($e.slug)/" "$urlPrefix/resorts/" $detailBody $detImgAbs $detJsonLd)
   }
 
   # --- 4. SNOW CONDITIONS HUB (Curated 177 Photo Resorts with Coordinates) ---
-  $snowResortsSorted = @($photoEntriesSorted | Where-Object { Has-ValidCoords $_ })
   $snowAllReg = if ($isEn) {"All Regions"} else {"全部地域"}
   $snowRegOpts = (@($snowAllReg) + ($presentRegions | ForEach-Object { Reg-Label $_ $lang }) | ForEach-Object { "<option value=`"$(Esc $_)`">$(Esc $_)</option>" }) -join ""
   $snowLvlOpts = if ($isEn) {
@@ -1103,7 +1296,7 @@ foreach ($lang in @("zh", "en")) {
     $sKey = ("$($e.name_en) $(Get-ZhName $e) $regLbl $prefLbl $($e.slug)").ToLowerInvariant()
     $mini = Render-LiveSnowWidget $e $lang $true
     $badges = Render-LevelBadges $e $lang
-    $camLink = if ($e.webcams.Count -gt 0) { if ($e.webcams[0].livestream_url) {$e.webcams[0].livestream_url} else {$e.webcams[0].url} } elseif ($e.enriched_livecam_url) { $e.enriched_livecam_url } else { "" }
+    $camLink = Normalize-ExternalUrl $(if ($e.webcams.Count -gt 0) { if ($e.webcams[0].livestream_url) {$e.webcams[0].livestream_url} else {$e.webcams[0].url} } elseif ($e.enriched_livecam_url) { $e.enriched_livecam_url } else { "" })
     $camBtn = if ($camLink) { "<a class=`"btn-outline`" href=`"$(Esc $camLink)`" target=`"_blank`" rel=`"noreferrer`">📹 Live Cam ↗</a>" } else { "" }
     $isBeg = if ($e.officialBegRuns.Count -gt 0 -or $e.beginnerRec) {"1"} else {"0"}
     $isInt = if ($e.officialIntRuns.Count -gt 0 -or $e.intermediateRec) {"1"} else {"0"}
@@ -1160,7 +1353,7 @@ foreach ($lang in @("zh", "en")) {
           $rName = Get-DisplayName $d $lang
           $rp = Get-ResortPhoto $d.slug $(if ($d.legacy){$d.legacy.slug}else{""}) $d.key
           $photoMedia = if ($rp) {
-            "<a class=`"level-card__media`" href=`"$urlPrefix/resorts/$(Esc $d.slug)/`"><img src=`"$(Esc $rp.primary.src)`" alt=`"$(Esc $rName)`" loading=`"lazy`" decoding=`"async`" /></a>"
+            "<a class=`"level-card__media`" href=`"$urlPrefix/resorts/$(Esc $d.slug)/`"><img src=`"$(Esc $rp.primary.src)`" alt=`"$(Esc $rName)`" width=`"640`" height=`"400`" loading=`"lazy`" decoding=`"async`" /></a>"
           } else { "" }
           $runList = if ($lvlKey -eq "beginner") { @($d.officialBegRuns) } else { @($d.officialIntRuns) }
           $rec = if ($lvlKey -eq "beginner") { $d.beginnerRec } else { $d.intermediateRec }
@@ -1180,7 +1373,9 @@ foreach ($lang in @("zh", "en")) {
       }
       $panelsHtml += "<section id=`"region-$enc`" class=`"region-panel stack-lg`" data-region=`"$(Esc $rNameRaw)`"$(if (-not $isFirst) {' hidden'})><h2 class=`"text-2xl font-semibold`" style=`"margin:0`">$(Esc $regDisp) · $lvlLbl</h2>$prefSections</section>"; $isFirst=$false
     }
-    Write-Html "${outPrefix}levels\$($lvlCfg.key)\index.html" (Render-Layout "$lvlLbl" "$lvlLbl" $lang "/levels/$($lvlCfg.key)/" "$urlPrefix/levels/$($lvlCfg.key)/" "<section class=`"page-intro`"><div class=`"container`"><span class=`"eyebrow`">$(if ($isEn) {'Skill Level &amp; Slopes'} else {'程度與坡度指南'})</span><h1>$(if ($isEn) {"$lvlLbl Ski Resorts &amp; Slopes ($($eligible.Count) Resorts)"} else {"${lvlLbl}日本雪場與官方雪道推薦（共 $($eligible.Count) 場）"})</h1></div></section><div class=`"container py-6`" data-level-index><div class=`"glass-panel`">$(Render-SlopeGuide $lang)<nav class=`"level-region-nav`">$pillsHtml</nav>$panelsHtml</div></div>")
+    $lvlTitle = if ($isEn) {"$lvlLbl Japan Ski Resorts ($($eligible.Count) Resorts)｜Official Named Runs & Slopes"} else {"日本${lvlLbl}滑雪場推薦（共 $($eligible.Count) 場）｜官方具名${lvlLbl}雪道與坡度指南"}
+    $lvlDesc = if ($isEn) {"Explore $($eligible.Count) Japan ski resorts with verified official $lvlLbl trail names, sorted by region with real mountain photos, slope gradients, live snow status, tickets, and access."} else {"精選 $($eligible.Count) 個具備官方具名${lvlLbl}雪道的日本滑雪場，按北海道、東北、信越等地區瀏覽實景照片、平均／最大斜度、即時雪況、門票與交通資訊。"}
+    Write-Html "${outPrefix}levels\$($lvlCfg.key)\index.html" (Render-Layout $lvlTitle $lvlDesc $lang "/levels/$($lvlCfg.key)/" "$urlPrefix/levels/$($lvlCfg.key)/" "<section class=`"page-intro`"><div class=`"container`"><span class=`"eyebrow`">$(if ($isEn) {'Skill Level &amp; Slopes'} else {'程度與坡度指南'})</span><h1>$(if ($isEn) {"$lvlLbl Japan Ski Resorts &amp; Slopes ($($eligible.Count) Resorts)"} else {"${lvlLbl}日本滑雪場與官方雪道推薦（共 $($eligible.Count) 場）"})</h1></div></section><div class=`"container py-6`" data-level-index><div class=`"glass-panel`">$(Render-SlopeGuide $lang)<nav class=`"level-region-nav`">$pillsHtml</nav>$panelsHtml</div></div>")
   }
 
   # Advanced Page — Curated Photo Resorts with Steep Slopes!
@@ -1188,7 +1383,7 @@ foreach ($lang in @("zh", "en")) {
     $ts = $_; $e = $entryBySlug[$ts.slug]
     $rn = if ($e) { Get-DisplayName $e $lang } else { if ($isEn) {$ts.name_en} else {$ts.name_ja} }
     $rp = if ($e) { Get-ResortPhoto $e.slug $(if ($e.legacy){$e.legacy.slug}else{""}) $e.key } else { $null }
-    $photoMedia = if ($rp) { "<a class=`"level-card__media`" href=`"$urlPrefix/resorts/$(Esc $ts.slug)/`"><img src=`"$(Esc $rp.primary.src)`" alt=`"$(Esc $rn)`" loading=`"lazy`" decoding=`"async`" /></a>" } else { "" }
+    $photoMedia = if ($rp) { "<a class=`"level-card__media`" href=`"$urlPrefix/resorts/$(Esc $ts.slug)/`"><img src=`"$(Esc $rp.primary.src)`" alt=`"$(Esc $rn)`" width=`"640`" height=`"400`" loading=`"lazy`" decoding=`"async`" /></a>" } else { "" }
     $srcName = if ($isEn) {$ts.srcEn} else {$ts.srcZh}
     "<article class=`"level-card level-card--with-photo`">$photoMedia<div class=`"level-card__inner`"><div class=`"flex-between`"><span class=`"badge badge--adv`">$(if ($isEn) {"Max Slope $($ts.maxSlope)°"} else {"最大坡度 $($ts.maxSlope)°"})</span><span class=`"text-xs muted`">$($ts.courses) $(if ($isEn) {'courses'} else {'條雪道'}) · $($ts.longestM)m</span></div><h4 class=`"mt-2`" style=`"margin:8px 0 6px;font-family:var(--serif);font-size:1.35rem`">$(Esc $rn)</h4><p class=`"text-xs muted`"><a class=`"underline`" href=`"$(Esc $ts.url)`" target=`"_blank`" rel=`"noreferrer`">$(Esc $srcName) ↗</a></p><div class=`"mt-3`"><a class=`"btn-primary`" href=`"$urlPrefix/resorts/$(Esc $ts.slug)/`">$(if ($isEn) {'Snow / Map / Tickets / Access →'} else {'查看雪況、地圖、門票與交通 →'})</a></div></div></article>"
   }) -join ""
@@ -1196,7 +1391,9 @@ foreach ($lang in @("zh", "en")) {
 
   # --- 7. REGIONS (177 Curated Photo Resorts) ---
   $regCards = ($presentRegions | ForEach-Object { $r=$_; $cnt=($photoEntriesSorted | Where-Object {$_.region -eq $r}).Count; "<a class=`"card`" href=`"$urlPrefix/regions/$($regionSlugMap[$r])/`"><span class=`"eyebrow`">$cnt $(if ($isEn) {'resorts'} else {'場'})</span><h2 class=`"mt-2 text-xl font-semibold`">$(Esc (Reg-Label $r $lang))</h2></a>" }) -join ""
-  Write-Html "${outPrefix}regions\index.html" (Render-Layout $(if ($isEn) {"Japan Ski Regions"} else {"日本滑雪地區"}) $(if ($isEn) {"8 regions"} else {"8 大地域"}) $lang "/regions/" "$urlPrefix/regions/" "<section class=`"page-intro`"><div class=`"container`"><span class=`"eyebrow`">$(if ($isEn) {'Regions'} else {'地區導覽'})</span><h1>$(if ($isEn) {'Explore Japan Ski Resorts by Region'} else {'按地域瀏覽日本雪場'})</h1></div></section><div class=`"container py-6`"><div class=`"glass-panel`"><div class=`"grid-3`">$regCards</div></div></div>")
+  $regsTitle = if ($isEn) {"Japan Ski Regions｜Explore 8 Ski Regions Across Japan"} else {"日本滑雪場地區導覽｜北海道、東北、信越、關東等 8 大滑雪地域"}
+  $regsDesc = if ($isEn) {"Browse 177 Japan ski resorts across 8 regions including Hokkaido, Tohoku, Shinetsu (Nagano & Niigata), and Kanto with beginner/intermediate runs, snow status, and area passes."} else {"按北海道、東北、信越、關東、北陸、東海、甲信與近畿西日本 8 大滑雪地域瀏覽日本滑雪場，快速比較初／中級雪道、即時雪況、區域通票與交通指南。"}
+  Write-Html "${outPrefix}regions\index.html" (Render-Layout $regsTitle $regsDesc $lang "/regions/" "$urlPrefix/regions/" "<section class=`"page-intro`"><div class=`"container`"><span class=`"eyebrow`">$(if ($isEn) {'Regions'} else {'地區導覽'})</span><h1>$(if ($isEn) {'Explore Japan Ski Resorts by Region'} else {'按 8 大地域探索日本滑雪場'})</h1></div></section><div class=`"container py-6`"><div class=`"glass-panel`"><div class=`"grid-3`">$regCards</div></div></div>")
 
   $regionPageTargets = @()
   foreach ($r in $presentRegions) { $regionPageTargets += @{ slug=$regionSlugMap[$r]; title=$(Reg-Label $r $lang); filterPref=""; filterRegion=$r } }
@@ -1205,7 +1402,18 @@ foreach ($lang in @("zh", "en")) {
   foreach ($rt in $regionPageTargets) {
     $items = if ($rt.filterPref) {@($photoEntriesSorted | Where-Object {$_.prefecture -eq $rt.filterPref})} else {@($photoEntriesSorted | Where-Object {$_.region -eq $rt.filterRegion})}
     $cards = ($items | ForEach-Object { "<a class=`"card`" href=`"$urlPrefix/resorts/$(Esc $_.slug)/`"><span class=`"eyebrow`">$(Esc (Pref-Label $_.prefecture $lang))</span><h3 class=`"mt-1 font-semibold`">$(Esc (Get-DisplayName $_ $lang))</h3>$(Render-LevelBadges $_ $lang)</a>" }) -join ""
-    Write-Html "${outPrefix}regions\$($rt.slug)\index.html" (Render-Layout $rt.title $rt.title $lang "/regions/$($rt.slug)/" "$urlPrefix/regions/" "<section class=`"page-intro`"><div class=`"container`"><span class=`"eyebrow`">$(if ($isEn) {'Region'} else {'地域'})</span><h1>$(Esc $rt.title)</h1><p>$($items.Count) $(if ($isEn) {'resorts'} else {'個雪場'})</p></div></section><div class=`"container py-6`"><div class=`"glass-panel`"><div class=`"grid-3`">$cards</div></div></div>")
+    $introObj = if ($RegionIntros.ContainsKey($rt.slug)) { $RegionIntros[$rt.slug] } else { $null }
+    $introText = if ($introObj) { if ($isEn) {$introObj.en} else {$introObj.zh} } else { "" }
+    $introLinks = if ($isEn) {
+      "<p class=`"text-sm mt-2`"><a class=`"underline`" href=`"/en/levels/beginner/`">Beginner Japan Ski Resorts</a> · <a class=`"underline`" href=`"/en/passes/`">Official Area Passes</a> · <a class=`"underline`" href=`"/en/snow/`">Live Snow &amp; Cams</a></p>"
+    } else {
+      "<p class=`"text-sm mt-2`"><a class=`"underline`" href=`"/levels/beginner/`">初級日本滑雪場推薦</a> · <a class=`"underline`" href=`"/passes/`">官方區域通票總覽</a> · <a class=`"underline`" href=`"/snow/`">即時雪況與 Live Cam</a></p>"
+    }
+    $regIntroHtml = if ($introText) { "<div class=`"region-intro`"><p class=`"text-sm`">$(Esc $introText)</p>$introLinks</div>" } else { "" }
+    $regTitle = if ($isEn) {"$($rt.title) Ski Resorts in Japan ($($items.Count) Resorts)｜Slopes, Snow & Live Cams"} else {"$($rt.title)日本滑雪場推薦（$($items.Count) 場）｜初級／中級雪道、雪況與 Live Cam"}
+    $regDesc = if ($isEn) {"Explore $($items.Count) photo-featured Japan ski resorts in $($rt.title) with official beginner & intermediate trail names, live Open-Meteo snow conditions, Live Cams, tickets, and access."} else {"收錄$($rt.title)共 $($items.Count) 個實景日本滑雪場，提供官方具名初／中級雪道、Open-Meteo 即時雪況、官方 Live Cam、雪道地圖、纜車門票與交通住宿入口。"}
+    $regH1 = if ($isEn) {"$($rt.title) Ski Resorts ($($items.Count) Resorts)"} else {"$($rt.title)日本滑雪場（$($items.Count) 場）"}
+    Write-Html "${outPrefix}regions\$($rt.slug)\index.html" (Render-Layout $regTitle $regDesc $lang "/regions/$($rt.slug)/" "$urlPrefix/regions/" "<section class=`"page-intro`"><div class=`"container`"><span class=`"eyebrow`">$(if ($isEn) {'Region'} else {'地域'})</span><h1>$(Esc $regH1)</h1><p>$($items.Count) $(if ($isEn) {'resorts'} else {'個雪場'})</p></div></section><div class=`"container py-6`"><div class=`"glass-panel`">$regIntroHtml<div class=`"grid-3`">$cards</div></div></div>")
   }
 
   # --- 8. SOURCES ---
@@ -1230,10 +1438,11 @@ function Extract-CleanPageText($relHtmlPath) {
   return ($lines -join "`n")
 }
 
+$snowCount = $snowResortsSorted.Count
 $llmsTxt = @"
 # 雪程日本 / Yukimichi Japan
 
-> 專為初級與中級滑雪者打造的繁體中文／英文雙語日本滑雪場指南，精選 177 個實景日本雪場，直接提供官方具名初／中級雪道、141 個雪場即時雪況與 7 日降雪、48 個官方 Live Cam、雪道地圖、區域通票、交通與住宿官方入口。
+> 專為初級與中級滑雪者打造的繁體中文／英文雙語日本滑雪場指南，精選 177 個實景日本雪場，直接提供官方具名初／中級雪道、$snowCount 個雪場即時雪況與 7 日降雪、48 個官方 Live Cam、雪道地圖、區域通票、交通與住宿官方入口。
 
 ## Site Identity
 - Name: 雪程日本 / Yukimichi Japan
@@ -1246,14 +1455,14 @@ $llmsTxt = @"
 ## Key USPs
 - **177 curated photo resorts** with licensed mountain photography and zero empty placeholder pages.
 - **Official named beginner & intermediate runs** verified strictly from official resort websites/trail maps (51 beginner resorts, 50 intermediate resorts; resorts without published text trail lists clearly state "官方未有列出雪道名").
-- **Live Open-Meteo snow telemetry** across 141 Japan ski resorts (current temperature, snow depth, today's snowfall, and 7-day snowfall) with instant region, skill-level, and Live Cam filters.
+- **Live Open-Meteo snow telemetry** across $snowCount Japan ski resorts (current temperature, snow depth, today's snowfall, and 7-day snowfall) with instant region, skill-level, and Live Cam filters.
 - **48 verified official Live Cam links** plus direct official links to snow status, trail maps, lift tickets, access, and lodging under every resort.
 - **Verified 2026–27 official multi-resort Area Passes** (Hakuba Valley, Niseko United, YUZAWA SNOW LINK, ELEVEN+) with exact coverage notes and window rates.
 
 ## Key Pages (Traditional Chinese)
 - [雪程日本首頁]($SiteBaseUrl/): 三欄式日本雪場即時篩選器、精選 9 大雪場、按 8 大地域探索及常見問題。
 - [日本雪場總覽（177 場）]($SiteBaseUrl/resorts/): 按關鍵字、初／中／高級程度、有 Live Cam 與地區即時篩選 177 個實景雪場，每張卡片直接顯示官方初級與中級雪道名稱。
-- [睇雪況與 Live Cam（141 場）]($SiteBaseUrl/snow/): 即時顯示氣溫、積雪深度、今日降雪與 7 日降雪，支援按雪深／降雪量排序，並附地圖、交通、住宿與官方 Live Cam 入口。
+- [睇雪況與 Live Cam（$snowCount 場）]($SiteBaseUrl/snow/): 即時顯示氣溫、積雪深度、今日降雪與 7 日降雪，支援按雪深／降雪量排序，並附地圖、交通、住宿與官方 Live Cam 入口。
 - [初級日本雪場與官方雪道推薦（51 場）]($SiteBaseUrl/levels/beginner/): 收錄全部具官方具名初級雪道的 51 個實景雪場，附坡度參考與實景照片。
 - [中級日本雪場與官方雪道推薦（50 場）]($SiteBaseUrl/levels/intermediate/): 收錄全部具官方具名中級雪道的 50 個實景雪場，附滑道清單與實景照片。
 - [日本官方區域通票總覽（2026–27）]($SiteBaseUrl/passes/): 白馬山谷、二世谷聯合、YUZAWA SNOW LINK 三山共通券與湯澤・南魚沼 ELEVEN+ 覆蓋範圍與官方示例票價。
@@ -1261,7 +1470,7 @@ $llmsTxt = @"
 ## Key Pages (English)
 - [Yukimichi Japan Home]($SiteBaseUrl/en/): 3-field Japan ski resort finder, featured resorts, regional explorer, and FAQ in English.
 - [Japan Ski Resorts Directory (177 Resorts)]($SiteBaseUrl/en/resorts/): Filter 177 photo-featured ski resorts by keyword, skill level, Live Cam, and region with official beginner & intermediate trail names on every card.
-- [Japan Snow Conditions & Live Cams (141 Resorts)]($SiteBaseUrl/en/snow/): Live Open-Meteo temperature, snow depth, today's snowfall, and 7-day snowfall with Beginner/Intermediate/Live Cam filters.
+- [Japan Snow Conditions & Live Cams ($snowCount Resorts)]($SiteBaseUrl/en/snow/): Live Open-Meteo temperature, snow depth, today's snowfall, and 7-day snowfall with Beginner/Intermediate/Live Cam filters.
 - [Official Multi-Resort Area Passes (2026–27)]($SiteBaseUrl/en/passes/): Verified coverage rules and example rates for Hakuba Valley, Niseko United, YUZAWA SNOW LINK, and ELEVEN+.
 "@
 [System.IO.File]::WriteAllText((Join-Path $Root "llms.txt"), $llmsTxt, $Utf8NoBom)
@@ -1273,14 +1482,17 @@ $fullSections = @(
   @{ title="日本官方區域通票總覽 / Official Area Passes (zh-Hant)"; url="$SiteBaseUrl/passes/"; rel="passes\index.html" },
   @{ title="初級日本雪場與官方雪道推薦 / Beginner Guide (zh-Hant)"; url="$SiteBaseUrl/levels/beginner/"; rel="levels\beginner\index.html" },
   @{ title="中級日本雪場與官方雪道推薦 / Intermediate Guide (zh-Hant)"; url="$SiteBaseUrl/levels/intermediate/"; rel="levels\intermediate\index.html" },
-  @{ title="English Home & Official Area Passes"; url="$SiteBaseUrl/en/passes/"; rel="en\passes\index.html" }
+  @{ title="English Home (en)"; url="$SiteBaseUrl/en/"; rel="en\index.html" },
+  @{ title="Japan Ski Resorts Directory (en)"; url="$SiteBaseUrl/en/resorts/"; rel="en\resorts\index.html" },
+  @{ title="Japan Snow Conditions & Live Cams (en)"; url="$SiteBaseUrl/en/snow/"; rel="en\snow\index.html" },
+  @{ title="Official Area Passes (en)"; url="$SiteBaseUrl/en/passes/"; rel="en\passes\index.html" }
 )
 $sbFull = [System.Text.StringBuilder]::new()
 [void]$sbFull.AppendLine("> Note: `llms.txt` is the lightweight index with summaries; this `llms-full.txt` bundles the full cleaned body text of key pages (navigation, scripts, styles, and duplicated footers removed) while preserving exact figures, prices, trail names, and dates.")
 [void]$sbFull.AppendLine("")
 [void]$sbFull.AppendLine("# 雪程日本 / Yukimichi Japan")
 [void]$sbFull.AppendLine("")
-[void]$sbFull.AppendLine("> 專為初級與中級滑雪者打造的繁體中文／英文雙語日本滑雪場指南，精選 177 個實景日本雪場，直接提供官方具名初／中級雪道、141 個雪場即時雪況與 7 日降雪、48 個官方 Live Cam、雪道地圖、區域通票、交通與住宿官方入口。")
+[void]$sbFull.AppendLine("> 專為初級與中級滑雪者打造的繁體中文／英文雙語日本滑雪場指南，精選 177 個實景日本雪場，直接提供官方具名初／中級雪道、$snowCount 個雪場即時雪況與 7 日降雪、48 個官方 Live Cam、雪道地圖、區域通票、交通與住宿官方入口。")
 [void]$sbFull.AppendLine("")
 foreach ($fs in $fullSections) {
   [void]$sbFull.AppendLine("## $($fs.title)")
@@ -1306,8 +1518,6 @@ foreach ($hf in $allHtmlFiles) {
   $freq = if ($webPath -match "/snow/") { "daily" } else { "weekly" }
   [void]$sbMap.AppendLine("  <url><loc>$(Esc "$SiteBaseUrl$webPath")</loc><lastmod>$LastModDate</lastmod><changefreq>$freq</changefreq><priority>$prio</priority></url>")
 }
-[void]$sbMap.AppendLine("  <url><loc>$(Esc "$SiteBaseUrl/llms.txt")</loc><lastmod>$LastModDate</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>")
-[void]$sbMap.AppendLine("  <url><loc>$(Esc "$SiteBaseUrl/llms-full.txt")</loc><lastmod>$LastModDate</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>")
 [void]$sbMap.AppendLine('</urlset>')
 [System.IO.File]::WriteAllText((Join-Path $Root "sitemap.xml"), $sbMap.ToString(), $Utf8NoBom)
 

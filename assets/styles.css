@@ -1,5 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap");
-
 :root {
   --alpine-night: #0d1b2a;
   --glacier-slate: #1c354d;
@@ -38,7 +36,6 @@ body {
     url("/images/hero/hakuba-happo-one-slopes.jpg");
   background-size: cover;
   background-position: center top;
-  background-attachment: fixed;
 }
 
 a { color: inherit; }
@@ -388,7 +385,8 @@ a.card:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(10, 24,
 .detail-jump-nav a:hover { background: rgba(255, 255, 255, 0.28); }
 
 .photo-figure { margin: 0; }
-.photo-figure img { display: block; width: 100%; max-height: 520px; object-fit: cover; border-radius: var(--radius-md); background: #1c354d; }
+.photo-figure img { display: block; width: 100%; aspect-ratio: 16 / 10; max-height: 520px; object-fit: cover; border-radius: var(--radius-md); background: #1c354d; }
+.region-intro { margin-bottom: 18px; line-height: 1.75; }
 .photo-figure figcaption { display: grid; gap: 4px; padding-top: 10px; color: var(--muted); font-size: .8rem; }
 .photo-note { color: #7a4224; }
 .photo-credit { display: block; font-size: .74rem; color: var(--muted); }
